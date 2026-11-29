@@ -586,22 +586,7 @@ struct TimerListView: View {
 
             // Timer list
             if manager.entries.isEmpty {
-                VStack(spacing: 10) {
-                    Spacer()
-                    Image(systemName: "timer")
-                        .font(.system(size: 28, weight: .light))
-                        .foregroundStyle(.quaternary)
-                        .accessibilityHidden(true)
-                    // 안내 글은 3단계(.tertiary) 이하 회색이면 대비가 2:1 아래로 떨어진다.
-                    Text("No timers")
-                        .font(.system(size: 13, weight: .medium))
-                        .foregroundStyle(.secondary)
-                    Text("Tap a preset or enter a time")
-                        .font(.system(size: 11))
-                        .foregroundStyle(.secondary)
-                        .multilineTextAlignment(.center)
-                    Spacer()
-                }
+                Spacer()
             } else {
                 ScrollView {
                     VStack(spacing: 6) {
