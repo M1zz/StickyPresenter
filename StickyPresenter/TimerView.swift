@@ -377,6 +377,8 @@ class TimerListManager: ObservableObject {
     @Published var entries: [TimerEntry] = []
     /// 끝난 타이머를 지운 횟수 — 발표를 마치고 정리한 때. 만족도 질문을 이때 한다 (TimerListView).
     @Published private(set) var finishedTimersClosed = 0
+    /// 다른 앱이 넘긴 시간("20:00"). 입력 칸이 받아 채우고 비운다 (AppDelegate.application(_:open:)).
+    @Published var handoffInput: String?
     var onAdd: ((TimerEntry) -> Void)?
     var onRemove: ((TimerEntry) -> Void)?
 
@@ -625,6 +627,13 @@ struct TimerListView: View {
         .background(.regularMaterial)
         .background(ignoresSafeAreaEdges: .all)
         .onChange(of: manager.finishedTimersClosed) { askForReviewAfterTalk() }
+        // 넘겨받은 시간은 입력 칸에 채우기만 한다 — 시작은 사람이 누른다.
+        .onReceive(manager.$handoffInput) { text in
+            guard let text else { return }
+            inputText = text
+            focused = true
+            manager.handoffInput = nil
+        }
         .leeoReviewGate(StickyPresenterSpec.self, isPresented: $showReviewGate)
     }
 

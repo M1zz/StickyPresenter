@@ -45,6 +45,23 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         return true
     }
 
+    /// 다른 앱이 넘긴 시간 — `stickypresenter://handoff/timer?seconds=1200` (두번알림의 세션 전체 시간).
+    /// 타이머 창을 열고 입력 칸에 채우기만 한다. 시작은 사람이 누르고, 무료 한도도 그 길 그대로 탄다.
+    func application(_ application: NSApplication, open urls: [URL]) {
+        guard let url = urls.first,
+              url.scheme?.lowercased() == "stickypresenter", url.host == "handoff", url.path == "/timer",
+              let raw = URLComponents(url: url, resolvingAgainstBaseURL: false)?
+                  .queryItems?.first(where: { $0.name == "seconds" })?.value,
+              raw.count <= 6, let seconds = Int(raw),
+              seconds > 0, TimeInterval(seconds) <= maxTimerSeconds else { return }
+        let text = seconds >= 3600
+            ? String(format: "%d:%02d:%02d", seconds / 3600, (seconds % 3600) / 60, seconds % 60)
+            : String(format: "%d:%02d", seconds / 60, seconds % 60)
+        noteManager.openTimerList()
+        noteManager.timerListManager.handoffInput = text
+        NSApp.activate(ignoringOtherApps: true)
+    }
+
     // 창이 모두 닫혀도 메뉴바 앱으로 계속 실행
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
         return false
