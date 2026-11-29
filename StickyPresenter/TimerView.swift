@@ -624,7 +624,7 @@ struct TimerListView: View {
         .frame(minWidth: 280, minHeight: 180)
         .background(.regularMaterial)
         .background(ignoresSafeAreaEdges: .all)
-        .onChange(of: manager.finishedTimersClosed) { _ in askForReviewAfterTalk() }
+        .onChange(of: manager.finishedTimersClosed) { askForReviewAfterTalk() }
         .leeoReviewGate(StickyPresenterSpec.self, isPresented: $showReviewGate)
     }
 
@@ -789,7 +789,7 @@ struct TimerRowView: View {
         }
         .animation(.spring(response: 0.3, dampingFraction: 0.8), value: showsNextChoices)
         // 다시 돌기 시작하면 접어 둔 것을 잊는다 — 다음에 끝날 때 또 선택지를 보여 준다.
-        .onChange(of: entry.isFinished) { finished in
+        .onChange(of: entry.isFinished) { _, finished in
             if !finished { choicesDismissed = false }
         }
         .padding(.horizontal, 14)
@@ -1754,8 +1754,8 @@ struct TimerWidgetView: View {
             withAnimation { isHovered = hovering }
         }
         .modifier(WindowDraggable())
-        .onChange(of: entry.isFinished) { finished in updatePulse(finished) }
-        .onChange(of: entry.progress) { progress in handleQuarter(progress) }
+        .onChange(of: entry.isFinished) { _, finished in updatePulse(finished) }
+        .onChange(of: entry.progress) { _, progress in handleQuarter(progress) }
         .onAppear {
             updatePulse(entry.isFinished)
             // 이미 진행 중인 타이머를 다시 열었을 때 지나간 구간이 몰아서 반짝이지 않도록 맞춰둔다.
