@@ -295,10 +295,6 @@ struct EmptyTimersView: View {
                     Text("실행 중인 타이머 없음")
                         .font(.title3.weight(.semibold))
 
-                    Text("아래에서 시간을 골라 시작하세요")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-
                     PresetRow()
                         .padding(.top, 8)
                 }
@@ -487,9 +483,11 @@ struct DisconnectedView: View {
                     Text(host.name)
                         .font(.subheadline.weight(.medium))
                         .foregroundStyle(.primary)
-                    Text(hostSubtitle(host))
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
+                    if let subtitle = hostSubtitle(host) {
+                        Text(subtitle)
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
                 }
                 // 기기 이름이 길면 두 줄로 흐른다. 잘리지 않게 세로로 늘어나도록 둔다.
                 .fixedSize(horizontal: false, vertical: true)
@@ -512,11 +510,12 @@ struct DisconnectedView: View {
         .disabled(!host.isPairable)
     }
 
-    private func hostSubtitle(_ host: RemoteClient.DiscoveredHost) -> String {
+    /// 코드가 필요하다는 말은 머리말과 코드 입력 화면이 한다 — 여기서는 그 밖의 사정만 적는다.
+    private func hostSubtitle(_ host: RemoteClient.DiscoveredHost) -> String? {
         guard host.isPairable else { return String(localized: "Mac 앱 업데이트가 필요합니다") }
         if isConnecting(to: host) { return String(localized: "연결하는 중…") }
         if let hostID = host.hostID, hostID == client.pairedHostID { return String(localized: "지난번에 연결한 Mac") }
-        return String(localized: "연결 코드 \(PairingCode.length)자리가 필요합니다")
+        return nil
     }
 
     private func isConnecting(to host: RemoteClient.DiscoveredHost) -> Bool {
@@ -786,23 +785,14 @@ struct TimerRemoteRow: View {
 
     private var timeAndProgress: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack(alignment: .lastTextBaseline, spacing: 10) {
-                Text(format(timer.remaining))
-                    .font(.system(size: 48, weight: .bold, design: .rounded))
-                    .monospacedDigit()
-                    // 1시간이 넘으면 자릿수가 늘어난다. 줄바꿈 대신 줄여서 한 줄을 지킨다.
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.6)
-                    .contentTransition(.numericText(countsDown: true))
-                    .animation(.linear(duration: 0.3), value: timer.remaining)
-
-                Spacer(minLength: 8)
-
-                Text("\(Int(timer.progress * 100))%")
-                    .font(.footnote.weight(.medium))
-                    .monospacedDigit()
-                    .foregroundStyle(.secondary)
-            }
+            Text(format(timer.remaining))
+                .font(.system(size: 48, weight: .bold, design: .rounded))
+                .monospacedDigit()
+                // 1시간이 넘으면 자릿수가 늘어난다. 줄바꿈 대신 줄여서 한 줄을 지킨다.
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .contentTransition(.numericText(countsDown: true))
+                .animation(.linear(duration: 0.3), value: timer.remaining)
             ProgressView(value: timer.progress)
                 .tint(timer.isFinished ? .red : .accentColor)
         }

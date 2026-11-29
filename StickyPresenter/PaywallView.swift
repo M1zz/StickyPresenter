@@ -142,15 +142,10 @@ struct PaywallView: View {
     // MARK: 머리
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text(verbatim: "StickyPresenter Plus · Pro")
-                .font(.largeTitle.bold())
-                .accessibilityAddTraits(.isHeader)
-            Text(L("plan.subtitle"))
-                .font(.title3)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-        }
+        Text(L("plan.subtitle"))
+            .font(.title3)
+            .foregroundStyle(.secondary)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     private func reason(_ cause: PaywallCause) -> (title: String, note: String)? {

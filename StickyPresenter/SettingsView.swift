@@ -48,11 +48,6 @@ struct SettingsView: View {
 
             Section(L("settings.help")) {
                 Button(L("settings.showGuide"), action: onShowGuide)
-                Button(L("settings.openSupport")) {
-                    if let url = URL(string: "https://m1zz.github.io/StickyPresenter/support.html") {
-                        NSWorkspace.shared.open(url)
-                    }
-                }
                 Button(L("settings.revealNotes")) {
                     NSWorkspace.shared.activateFileViewerSelecting([NoteFileStore.default.fileURL])
                 }
@@ -69,23 +64,11 @@ struct SettingsView: View {
             } header: {
                 Text(L("settings.support"))
             }
-
-            Section {
-                LabeledContent(L("settings.version"), value: Self.versionString)
-            }
         }
         .formStyle(.grouped)
         .frame(width: 460)
         .frame(minHeight: 460)
         .sheet(isPresented: $showRoadmap) { RoadmapScreen() }
-    }
-
-    /// "1.0.10 (12)" — 문의 메일에 적어 달라고 할 때 사용자가 찾을 수 있는 자리.
-    static var versionString: String {
-        let info = Bundle.main.infoDictionary
-        let version = info?["CFBundleShortVersionString"] as? String ?? "?"
-        let build = info?["CFBundleVersion"] as? String ?? "?"
-        return "\(version) (\(build))"
     }
 
     /// 로그인 항목 등록. 실패하면 토글을 실제 상태로 되돌리고 이유를 보여 준다 —
