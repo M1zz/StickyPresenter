@@ -38,7 +38,7 @@ struct RemoteSettingsView: View {
                     NavigationLink(LeeoRoadmapText.entry) { LeeoRoadmapView<RemoteSpec>() }
                 }
 
-                Section("의견 보내기") {
+                Section {
                     LeeoSupportSection<RemoteSpec>()
                     // 판매 중인 팁이 있어야 선다
                     LeeoTipJarLink<RemoteSpec>(tipJar: RemoteSpec.tipJar)

@@ -97,9 +97,11 @@ struct StickyPresenterWidgetEntryView: View {
             progressBar(snapshot, finished: finished)
 
             if family != .systemSmall {
-                Text(detailText(snapshot, finished: finished))
+                // 상태는 머리 아이콘과 숫자가 보여 준다. 글로는 VoiceOver 에게만 말한다.
+                Text(L("widget.total", TimerSnapshot.formatted(snapshot.targetSeconds)))
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                    .accessibilityLabel(detailText(snapshot, finished: finished))
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
