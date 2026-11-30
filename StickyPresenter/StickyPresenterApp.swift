@@ -11,6 +11,7 @@ struct StickyPresenterApp: App {
     init() {
         // 사용량 기록 · 크래시 진단 · 익명 사용 통계 · 원격 킬스위치. 실패해도 앱 동작에는 영향이 없다.
         LeeoKit.bootstrap(StickyPresenterSpec.self, flags: StickyPresenterFlag.self)
+        AppDelegate.launchGuard.beginLaunch()
         // 사용 팁(TipKit). 표시 빈도는 TipKit 이 관리한다 — 한 번 닫은 팁은 다시 뜨지 않는다.
         try? Tips.configure()
     }
@@ -29,6 +30,11 @@ struct StickyPresenterApp: App {
 
 // MARK: - App Delegate
 class AppDelegate: NSObject, NSApplicationDelegate {
+    /// 켠 실행이 뜨자마자 끝났는지 기억해 허브로 보낸다 (LeeoKit `LeeoCrashLoopGuard`).
+    /// 맥에서는 MetricKit 진단이 오지 않아(`LeeoDiagnostics` 는 맥에서 빈 구현) 허브 품질 탭 안정성이
+    /// "진단 안 옴"이었다. 스펙(docs/usage-spec.json `release.stabilityEvents`)에 `launch_incomplete` 를
+    /// 적어 두어 허브는 0건도 "끊긴 설치 없음"으로 읽는다.
+    static let launchGuard = LeeoCrashLoopGuard(name: "app", defaults: .standard)
     var statusItem: NSStatusItem?
     /// lazy — 노트 관리자는 만들 때 설정을 읽는다. 백업 금고(`LeeoKit.bootstrap`)가 복원을 적용한 뒤에 만들어지게.
     lazy var noteManager = NoteManager.shared
@@ -118,6 +124,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         // 타이머가 돌아가는 중에 앱이 종료되면 위젯이 끝나지 않는 카운트다운을 계속 그리기 때문.
         WidgetSync.refresh()
 
+        // 메뉴 막대 · 타이머가 서고 몇 초 버티면 무사히 뜬 실행이다. 지난번에 못 뜬 실행이 있으면 허브로 (→ launchGuard).
+        Self.launchGuard.markLaunchSucceededAfterSurvivalDelay()
+        Task { await Self.launchGuard.reportIncompleteLaunches(to: LeeoUsageReporter(spec: StickyPresenterSpec.self)) }
+
         #if DEBUG
         ScreenshotStage.run(self)
         #endif
@@ -133,6 +143,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) {
+        // 사람이 끈 것이다 — 켜자마자 끄더라도 죽은 실행으로 세지 않는다.
+        Self.launchGuard.markLaunchSucceeded()
         // 예약해 둔 저장(0.6초 뒤)을 기다릴 수 없다 — 방금 친 글자까지 지금 쓴다.
         noteManager.saveNow()
         // 앱이 없으면 타이머도 멈춘 것 — 위젯에 남은 카운트다운을 정리한다.
