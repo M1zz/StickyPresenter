@@ -16,6 +16,7 @@
       "events": ["note_created"],
       "note": "발표 화면 위에 내 메모를 직접 띄우는 순간이 이 앱을 쓰는 이유다."
     },
-    "stabilityEvents": ["launch_incomplete"]
+    "stabilityEvents": ["launch_incomplete"],
+    "stabilitySince": "2026.49.1"
   }
 }
