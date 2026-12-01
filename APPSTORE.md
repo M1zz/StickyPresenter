@@ -419,7 +419,7 @@ StickyPresenter Plus 和 Pro 均为自动续期订阅。 费用从你的 Apple �
 
 ### 키워드
 
-发言,路演,彩排,答辩,汇报,演说,讲稿,课件,主持,培训,讲师,讲座,录课,台词,口播,定时器,番茄钟,幻灯片,演示,悬浮,置顶,全屏,会议,直播,教学,专注,备忘,时钟,便利贴,倒数
+发言,路演,彩排,答辩,汇报,演说,讲稿,课件,主持,培训,讲师,讲座,录课,台词,口播,定时器,番茄钟,幻灯片,演示,悬浮,置顶,全屏,会议,直播,教学,专注,备忘,时钟,便利贴,倒数,发布会
 
 ### 지원 URL
 
@@ -843,7 +843,7 @@ Política de Privacidade: https://m1zz.github.io/StickyPresenter/pt-BR/privacy.h
 
 ### 키워드
 
-apresentação,slides,palestra,pomodoro,aula,discurso,cronômetro,lembrete,roteiro,ensaio,orador
+apresentação,slides,palestra,pomodoro,aula,discurso,cronômetro,lembrete,roteiro,ensaio,orador,fala
 
 ### 지원 URL
 
@@ -929,7 +929,7 @@ StickyPresenter Plus и Pro — подписки с автопродлением
 
 ### 키워드
 
-презентация,слайды,доклад,докладчик,помодоро,лекция,конференция,речь,секундомер,суфлёр,сценарий
+презентация,слайды,выступление,докладчик,помодоро,лекция,конференция,речь,секундомер,суфлёр,сценарий
 
 ### 지원 URL
 
@@ -1015,7 +1015,7 @@ StickyPresenter Plus 與 Pro 皆為自動續訂訂閱。 費用會從你的 Appl
 
 ### 키워드
 
-投影片,演講,講者,番茄鐘,倒數,提詞機,講稿,排練,報告,上課,懸浮,置頂,會議,主持,研討會,講座,講師,教學,專注,口試,提案,直播,發言,答辯,台詞,口播,錄課,演說,便條紙
+投影片,演講,講者,番茄鐘,倒數,提詞機,講稿,排練,報告,上課,懸浮,置頂,會議,主持,研討會,講座,講師,教學,專注,口試,提案,直播,發言,答辯,台詞,口播,錄課,演說,便條紙,發表會,課堂
 
 ### 지원 URL
 
@@ -1187,7 +1187,7 @@ Chính sách quyền riêng tư: https://m1zz.github.io/StickyPresenter/vi/priva
 
 ### 키워드
 
-nhắc chữ,slide,giảng viên,bài giảng,pomodoro,hội thảo,đếm ngược,kịch bản,tập dượt,diễn giả
+nhắc chữ,slide,giảng viên,bài giảng,pomodoro,hội thảo,đếm ngược,kịch bản,tập dượt,diễn giả,bấm giờ
 
 ### 지원 URL
 
@@ -1359,7 +1359,7 @@ Privatlivspolitik: https://m1zz.github.io/StickyPresenter/da/privacy.html
 
 ### 키워드
 
-præsentation,slides,foredrag,taler,pomodoro,undervisning,konference,tale,stopur,nedtælling
+præsentation,slides,foredrag,taler,pomodoro,undervisning,konference,tale,stopur,nedtælling,prøve
 
 ### 지원 URL
 
@@ -1528,7 +1528,7 @@ Tietosuojakäytäntö: https://m1zz.github.io/StickyPresenter/fi/privacy.html
 
 ### 키워드
 
-diat,puhe,puhuja,pomodoro,luento,konferenssi,seminaari,laskuri,käsikirjoitus,harjoittelu,kello
+diat,puhe,puhuja,pomodoro,luento,konferenssi,seminaari,laskuri,käsikirjoitus,harjoittelu,kello,tunti
 
 ### 지원 URL
 
@@ -1614,7 +1614,7 @@ Kebijakan Privasi: https://m1zz.github.io/StickyPresenter/id/privacy.html
 
 ### 키워드
 
-slide,pidato,pembicara,pomodoro,seminar,konferensi,kuliah,naskah,latihan,stopwatch,pengingat
+slide,pidato,pembicara,pomodoro,seminar,konferensi,kuliah,naskah,latihan,stopwatch,pengingat,kelas
 
 ### 지원 URL
 
@@ -1786,7 +1786,7 @@ Privacybeleid: https://m1zz.github.io/StickyPresenter/nl/privacy.html
 
 ### 키워드
 
-presentatie,dia's,spreker,pomodoro,lezing,college,congres,toespraak,stopwatch,script,repetitie
+presentatie,dia's,spreker,pomodoro,lezing,college,congres,toespraak,stopwatch,script,repetitie,les
 
 ### 지원 URL
 
@@ -1872,7 +1872,7 @@ Polityka prywatności: https://m1zz.github.io/StickyPresenter/pl/privacy.html
 
 ### 키워드
 
-prezentacja,slajdy,prelegent,pomodoro,wykład,konferencja,przemówienie,stoper,scenariusz,próba
+prezentacja,slajdy,prelegent,pomodoro,wykład,konferencja,przemówienie,stoper,scenariusz,próba,lekcja
 
 ### 지원 URL
 
