@@ -18,6 +18,12 @@ struct SettingsView: View {
 
     var body: some View {
         Form {
+            Section {
+                PlanSettingsRows()
+            } header: {
+                Text(verbatim: "StickyPresenter Plus · Pro")
+            }
+
             Section(L("settings.general")) {
                 Toggle(L("settings.launchAtLogin"), isOn: $launchAtLogin)
                     .onChange(of: launchAtLogin) { _, on in setLaunchAtLogin(on) }
@@ -31,12 +37,6 @@ struct SettingsView: View {
                         Text(color.localizedName).tag(color)
                     }
                 }
-            }
-
-            Section {
-                PlanSettingsRows()
-            } header: {
-                Text(verbatim: "StickyPresenter Plus · Pro")
             }
 
             // 노트를 파일로 — 기본 내보내기라 칸과 상관없이 열려 있다.
