@@ -7,11 +7,11 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 
 ### 이름
 
-StickyPresenter
+StickyPresenter - 발표 대본 · 타이머
 
 ### 부제
 
-발표 화면 위 메모와 타이머
+슬라이드 위에 뜨는 메모와 남은 시간
 
 ### 프로모션 텍스트
 
@@ -75,7 +75,7 @@ StickyPresenter Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 2
 
 ### 키워드
 
-진행자,프레젠터,사회자,큐시트,강사,온라인강의,항상위,큐카드,리허설,연설,세미나,아나운서,타임키퍼,화상회의,면접,낭독,대본,텔레프롬프터,웨비나,스티키,슬라이드,카운트다운,배경음악
+진행자,프레젠터,사회자,큐시트,강사,온라인강의,항상위,큐카드,리허설,연설,세미나,아나운서,타임키퍼,화상회의,면접,낭독,텔레프롬프터,웨비나,스티키,카운트다운,배경음악,스피치,강연
 
 ### 지원 URL
 
@@ -93,11 +93,11 @@ https://m1zz.github.io/StickyPresenter/ko/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Speaker Notes
 
 ### 부제
 
-Notes & timers for your talk
+Countdown timer over slides
 
 ### 프로모션 텍스트
 
@@ -161,7 +161,7 @@ Privacy Policy: https://m1zz.github.io/StickyPresenter/en/privacy.html
 
 ### 키워드
 
-public,speaking,webinar,stickies,presenter,overlay,rehearsal,teleprompter,cue,script,speaker,lecture
+public,speaking,webinar,stickies,presenter,overlay,rehearsal,teleprompter,cue,script,lecture,speech
 
 ### 지원 URL
 
@@ -179,11 +179,11 @@ https://m1zz.github.io/StickyPresenter/en/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Speaker Notes
 
 ### 부제
 
-Notes & timers for presenting
+Countdown timer over slides
 
 ### 프로모션 텍스트
 
@@ -247,7 +247,7 @@ Privacy Policy: https://m1zz.github.io/StickyPresenter/en/privacy.html
 
 ### 키워드
 
-presentation,teleprompter,slides,countdown,pomodoro,rehearsal,overlay,script,speaker,cue,talk,clock
+presentation,teleprompter,pomodoro,rehearsal,overlay,script,cue,talk,clock,lecture,webinar,speech
 
 ### 지원 URL
 
@@ -265,7 +265,7 @@ https://m1zz.github.io/StickyPresenter/en/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter：プレゼン用カンペ
 
 ### 부제
 
@@ -333,7 +333,7 @@ StickyPresenter の Plus と Pro は自動更新のサブスクリプション�
 
 ### 키워드
 
-登壇,司会,講師,セミナー,リハーサル,講演,カンペ,残り時間,タイムキーパー,プロンプター,台本,動画撮影,付箋,ふせん,プレゼン,スピーチ,ポモドーロ,カウントダウン,学会,ウェビナー,スライド
+登壇,司会,講師,セミナー,リハーサル,講演,残り時間,タイムキーパー,プロンプター,台本,動画撮影,付箋,ふせん,スピーチ,ポモドーロ,カウントダウン,学会,ウェビナー,スライド,講義,研修,朗読
 
 ### 지원 URL
 
@@ -351,7 +351,7 @@ https://m1zz.github.io/StickyPresenter/ja/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter：幻灯片演示助手
 
 ### 부제
 
@@ -419,7 +419,7 @@ StickyPresenter Plus 和 Pro 均为自动续期订阅。 费用从你的 Apple �
 
 ### 키워드
 
-发言,路演,彩排,答辩,汇报,演说,讲稿,课件,主持,培训,讲师,讲座,录课,台词,口播,定时器,番茄钟,幻灯片,演示,悬浮,置顶,全屏,会议,直播,教学,专注,备忘,时钟,便利贴,倒数,发布会
+发言,路演,彩排,答辩,汇报,演说,讲稿,课件,主持,培训,讲师,讲座,录课,台词,口播,定时器,番茄钟,悬浮,置顶,全屏,会议,直播,教学,专注,备忘,时钟,便利贴,倒数,发布会,背景音乐,镜像
 
 ### 지원 URL
 
@@ -437,7 +437,7 @@ https://m1zz.github.io/StickyPresenter/zh-Hans/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentación
 
 ### 부제
 
@@ -504,7 +504,7 @@ Política de privacidad: https://m1zz.github.io/StickyPresenter/es/privacy.html
 
 ### 키워드
 
-presentación,teleprompter,diapositivas,temporizador,pomodoro,ensayo,orador,ponencia,apuntes,charla
+teleprompter,diapositivas,temporizador,pomodoro,ensayo,orador,ponencia,apuntes,charla,exposición
 
 ### 지원 URL
 
@@ -522,7 +522,7 @@ https://m1zz.github.io/StickyPresenter/es/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Präsentation
 
 ### 부제
 
@@ -588,7 +588,7 @@ Datenschutzerklärung: https://m1zz.github.io/StickyPresenter/de/privacy.html
 
 ### 키워드
 
-Präsentation,Folien,Countdown,Stoppuhr,Redner,Overlay,Skript,Moderation,Pomodoro,Probe,Lernen,Fokus
+Folien,Countdown,Stoppuhr,Redner,Overlay,Skript,Moderation,Pomodoro,Probe,Lernen,Fokus,Rede,Seminar
 
 ### 지원 URL
 
@@ -606,7 +606,7 @@ https://m1zz.github.io/StickyPresenter/de/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter : Présentation
 
 ### 부제
 
@@ -671,7 +671,7 @@ Politique de confidentialité : https://m1zz.github.io/StickyPresenter/fr/privac
 
 ### 키워드
 
-présentation,diaporama,exposé,orateur,pomodoro,répétition,conférence,discours,chrono,décompte,script
+diaporama,exposé,orateur,pomodoro,répétition,conférence,discours,chrono,décompte,script,séminaire
 
 ### 지원 URL
 
@@ -689,7 +689,7 @@ https://m1zz.github.io/StickyPresenter/fr/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentazioni
 
 ### 부제
 
@@ -757,7 +757,7 @@ Informativa sulla privacy: https://m1zz.github.io/StickyPresenter/it/privacy.htm
 
 ### 키워드
 
-presentazione,slide,relatore,pomodoro,conferenza,discorso,cronometro,promemoria,copione,lezione
+slide,relatore,pomodoro,conferenza,discorso,cronometro,promemoria,copione,lezione,seminario,webinar
 
 ### 지원 URL
 
@@ -775,7 +775,7 @@ https://m1zz.github.io/StickyPresenter/it/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Apresentação
 
 ### 부제
 
@@ -843,7 +843,7 @@ Política de Privacidade: https://m1zz.github.io/StickyPresenter/pt-BR/privacy.h
 
 ### 키워드
 
-apresentação,slides,palestra,pomodoro,aula,discurso,cronômetro,lembrete,roteiro,ensaio,orador,fala
+slides,palestra,pomodoro,aula,discurso,cronômetro,lembrete,roteiro,ensaio,orador,fala,seminário,TCC
 
 ### 지원 URL
 
@@ -861,7 +861,7 @@ https://m1zz.github.io/StickyPresenter/pt-BR/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Презентация
 
 ### 부제
 
@@ -929,7 +929,7 @@ StickyPresenter Plus и Pro — подписки с автопродлением
 
 ### 키워드
 
-презентация,слайды,выступление,докладчик,помодоро,лекция,конференция,речь,секундомер,суфлёр,сценарий
+слайды,выступление,докладчик,помодоро,лекция,конференция,речь,секундомер,суфлёр,сценарий,телесуфлёр
 
 ### 지원 URL
 
@@ -947,7 +947,7 @@ https://m1zz.github.io/StickyPresenter/ru/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter：演講提詞機
 
 ### 부제
 
@@ -1015,7 +1015,7 @@ StickyPresenter Plus 與 Pro 皆為自動續訂訂閱。 費用會從你的 Appl
 
 ### 키워드
 
-投影片,演講,講者,番茄鐘,倒數,提詞機,講稿,排練,報告,上課,懸浮,置頂,會議,主持,研討會,講座,講師,教學,專注,口試,提案,直播,發言,答辯,台詞,口播,錄課,演說,便條紙,發表會,課堂
+投影片,講者,番茄鐘,倒數,講稿,排練,報告,上課,懸浮,置頂,會議,主持,研討會,講座,講師,教學,專注,口試,提案,直播,發言,答辯,台詞,口播,錄課,演說,便條紙,發表會,課堂,背景音樂,鏡像
 
 ### 지원 URL
 
@@ -1033,7 +1033,7 @@ https://m1zz.github.io/StickyPresenter/zh-Hant/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: นำเสนองาน
 
 ### 부제
 
@@ -1101,7 +1101,7 @@ StickyPresenter Plus และ Pro เป็นการสมัครสมา
 
 ### 키워드
 
-พรีเซนต์,สไลด์,นำเสนอ,สุนทรพจน์,โพโมโดโร,บรรยาย,สัมมนา,นับถอยหลัง,สคริปต์,ซ้อมพูด,ไมโครโฟน,วิทยากร
+พรีเซนต์,สไลด์,สุนทรพจน์,โพโมโดโร,บรรยาย,สัมมนา,นับถอยหลัง,สคริปต์,ซ้อมพูด,ไมโครโฟน,วิทยากร,ประชุม
 
 ### 지원 URL
 
@@ -1119,11 +1119,11 @@ https://m1zz.github.io/StickyPresenter/th/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Thuyết trình
 
 ### 부제
 
-Ghi chú, hẹn giờ thuyết trình
+Ghi chú, hẹn giờ trên slide
 
 ### 프로모션 텍스트
 
@@ -1187,7 +1187,7 @@ Chính sách quyền riêng tư: https://m1zz.github.io/StickyPresenter/vi/priva
 
 ### 키워드
 
-nhắc chữ,slide,giảng viên,bài giảng,pomodoro,hội thảo,đếm ngược,kịch bản,tập dượt,diễn giả,bấm giờ
+nhắc chữ,giảng viên,bài giảng,pomodoro,hội thảo,đếm ngược,kịch bản,tập dượt,diễn giả,bấm giờ,webinar
 
 ### 지원 URL
 
@@ -1205,7 +1205,7 @@ https://m1zz.github.io/StickyPresenter/vi/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Prezentace
 
 ### 부제
 
@@ -1273,7 +1273,7 @@ Zásady ochrany osobních údajů: https://m1zz.github.io/StickyPresenter/cs/pri
 
 ### 키워드
 
-prezentace,slajdy,řečník,pomodoro,přednáška,projev,stopky,odpočet,scénář,zkouška,konference,prompter
+slajdy,řečník,pomodoro,přednáška,projev,stopky,odpočet,scénář,zkouška,konference,prompter,webinář
 
 ### 지원 URL
 
@@ -1291,7 +1291,7 @@ https://m1zz.github.io/StickyPresenter/cs/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Præsentation
 
 ### 부제
 
@@ -1359,7 +1359,7 @@ Privatlivspolitik: https://m1zz.github.io/StickyPresenter/da/privacy.html
 
 ### 키워드
 
-præsentation,slides,foredrag,taler,pomodoro,undervisning,konference,tale,stopur,nedtælling,prøve
+slides,foredrag,taler,pomodoro,undervisning,konference,tale,stopur,nedtælling,prøve,teleprompter
 
 ### 지원 URL
 
@@ -1377,7 +1377,7 @@ https://m1zz.github.io/StickyPresenter/da/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Παρουσίαση
 
 ### 부제
 
@@ -1442,7 +1442,7 @@ StickyPresenter
 
 ### 키워드
 
-παρουσίαση,διαφάνειες,ομιλητής,pomodoro,διάλεξη,συνέδριο,χρονόμετρο,αντίστροφη,σενάριο,πρόβα,λόγος
+διαφάνειες,ομιλητής,pomodoro,διάλεξη,συνέδριο,χρονόμετρο,αντίστροφη,σενάριο,πρόβα,λόγος,teleprompter
 
 ### 지원 URL
 
@@ -1460,7 +1460,7 @@ https://m1zz.github.io/StickyPresenter/el/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Esitys
 
 ### 부제
 
@@ -1546,11 +1546,11 @@ https://m1zz.github.io/StickyPresenter/fi/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentasi
 
 ### 부제
 
-Catatan & timer presentasi
+Catatan & timer di atas slide
 
 ### 프로모션 텍스트
 
@@ -1614,7 +1614,7 @@ Kebijakan Privasi: https://m1zz.github.io/StickyPresenter/id/privacy.html
 
 ### 키워드
 
-slide,pidato,pembicara,pomodoro,seminar,konferensi,kuliah,naskah,latihan,stopwatch,pengingat,kelas
+pidato,pembicara,pomodoro,seminar,konferensi,kuliah,naskah,latihan,stopwatch,pengingat,kelas,MC
 
 ### 지원 URL
 
@@ -1632,7 +1632,7 @@ https://m1zz.github.io/StickyPresenter/id/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentasjon
 
 ### 부제
 
@@ -1700,7 +1700,7 @@ Personvernerklæring: https://m1zz.github.io/StickyPresenter/nb/privacy.html
 
 ### 키워드
 
-presentasjon,lysbilder,foredrag,taler,pomodoro,konferanse,undervisning,stoppeklokke,manus,øving
+lysbilder,foredrag,taler,pomodoro,konferanse,undervisning,stoppeklokke,manus,øving,teleprompter,møte
 
 ### 지원 URL
 
@@ -1718,7 +1718,7 @@ https://m1zz.github.io/StickyPresenter/nb/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentatie
 
 ### 부제
 
@@ -1786,7 +1786,7 @@ Privacybeleid: https://m1zz.github.io/StickyPresenter/nl/privacy.html
 
 ### 키워드
 
-presentatie,dia's,spreker,pomodoro,lezing,college,congres,toespraak,stopwatch,script,repetitie,les
+dia's,spreker,pomodoro,lezing,college,congres,toespraak,stopwatch,script,repetitie,les,teleprompter
 
 ### 지원 URL
 
@@ -1804,7 +1804,7 @@ https://m1zz.github.io/StickyPresenter/nl/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Prezentacja
 
 ### 부제
 
@@ -1872,7 +1872,7 @@ Polityka prywatności: https://m1zz.github.io/StickyPresenter/pl/privacy.html
 
 ### 키워드
 
-prezentacja,slajdy,prelegent,pomodoro,wykład,konferencja,przemówienie,stoper,scenariusz,próba,lekcja
+slajdy,prelegent,pomodoro,wykład,konferencja,przemówienie,stoper,scenariusz,próba,lekcja,webinar
 
 ### 지원 URL
 
@@ -1890,7 +1890,7 @@ https://m1zz.github.io/StickyPresenter/pl/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentation
 
 ### 부제
 
@@ -1958,7 +1958,7 @@ Integritetspolicy: https://m1zz.github.io/StickyPresenter/sv/privacy.html
 
 ### 키워드
 
-presentation,föredrag,talare,pomodoro,föreläsning,konferens,stoppur,manus,repetition,seminarium
+föredrag,talare,pomodoro,föreläsning,konferens,stoppur,manus,repetition,seminarium,teleprompter,möte
 
 ### 지원 URL
 
@@ -1976,7 +1976,7 @@ https://m1zz.github.io/StickyPresenter/sv/
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Sunum
 
 ### 부제
 
@@ -2044,7 +2044,7 @@ Gizlilik Politikası: https://m1zz.github.io/StickyPresenter/tr/privacy.html
 
 ### 키워드
 
-sunum,slayt,konuşmacı,pomodoro,ders,konferans,zamanlayıcı,kronometre,senaryo,prova,seminer,metin
+slayt,konuşmacı,pomodoro,ders,konferans,zamanlayıcı,kronometre,senaryo,prova,seminer,metin,webinar
 
 ### 지원 URL
 

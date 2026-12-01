@@ -12,15 +12,15 @@ Mac 앱 문구는 레포 최상단 `APPSTORE.md` 에 따로 있다.
 
 ### 이름
 
-StickyPresenter
+StickyPresenter - 발표 대본 · 타이머
 
 ### 부제
 
-발표 화면 위 메모와 타이머
+슬라이드 위에 뜨는 메모와 남은 시간
 
 ### 키워드
 
-프레젠터,진행자,큐시트,사회자,리허설,연설,행사,남은시간,스티키,무선,세미나,강사,리모컨,타임키퍼,교사,워치,카운트다운,스피치,강연,설교,강단,회의,면접,수업,강의,무대,손목
+프레젠터,진행자,큐시트,사회자,리허설,연설,행사,스티키,무선,세미나,강사,리모컨,타임키퍼,교사,워치,카운트다운,스피치,강연,설교,강단,회의,면접,수업,강의,무대,손목,리모트,원격
 
 ### 프로모션 텍스트
 
@@ -80,11 +80,11 @@ https://m1zz.github.io/StickyPresenter/ko/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Speaker Notes
 
 ### 부제
 
-Notes & timers for your talk
+Countdown timer over slides
 
 ### 키워드
 
@@ -148,15 +148,15 @@ https://m1zz.github.io/StickyPresenter/en/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Speaker Notes
 
 ### 부제
 
-Notes & timers for presenting
+Countdown timer over slides
 
 ### 키워드
 
-countdown,speech,pomodoro,stopwatch,companion,rehearsal,lecture,meeting,seminar,speaker,classroom
+speech,pomodoro,stopwatch,companion,rehearsal,lecture,meeting,seminar,speaker,classroom,watch,emcee
 
 ### 프로모션 텍스트
 
@@ -216,7 +216,7 @@ https://m1zz.github.io/StickyPresenter/en/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter：プレゼン用カンペ
 
 ### 부제
 
@@ -224,7 +224,7 @@ StickyPresenter
 
 ### 키워드
 
-登壇,学会,司会,講演,講師,リハーサル,セミナー,研修,タイムキーパー,残り時間,スピーチ,遠隔,ワイヤレス,リモコン,プレゼン,カウントダウン,授業,講義,会議,振動,時間管理,ポモドーロ
+登壇,学会,司会,講演,講師,リハーサル,セミナー,研修,タイムキーパー,残り時間,スピーチ,遠隔,ワイヤレス,リモコン,カウントダウン,授業,講義,会議,振動,時間管理,ポモドーロ,時計,腕時計
 
 ### 프로모션 텍스트
 
@@ -284,7 +284,7 @@ https://m1zz.github.io/StickyPresenter/ja/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter：幻灯片演示助手
 
 ### 부제
 
@@ -292,7 +292,7 @@ StickyPresenter
 
 ### 키워드
 
-遥控器,研讨会,路演,发言,主持人,答辩,汇报,演示,讲师,讲座,面试,上课,讲课,会议,幻灯片,震动,培训,课堂,彩排,倒数,时间管理,无线,手表,提醒,时钟,专注,番茄钟,司仪,年会
+遥控器,研讨会,路演,发言,主持人,答辩,汇报,讲师,讲座,面试,上课,讲课,会议,震动,培训,课堂,彩排,倒数,时间管理,无线,手表,提醒,时钟,专注,番茄钟,司仪,年会,秒表,控制器,婚礼,演说
 
 ### 프로모션 텍스트
 
@@ -352,7 +352,7 @@ https://m1zz.github.io/StickyPresenter/zh-Hans/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentación
 
 ### 부제
 
@@ -360,7 +360,7 @@ Guion y cronómetro en pantalla
 
 ### 키워드
 
-mando,distancia,temporizador,cuenta,atrás,conferencia,pomodoro,presentación,ponente,orador,discurso
+mando,distancia,temporizador,cuenta,atrás,conferencia,pomodoro,ponente,orador,discurso,reloj,clase
 
 ### 프로모션 텍스트
 
@@ -420,7 +420,7 @@ https://m1zz.github.io/StickyPresenter/es/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Präsentation
 
 ### 부제
 
@@ -428,7 +428,7 @@ Notizen & Timer für Vorträge
 
 ### 키워드
 
-Fernbedienung,Präsentation,Countdown,Stoppuhr,Redner,Pomodoro,Moderation,Rede,Seminar,Referat,Probe
+Fernbedienung,Countdown,Stoppuhr,Redner,Pomodoro,Moderation,Rede,Seminar,Referat,Probe,Uhr,Webinar
 
 ### 프로모션 텍스트
 
@@ -488,7 +488,7 @@ https://m1zz.github.io/StickyPresenter/de/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter : Présentation
 
 ### 부제
 
@@ -496,7 +496,7 @@ Notes, minuteur et prompteur
 
 ### 키워드
 
-télécommande,présentation,exposé,chronomètre,compte,rebours,pomodoro,conférence,orateur,discours
+télécommande,exposé,chronomètre,compte,rebours,pomodoro,conférence,orateur,discours,montre,séminaire
 
 ### 프로모션 텍스트
 
@@ -556,7 +556,7 @@ https://m1zz.github.io/StickyPresenter/fr/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentazioni
 
 ### 부제
 
@@ -564,7 +564,7 @@ Note, timer e gobbo
 
 ### 키워드
 
-telecomando,presentazione,conto,rovescia,cronometro,pomodoro,relatore,discorso,conferenza,lezione
+telecomando,conto,rovescia,cronometro,pomodoro,relatore,discorso,conferenza,lezione,orologio,aula
 
 ### 프로모션 텍스트
 
@@ -624,7 +624,7 @@ https://m1zz.github.io/StickyPresenter/it/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Apresentação
 
 ### 부제
 
@@ -632,7 +632,7 @@ Notas, timer e teleprompter
 
 ### 키워드
 
-controle,remoto,apresentação,contagem,regressiva,cronômetro,pomodoro,palestra,discurso,aula,ensaio
+controle,remoto,contagem,regressiva,cronômetro,pomodoro,palestra,discurso,aula,ensaio,relógio,TCC
 
 ### 프로모션 텍스트
 
@@ -692,7 +692,7 @@ https://m1zz.github.io/StickyPresenter/pt-BR/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Презентация
 
 ### 부제
 
@@ -700,7 +700,7 @@ StickyPresenter
 
 ### 키워드
 
-пульт,презентация,обратный,отсчет,секундомер,помодоро,доклад,выступление,лекция,семинар,спикер
+пульт,обратный,отсчет,секундомер,помодоро,выступление,лекция,семинар,спикер,часы,совещание,урок
 
 ### 프로모션 텍스트
 
@@ -760,7 +760,7 @@ https://m1zz.github.io/StickyPresenter/ru/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter：演講提詞機
 
 ### 부제
 
@@ -768,7 +768,7 @@ StickyPresenter
 
 ### 키워드
 
-遙控器,倒數,番茄鐘,碼錶,演講,報告,講座,上課,會議,研討會,主持,時間管理,講師,培訓,提案,口試,投影片,無線,發表,彩排,番茄工作法,專注,教學,課堂,講課,時鐘,提醒,面試,學習,倒數器
+遙控器,倒數,番茄鐘,碼錶,報告,講座,上課,會議,研討會,主持,時間管理,講師,培訓,提案,口試,投影片,無線,發表,彩排,番茄工作法,專注,教學,課堂,講課,時鐘,提醒,面試,學習,倒數器,遙控
 
 ### 프로모션 텍스트
 
@@ -828,7 +828,7 @@ https://m1zz.github.io/StickyPresenter/zh-Hant/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: นำเสนองาน
 
 ### 부제
 
@@ -836,7 +836,7 @@ StickyPresenter
 
 ### 키워드
 
-รีโมท,รีโมต,นับถอยหลัง,ไทม์เมอร์,วิทยากร,โพโมโดโร,นำเสนอ,บรรยาย,ประชุม,สัมมนา,สอน,พิธีกร,ซ้อม
+รีโมท,รีโมต,นับถอยหลัง,ไทม์เมอร์,วิทยากร,โพโมโดโร,บรรยาย,ประชุม,สัมมนา,สอน,พิธีกร,ซ้อม,นาฬิกา,ไร้สาย
 
 ### 프로모션 텍스트
 
@@ -896,11 +896,11 @@ https://m1zz.github.io/StickyPresenter/th/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Thuyết trình
 
 ### 부제
 
-Ghi chú, hẹn giờ thuyết trình
+Ghi chú, hẹn giờ trên slide
 
 ### 키워드
 
@@ -964,7 +964,7 @@ https://m1zz.github.io/StickyPresenter/vi/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Prezentace
 
 ### 부제
 
@@ -972,7 +972,7 @@ Poznámky a časovač k řeči
 
 ### 키워드
 
-dálkové,ovládání,ovladač,prezentace,odpočet,stopky,pomodoro,přednáška,projev,porada,seminář,řečník
+dálkové,ovládání,ovladač,odpočet,stopky,pomodoro,přednáška,projev,porada,seminář,řečník,hodinky
 
 ### 프로모션 텍스트
 
@@ -1032,7 +1032,7 @@ https://m1zz.github.io/StickyPresenter/cs/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Præsentation
 
 ### 부제
 
@@ -1040,7 +1040,7 @@ Sedler og timer til oplægget
 
 ### 키워드
 
-fjernbetjening,præsentation,nedtælling,stopur,pomodoro,tale,oplæg,møde,undervisning,forelæsning
+fjernbetjening,nedtælling,stopur,pomodoro,tale,møde,undervisning,forelæsning,ur,trådløs,seminar
 
 ### 프로모션 텍스트
 
@@ -1100,7 +1100,7 @@ https://m1zz.github.io/StickyPresenter/da/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Παρουσίαση
 
 ### 부제
 
@@ -1108,7 +1108,7 @@ StickyPresenter
 
 ### 키워드
 
-τηλεχειριστήριο,παρουσίαση,αντίστροφη,μέτρηση,pomodoro,πρόβα,διάλεξη,σεμινάριο,ομιλητής,μάθημα
+τηλεχειριστήριο,αντίστροφη,μέτρηση,pomodoro,πρόβα,διάλεξη,σεμινάριο,ομιλητής,μάθημα,ρολόι,ασύρματο
 
 ### 프로모션 텍스트
 
@@ -1168,7 +1168,7 @@ https://m1zz.github.io/StickyPresenter/el/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Esitys
 
 ### 부제
 
@@ -1176,7 +1176,7 @@ Laput ja ajastin esitykseen
 
 ### 키워드
 
-kaukosäädin,esitys,lähtölaskenta,sekuntikello,pomodoro,luento,kokous,seminaari,opetus,puhuja
+kaukosäädin,lähtölaskenta,sekuntikello,pomodoro,luento,kokous,seminaari,opetus,puhuja,kello,langaton
 
 ### 프로모션 텍스트
 
@@ -1236,11 +1236,11 @@ https://m1zz.github.io/StickyPresenter/fi/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentasi
 
 ### 부제
 
-Catatan & timer presentasi
+Catatan & timer di atas slide
 
 ### 키워드
 
@@ -1304,7 +1304,7 @@ https://m1zz.github.io/StickyPresenter/id/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentasjon
 
 ### 부제
 
@@ -1312,7 +1312,7 @@ Notater og tidtaker til talen
 
 ### 키워드
 
-fjernkontroll,presentasjon,nedtelling,stoppeklokke,pomodoro,tale,møte,seminar,forelesning,taler
+fjernkontroll,nedtelling,stoppeklokke,pomodoro,møte,seminar,forelesning,taler,klokke,trådløs,webinar
 
 ### 프로모션 텍스트
 
@@ -1372,7 +1372,7 @@ https://m1zz.github.io/StickyPresenter/nb/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentatie
 
 ### 부제
 
@@ -1380,7 +1380,7 @@ Notities en timer voor je talk
 
 ### 키워드
 
-afstandsbediening,presentatie,aftellen,stopwatch,pomodoro,lezing,toespraak,vergadering,college,les
+afstandsbediening,aftellen,stopwatch,pomodoro,lezing,toespraak,vergadering,college,les,horloge,klok
 
 ### 프로모션 텍스트
 
@@ -1440,7 +1440,7 @@ https://m1zz.github.io/StickyPresenter/nl/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Prezentacja
 
 ### 부제
 
@@ -1448,7 +1448,7 @@ Notatki i minutnik na scenę
 
 ### 키워드
 
-pilot,prezentacja,odliczanie,stoper,pomodoro,wystąpienie,przemówienie,wykład,spotkanie,prelegent
+pilot,odliczanie,stoper,pomodoro,wystąpienie,przemówienie,wykład,spotkanie,prelegent,zegarek,webinar
 
 ### 프로모션 텍스트
 
@@ -1508,7 +1508,7 @@ https://m1zz.github.io/StickyPresenter/pl/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Presentation
 
 ### 부제
 
@@ -1516,7 +1516,7 @@ Lappar och timer för talet
 
 ### 키워드
 
-fjärrkontroll,presentation,nedräkning,stoppur,pomodoro,föredrag,möte,seminarium,föreläsning,lektion
+fjärrkontroll,nedräkning,stoppur,pomodoro,föredrag,möte,seminarium,föreläsning,lektion,klocka,talare
 
 ### 프로모션 텍스트
 
@@ -1576,7 +1576,7 @@ https://m1zz.github.io/StickyPresenter/sv/remote.html
 
 ### 이름
 
-StickyPresenter
+StickyPresenter: Sunum
 
 ### 부제
 
@@ -1584,7 +1584,7 @@ Konuşma için not ve süre
 
 ### 키워드
 
-kumanda,uzaktan,geri,sayım,kronometre,pomodoro,sunum,konuşmacı,toplantı,seminer,ders,prova,eğitim
+kumanda,uzaktan,geri,sayım,kronometre,pomodoro,konuşmacı,toplantı,seminer,ders,prova,eğitim,saat
 
 ### 프로모션 텍스트
 
