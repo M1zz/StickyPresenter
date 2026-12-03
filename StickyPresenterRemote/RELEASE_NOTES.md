@@ -4,6 +4,152 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` ▸ `### 앱스토어 (.
 리모컨 앱의 '이 버전의 새로운 기능' 칸에 그대로 올린다.
 Mac 앱 노트는 레포 최상단 `RELEASE_NOTES.md` 에 따로 있다.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+겹치던 안내를 줄여 화면이 더 깔끔해요
+의견 보내는 창이 더 쓰기 쉬워졌어요
+작은 문제를 고쳐 더 안정적이에요
+
+### App Store (en-US)
+
+Cleaner screens with less repeated text
+Sending feedback is now simpler
+Small fixes for a smoother app
+
+### App Store (en-GB)
+
+Cleaner screens with less repeated text
+Sending feedback is now simpler
+Small fixes for a smoother app
+
+### 앱스토어 (일본어)
+
+重複していた案内を減らし、画面がすっきりしました
+ご意見を送る画面が使いやすくなりました
+細かな不具合を直し、より安定しました
+
+### 앱스토어 (zh-Hans)
+
+减少了重复的提示，界面更清爽
+反馈窗口更好用了
+修复了一些小问题，运行更稳定
+
+### 앱스토어 (스페인어)
+
+Pantallas más limpias, sin repeticiones
+Enviar comentarios ahora es más fácil
+Pequeñas correcciones y más estabilidad
+
+### 앱스토어 (독일어)
+
+Aufgeräumtere Ansichten ohne Doppelungen
+Feedback senden ist jetzt einfacher
+Kleine Fehler behoben, stabiler
+
+### 앱스토어 (프랑스어)
+
+Des écrans plus clairs, sans répétitions
+Envoyer un avis est plus simple
+Petites corrections, plus de stabilité
+
+### 앱스토어 (이탈리아어)
+
+Schermate più pulite, senza ripetizioni
+Inviare un feedback è più semplice
+Piccole correzioni, più stabilità
+
+### 앱스토어 (pt-BR)
+
+Telas mais limpas, sem textos repetidos
+Enviar feedback ficou mais simples
+Pequenas correções e mais estabilidade
+
+### 앱스토어 (러시아어)
+
+Экраны стали чище, без повторов
+Отправлять отзывы стало проще
+Мелкие исправления, работа стабильнее
+
+### 앱스토어 (zh-Hant)
+
+減少重複的提示，畫面更清爽
+意見回饋視窗更好用了
+修正了一些小問題，運作更穩定
+
+### 앱스토어 (태국어)
+
+หน้าจอสะอาดตาขึ้น ไม่มีข้อความซ้ำ
+ส่งความคิดเห็นได้ง่ายขึ้น
+แก้ไขจุดเล็ก ๆ ให้เสถียรขึ้น
+
+### 앱스토어 (베트남어)
+
+Màn hình gọn hơn, bớt nội dung lặp lại
+Gửi góp ý giờ đơn giản hơn
+Sửa lỗi nhỏ, hoạt động ổn định hơn
+
+### 앱스토어 (체코어)
+
+Přehlednější obrazovky bez opakování
+Odeslání zpětné vazby je jednodušší
+Drobné opravy a vyšší stabilita
+
+### 앱스토어 (덴마크어)
+
+Renere skærme uden gentagelser
+Det er blevet nemmere at sende feedback
+Små rettelser og bedre stabilitet
+
+### 앱스토어 (그리스어)
+
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Η αποστολή σχολίων έγινε πιο απλή
+Μικρές διορθώσεις, πιο σταθερή χρήση
+
+### 앱스토어 (핀란드어)
+
+Selkeämmät näkymät ilman toistoa
+Palautteen lähettäminen on helpompaa
+Pieniä korjauksia, vakaampi toiminta
+
+### 앱스토어 (인도네시아어)
+
+Layar lebih rapi tanpa teks berulang
+Mengirim masukan kini lebih mudah
+Perbaikan kecil, lebih stabil
+
+### 앱스토어 (노르웨이어(보크말))
+
+Ryddigere skjermer uten gjentakelser
+Det er enklere å sende tilbakemelding
+Små rettelser og bedre stabilitet
+
+### 앱스토어 (네덜란드어)
+
+Rustigere schermen zonder herhaling
+Feedback sturen is nu eenvoudiger
+Kleine verbeteringen, stabieler
+
+### 앱스토어 (폴란드어)
+
+Czytelniejsze ekrany bez powtórzeń
+Wysyłanie opinii jest teraz prostsze
+Drobne poprawki i większa stabilność
+
+### 앱스토어 (스웨덴어)
+
+Renare vyer utan upprepningar
+Det är enklare att skicka feedback
+Små rättningar och bättre stabilitet
+
+### 앱스토어 (튀르키예어)
+
+Tekrarsız, daha sade ekranlar
+Geri bildirim göndermek artık daha kolay
+Küçük düzeltmelerle daha kararlı
+
 ## 1.2.0
 
 ### 앱스토어 (한국어)

@@ -4,6 +4,176 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` ▸ `### 앱스토어 (.
 App Store Connect 의 '이 버전의 새로운 기능' 칸에 그대로 올린다.
 개발자용 상세 기록은 CHANGELOG.md 에 둔다.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+다른 앱이 넘긴 시간으로 타이머를 바로 시작해요
+설정 맨 위에서 Plus와 Pro를 바로 볼 수 있어요
+겹치던 안내를 줄여 화면이 더 깔끔해요
+의견 보내는 창이 더 쓰기 쉬워졌어요
+
+### App Store (en-US)
+
+Start timers sent from other apps
+Plus and Pro now top the Settings list
+Cleaner screens with less repeated text
+Sending feedback is now simpler
+
+### App Store (en-GB)
+
+Start timers sent from other apps
+Plus and Pro now top the Settings list
+Cleaner screens with less repeated text
+Sending feedback is now simpler
+
+### 앱스토어 (일본어)
+
+ほかのアプリから渡された時間でタイマーを開始できます
+設定のいちばん上でPlusとProを確認できます
+重複していた案内を減らし、画面がすっきりしました
+ご意見を送る画面が使いやすくなりました
+
+### 앱스토어 (zh-Hans)
+
+可用其他 App 传来的时间直接开始计时
+Plus 和 Pro 现在位于设置最上方
+减少了重复的提示，界面更清爽
+反馈窗口更好用了
+
+### 앱스토어 (스페인어)
+
+Recibe temporizadores de otras apps
+Plus y Pro ahora están arriba en Ajustes
+Pantallas más limpias, sin repeticiones
+Enviar comentarios ahora es más fácil
+
+### 앱스토어 (독일어)
+
+Timer aus anderen Apps direkt starten
+Einstellungen: Plus und Pro ganz oben
+Aufgeräumtere Ansichten ohne Doppelungen
+Feedback senden ist jetzt einfacher
+
+### 앱스토어 (프랑스어)
+
+Lancez un minuteur depuis une autre app
+Plus et Pro sont en haut des Réglages
+Des écrans plus clairs, sans répétitions
+Envoyer un avis est plus simple
+
+### 앱스토어 (이탈리아어)
+
+Avvia un timer inviato da un'altra app
+Plus e Pro ora in cima alle Impostazioni
+Schermate più pulite, senza ripetizioni
+Inviare un feedback è più semplice
+
+### 앱스토어 (pt-BR)
+
+Inicie um timer enviado por outro app
+Plus e Pro agora no topo dos Ajustes
+Telas mais limpas, sem textos repetidos
+Enviar feedback ficou mais simples
+
+### 앱스토어 (러시아어)
+
+Запускайте таймер из других приложений
+Plus и Pro теперь вверху Настроек
+Экраны стали чище, без повторов
+Отправлять отзывы стало проще
+
+### 앱스토어 (zh-Hant)
+
+可用其他 App 傳來的時間直接開始計時
+Plus 和 Pro 現在位於設定最上方
+減少重複的提示，畫面更清爽
+意見回饋視窗更好用了
+
+### 앱스토어 (태국어)
+
+เริ่มตัวจับเวลาที่ส่งมาจากแอปอื่นได้เลย
+Plus และ Pro อยู่บนสุดของการตั้งค่า
+หน้าจอสะอาดตาขึ้น ไม่มีข้อความซ้ำ
+ส่งความคิดเห็นได้ง่ายขึ้น
+
+### 앱스토어 (베트남어)
+
+Bắt đầu hẹn giờ gửi từ ứng dụng khác
+Plus và Pro nằm ở đầu phần Cài đặt
+Màn hình gọn hơn, bớt nội dung lặp lại
+Gửi góp ý giờ đơn giản hơn
+
+### 앱스토어 (체코어)
+
+Spusťte časovač poslaný z jiné aplikace
+Plus a Pro jsou nahoře v Nastavení
+Přehlednější obrazovky bez opakování
+Odeslání zpětné vazby je jednodušší
+
+### 앱스토어 (덴마크어)
+
+Start en timer sendt fra en anden app
+Plus og Pro øverst i Indstillinger
+Renere skærme uden gentagelser
+Det er blevet nemmere at sende feedback
+
+### 앱스토어 (그리스어)
+
+Ξεκινήστε χρονόμετρο από άλλη εφαρμογή
+Plus και Pro στην κορυφή των Ρυθμίσεων
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Η αποστολή σχολίων έγινε πιο απλή
+
+### 앱스토어 (핀란드어)
+
+Aloita toisen apin lähettämä ajastin
+Plus ja Pro ovat nyt Asetusten kärjessä
+Selkeämmät näkymät ilman toistoa
+Palautteen lähettäminen on helpompaa
+
+### 앱스토어 (인도네시아어)
+
+Mulai timer yang dikirim dari app lain
+Plus dan Pro kini di atas Pengaturan
+Layar lebih rapi tanpa teks berulang
+Mengirim masukan kini lebih mudah
+
+### 앱스토어 (노르웨이어(보크말))
+
+Start en timer sendt fra en annen app
+Plus og Pro står øverst i Innstillinger
+Ryddigere skjermer uten gjentakelser
+Det er enklere å sende tilbakemelding
+
+### 앱스토어 (네덜란드어)
+
+Start een timer vanuit een andere app
+Plus en Pro staan bovenaan Instellingen
+Rustigere schermen zonder herhaling
+Feedback sturen is nu eenvoudiger
+
+### 앱스토어 (폴란드어)
+
+Uruchom minutnik z innej aplikacji
+Plus i Pro są teraz na górze Ustawień
+Czytelniejsze ekrany bez powtórzeń
+Wysyłanie opinii jest teraz prostsze
+
+### 앱스토어 (스웨덴어)
+
+Starta en timer från en annan app
+Plus och Pro överst i Inställningar
+Renare vyer utan upprepningar
+Det är enklare att skicka feedback
+
+### 앱스토어 (튀르키예어)
+
+Başka uygulamadan gelen sayacı başlatın
+Plus ve Pro artık Ayarlar’ın en üstünde
+Tekrarsız, daha sade ekranlar
+Geri bildirim göndermek artık daha kolay
+
 ## 1.2.0
 
 ### 앱스토어 (한국어)
