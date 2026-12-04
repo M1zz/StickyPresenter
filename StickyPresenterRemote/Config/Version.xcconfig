@@ -19,7 +19,7 @@
 //    1 로 되돌리면 그 뒤에 새로 받은 사람까지 Pro 가 된다.
 
 // 사람이 읽는 버전 (App Store 에 보이는 번호)
-MARKETING_VERSION = 1.2.0
+MARKETING_VERSION = 2026.49.1
 
 // 빌드 번호 — 업로드마다 올린다
-CURRENT_PROJECT_VERSION = 15
+CURRENT_PROJECT_VERSION = 16
