@@ -22,7 +22,7 @@ enum WatchStore {
 /// "8:42" · "1:02:30" (언어마다 시스템 타이머 글자와 같은 모양). 멈춰 있을 때의 남은 시간 —
 /// 돌고 있을 때는 시스템 타이머 글자가 센다.
 func clockText(_ seconds: TimeInterval) -> String {
-    let total = Int(seconds.rounded(.up))
+    let total = wholeSeconds(seconds.rounded(.up))
     return Duration.seconds(total)
         .formatted(.time(pattern: total >= 3600 ? .hourMinuteSecond : .minuteSecond))
 }

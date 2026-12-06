@@ -54,6 +54,13 @@ struct WatchTimer: Codable, Equatable, Sendable {
     }
 }
 
+/// 다른 기기가 보낸 초를 정수로 — 망가진 값(NaN · 무한 · 너무 큰 수)이 Int 변환에서 앱을 멈추지 않게
+/// Mac 타이머의 한도(99:59:59) 안쪽으로 묶는다.
+func wholeSeconds(_ seconds: TimeInterval) -> Int {
+    guard seconds.isFinite else { return 0 }
+    return Int(min(max(seconds, -359_999), 359_999))
+}
+
 /// iPhone 이 워치에 보내는 한 장.
 struct WatchSnapshot: Codable, Equatable, Sendable {
     /// Mac 이름 (예: "MacBook Pro").

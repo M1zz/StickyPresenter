@@ -803,7 +803,7 @@ struct TimerRemoteRow: View {
     }
 
     private var spokenRemaining: String {
-        let time = Duration.seconds(Int(timer.remaining))
+        let time = Duration.seconds(wholeSeconds(timer.remaining))
             .formatted(.units(allowed: [.hours, .minutes, .seconds], width: .wide))
         return String(localized: "\(time), \(Int(timer.progress * 100))% 진행")
     }
@@ -950,7 +950,7 @@ struct TimerRemoteRow: View {
     }
 
     private func format(_ t: TimeInterval) -> String {
-        let total = Int(t)
+        let total = wholeSeconds(t)
         let h = total / 3600, m = (total % 3600) / 60, s = total % 60
         return h > 0 ? String(format: "%d:%02d:%02d", h, m, s)
                      : String(format: "%02d:%02d", m, s)

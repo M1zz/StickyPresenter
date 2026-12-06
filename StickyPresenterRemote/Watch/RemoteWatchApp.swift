@@ -187,7 +187,7 @@ struct TimerFace: View {
     }
 
     private var spokenRemaining: String {
-        Duration.seconds(Int(timer.remaining().rounded(.up)))
+        Duration.seconds(wholeSeconds(timer.remaining().rounded(.up)))
             .formatted(.units(allowed: [.hours, .minutes, .seconds], width: .wide))
     }
 }
