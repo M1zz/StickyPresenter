@@ -2,8 +2,8 @@ import Foundation
 
 // MARK: - Remote Control Protocol
 // Mac 앱(StickyPresenter)과 iOS 리모컨 앱이 MultipeerConnectivity 로 주고받는 규약.
-// **이 파일은 리모컨 레포(StickyPresenterRemote)의 Sources/RemoteProtocol.swift 와 글자 하나까지 같아야 한다.**
-// 한쪽만 고치면 디코딩이 깨지므로 필드를 바꿀 때는 양쪽에 똑같이 넣고 둘 다 빌드해 확인할 것.
+// **Mac 앱과 리모컨(StickyPresenterRemote/project.yml)이 이 파일 하나를 함께 컴파일한다** — 사본을 두지 않는다.
+// 옛 버전과도 말이 통해야 하므로 새 필드는 옵셔널(또는 디코딩 기본값)로만 더하고, 고치면 두 앱을 다 빌드해 확인할 것.
 
 public enum RemoteService {
     /// MultipeerConnectivity 서비스 타입.

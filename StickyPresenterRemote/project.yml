@@ -27,6 +27,8 @@ targets:
     sources:
       - path: Sources
       - path: Shared
+      # Mac 앱과 같은 규약 파일 하나를 함께 쓴다 — 사본이 어긋나지 않게.
+      - path: ../Shared/RemoteProtocol.swift
     dependencies:
       - package: LeeoKit
       # Apple Watch 앱을 iPhone 앱 안에 담아 함께 올린다 (Embed Watch Content).
@@ -142,7 +144,7 @@ targets:
     sources:
       - path: Tests
       - path: Sources/PendingCommands.swift
-      - path: Sources/RemoteProtocol.swift
+      - path: ../Shared/RemoteProtocol.swift
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.leeo.StickyPresenter.RemoteTests

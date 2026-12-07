@@ -8,9 +8,11 @@
 
 /* Begin PBXBuildFile section */
 		011EF78ED19A8E55B35492C7 /* ToggleTimerIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4DE89ACB67BC3014305EECC /* ToggleTimerIntent.swift */; };
+		06C96CF0E19E8D7948C0FA28 /* RemoteProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9EE070E32987838405727BC /* RemoteProtocol.swift */; };
 		0E0DBEAD47CAA750BA1AD617 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = CD3A8DBED7284C9A8C1CE062 /* Localizable.strings */; };
 		1481DB9AAEC7E7022BF22462 /* WatchSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA97D4830FE7E6158B38FAFC /* WatchSnapshot.swift */; };
 		157CABBB6EFBC831B38787C6 /* RemoteOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFD392207E8145849F24F519 /* RemoteOnboardingView.swift */; };
+		167330F4F02C476E45C13C54 /* RemoteProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9EE070E32987838405727BC /* RemoteProtocol.swift */; };
 		1DEA0D39CB8D62FB1388DD73 /* WatchSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA97D4830FE7E6158B38FAFC /* WatchSnapshot.swift */; };
 		1FDBCCA0702314E672CA72FC /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = C6070CD61925F65102B62666 /* AppShortcuts.strings */; };
 		27F55089A8A708CBA472AF91 /* RemoteTips.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08E7ECD9C09AE74D3B9F6721 /* RemoteTips.swift */; };
@@ -29,7 +31,6 @@
 		7BD3A7E9B710AA02E9069D4D /* RemoteProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71164E2E48251299244D654E /* RemoteProtocolTests.swift */; };
 		89256DF01077656656DFA199 /* RemotePro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25597B40311655C3E9C5ACC4 /* RemotePro.swift */; };
 		8A75839F453BCEC9CCF6C3AD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A33A3FC5F8ED9CE541B90283 /* Assets.xcassets */; };
-		93BD4E05FE9DEF02262F5731 /* RemoteProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6AAF7A3EC67A8CC4ABB7F9 /* RemoteProtocol.swift */; };
 		94250A6CF4116A0082639AE5 /* WatchDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B783F467929E3F880F8598D /* WatchDemo.swift */; };
 		9FE09D2C06B3B8BE7114CF28 /* RemoteSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = AADBE7A2F16B664DAEDA3C87 /* RemoteSpec.swift */; };
 		A2A056540578E7F6380CAC40 /* RemoteSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D95BE6593C8EFC65AD672D5C /* RemoteSettingsView.swift */; };
@@ -38,7 +39,6 @@
 		B49F4BE36D2E549331EB3A55 /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06CE17928B11C3EEA8AFD59B /* WatchLink.swift */; };
 		C29D81380172F475003E9E0B /* RemotePaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8713B2EB483E4BE99B945BF /* RemotePaywallView.swift */; };
 		C37109C733169D440EDEE771 /* PendingCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = B405F348627AA4B63F0643EA /* PendingCommands.swift */; };
-		C3DEB0D404BC1A4143F7C058 /* RemoteProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6AAF7A3EC67A8CC4ABB7F9 /* RemoteProtocol.swift */; };
 		CF1A60E17E6195AB324E886E /* RemoteWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E253ED5075102DCCF6280DFD /* RemoteWatchApp.swift */; };
 		CF1D12B97B60110D686E803E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7B77448A13F55B6BF25F4C17 /* Assets.xcassets */; };
 		D297397E61389B9B22B9BAB7 /* PendingCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = B405F348627AA4B63F0643EA /* PendingCommands.swift */; };
@@ -139,7 +139,6 @@
 		452EA1882F50C995A7F0A61B /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		4A2A8E4DBFD4F9B0F8AE25A3 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
 		4B15DEB3601EBC5FFE39CBCC /* WatchStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchStore.swift; sourceTree = "<group>"; };
-		4B6AAF7A3EC67A8CC4ABB7F9 /* RemoteProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteProtocol.swift; sourceTree = "<group>"; };
 		4B783F467929E3F880F8598D /* WatchDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDemo.swift; sourceTree = "<group>"; };
 		4CD47D3EE527898BC2AB8BB9 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		4F8E53AEF1F8D8EEEFE1C08C /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = sv.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -223,6 +222,7 @@
 		B46BC32350CF8FC989D82B2F /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/AppShortcuts.strings"; sourceTree = "<group>"; };
 		B4860F21522FCE6B7D5E6C72 /* TimerComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerComplication.swift; sourceTree = "<group>"; };
 		B4DE8A9CCE723F1D0551FE1E /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		B9EE070E32987838405727BC /* RemoteProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteProtocol.swift; sourceTree = "<group>"; };
 		BA4E3942A79FA6D30381AA4E /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		BA769C01C2EDE501C818FEEC /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		BA91018B9FE738B5B1DE30D2 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -294,7 +294,6 @@
 				DFD392207E8145849F24F519 /* RemoteOnboardingView.swift */,
 				F8713B2EB483E4BE99B945BF /* RemotePaywallView.swift */,
 				25597B40311655C3E9C5ACC4 /* RemotePro.swift */,
-				4B6AAF7A3EC67A8CC4ABB7F9 /* RemoteProtocol.swift */,
 				D95BE6593C8EFC65AD672D5C /* RemoteSettingsView.swift */,
 				07EC8BC453356805648721C7 /* RemoteShortcuts.swift */,
 				AADBE7A2F16B664DAEDA3C87 /* RemoteSpec.swift */,
@@ -332,6 +331,14 @@
 			path = Watch;
 			sourceTree = "<group>";
 		};
+		781585382D6576CC2DCDC67C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B9EE070E32987838405727BC /* RemoteProtocol.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
 		8B05D2847EB91326423F199B /* WatchWidget */ = {
 			isa = PBXGroup;
 			children = (
@@ -357,6 +364,7 @@
 				9436FDA3E4266209C6DBE6B2 /* Config */,
 				E7489590742DCB52E1A37056 /* Shared */,
 				16C08B0AB27E62581F7DD00B /* Sources */,
+				DCA31628B631421C3529F489 /* StickyPresenter */,
 				CCBF5A16044557C2D36FF5F8 /* Tests */,
 				6F8073D716990804CF48CC39 /* Watch */,
 				8B05D2847EB91326423F199B /* WatchWidget */,
@@ -371,6 +379,15 @@
 				71164E2E48251299244D654E /* RemoteProtocolTests.swift */,
 			);
 			path = Tests;
+			sourceTree = "<group>";
+		};
+		DCA31628B631421C3529F489 /* StickyPresenter */ = {
+			isa = PBXGroup;
+			children = (
+				781585382D6576CC2DCDC67C /* Shared */,
+			);
+			name = StickyPresenter;
+			path = ..;
 			sourceTree = "<group>";
 		};
 		E7489590742DCB52E1A37056 /* Shared */ = {
@@ -579,7 +596,7 @@
 				157CABBB6EFBC831B38787C6 /* RemoteOnboardingView.swift in Sources */,
 				C29D81380172F475003E9E0B /* RemotePaywallView.swift in Sources */,
 				89256DF01077656656DFA199 /* RemotePro.swift in Sources */,
-				C3DEB0D404BC1A4143F7C058 /* RemoteProtocol.swift in Sources */,
+				06C96CF0E19E8D7948C0FA28 /* RemoteProtocol.swift in Sources */,
 				A2A056540578E7F6380CAC40 /* RemoteSettingsView.swift in Sources */,
 				42A175D7F46F1A95CFD69653 /* RemoteShortcuts.swift in Sources */,
 				9FE09D2C06B3B8BE7114CF28 /* RemoteSpec.swift in Sources */,
@@ -595,7 +612,7 @@
 			files = (
 				2AC4034403D1D897AF5D9D40 /* PendingCommandQueueTests.swift in Sources */,
 				D297397E61389B9B22B9BAB7 /* PendingCommands.swift in Sources */,
-				93BD4E05FE9DEF02262F5731 /* RemoteProtocol.swift in Sources */,
+				167330F4F02C476E45C13C54 /* RemoteProtocol.swift in Sources */,
 				7BD3A7E9B710AA02E9069D4D /* RemoteProtocolTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
