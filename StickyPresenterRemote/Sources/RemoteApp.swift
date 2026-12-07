@@ -90,7 +90,7 @@ struct RemoteRootView: View {
             } result: {
                 RemoteStatusPane()
             }
-                .navigationTitle("Remote Controller")
+                .navigationTitle("")
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar {
                     ToolbarItem(placement: .topBarLeading) {

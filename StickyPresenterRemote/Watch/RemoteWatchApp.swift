@@ -58,7 +58,7 @@ struct RemoteWatchView: View {
                     waiting
                 }
             }
-            .navigationTitle(link.snapshot?.host ?? "Remote Controller")
+            .navigationTitle(link.snapshot?.host ?? "")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 // 조종이 안 될 때(iPhone 이 Mac 과 끊김)는 버튼을 감추고 그 자리에 이유를 둔다.
