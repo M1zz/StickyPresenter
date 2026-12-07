@@ -443,3 +443,19 @@
 "settings.importNotes" = "导入便签…";
 "settings.notes" = "便签";
 "plan.shortcuts.dialog" = "通过快捷指令和 Siri 开始需要 StickyPresenter Pro。请在 Mac 上查看。";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "添加便签";
+"intent.addNote.description" = "用收到的文字在屏幕上贴一张便签，App 不会跳到前面挡住演示画面。";
+"intent.addNote.body" = "内容";
+"intent.addNote.prompt" = "便签上写什么？";
+"intent.addNote.done" = "便签贴好了。";
+"intent.addNote.summary ${body}" = "添加便签：${body}";
+"intent.addNote.short" = "添加便签";
+"plan.notes.dialog" = "免费便签已用完。请在 Mac 上查看方案。";
+"intent.remaining.title" = "剩余时间";
+"intent.remaining.description" = "告诉你正在运行的计时器还剩多少时间，并以秒返回。";
+"intent.remaining.running %@ %@" = "“%1$@”还剩%2$@。";
+"intent.remaining.paused %@ %@" = "“%1$@”已暂停，还剩%2$@。";
+"intent.remaining.none" = "没有正在运行的计时器。";
+"intent.remaining.short" = "剩余时间";

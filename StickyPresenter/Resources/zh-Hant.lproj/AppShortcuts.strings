@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "在 ${applicationName} 新增便利貼";
 "Add a note in ${applicationName}" = "在 ${applicationName} 加一則便利貼";
 "Show timers in ${applicationName}" = "在 ${applicationName} 顯示計時器";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "在${applicationName}裡寫張便利貼";
+"Note something down in ${applicationName}" = "用${applicationName}記一下";
+"How much time is left in ${applicationName}" = "${applicationName}還剩多少時間";
+"Time left in ${applicationName}" = "${applicationName}還剩幾分鐘";

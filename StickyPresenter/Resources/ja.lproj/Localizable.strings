@@ -443,3 +443,19 @@
 "settings.importNotes" = "付箋を読み込む…";
 "settings.notes" = "付箋";
 "plan.shortcuts.dialog" = "ショートカット・Siriからの開始はStickyPresenter Proで使えます。Macの画面をご確認ください。";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "ノートを追加";
+"intent.addNote.description" = "受け取ったテキストで画面に付箋を貼ります。アプリは前面に出ないので発表画面を隠しません。";
+"intent.addNote.body" = "内容";
+"intent.addNote.prompt" = "ノートに何と書きますか？";
+"intent.addNote.done" = "ノートを貼りました。";
+"intent.addNote.summary ${body}" = "ノートを追加：${body}";
+"intent.addNote.short" = "ノートを追加";
+"plan.notes.dialog" = "無料で貼れるノートの上限に達しました。Mac の画面でプランをご確認ください。";
+"intent.remaining.title" = "残り時間";
+"intent.remaining.description" = "動いているタイマーの残り時間を伝え、秒数で返します。";
+"intent.remaining.running %@ %@" = "「%1$@」はあと%2$@です。";
+"intent.remaining.paused %@ %@" = "「%1$@」は一時停止中で、あと%2$@です。";
+"intent.remaining.none" = "動いているタイマーはありません。";
+"intent.remaining.short" = "残り時間";

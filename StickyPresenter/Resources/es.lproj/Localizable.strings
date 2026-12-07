@@ -443,3 +443,19 @@
 "settings.importNotes" = "Importar notas…";
 "settings.notes" = "Notas";
 "plan.shortcuts.dialog" = "Iniciar desde Atajos y Siri viene con StickyPresenter Pro. Echa un vistazo a tu Mac.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Añadir nota";
+"intent.addNote.description" = "Pega en la pantalla una nota con tu texto sin traer la app al frente.";
+"intent.addNote.body" = "Texto";
+"intent.addNote.prompt" = "¿Qué pongo en la nota?";
+"intent.addNote.done" = "Tu nota ya está en la pantalla.";
+"intent.addNote.summary ${body}" = "Añadir nota: ${body}";
+"intent.addNote.short" = "Añadir nota";
+"plan.notes.dialog" = "Llegaste al límite de notas gratis. Mira los planes en tu Mac.";
+"intent.remaining.title" = "Tiempo restante";
+"intent.remaining.description" = "Te dice cuánto le queda al temporizador en marcha y lo devuelve en segundos.";
+"intent.remaining.running %@ %@" = "A «%1$@» le quedan %2$@.";
+"intent.remaining.paused %@ %@" = "«%1$@» está en pausa, quedan %2$@.";
+"intent.remaining.none" = "No hay ningún temporizador en marcha.";
+"intent.remaining.short" = "Tiempo restante";

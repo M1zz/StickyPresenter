@@ -443,3 +443,19 @@
 "settings.importNotes" = "Импортировать заметки…";
 "settings.notes" = "Заметки";
 "plan.shortcuts.dialog" = "Запуск из Быстрых команд и Siri доступен в StickyPresenter Pro. Посмотрите на экран Mac.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Добавить заметку";
+"intent.addNote.description" = "Прикрепляет на экран заметку с вашим текстом, не выводя приложение на передний план.";
+"intent.addNote.body" = "Текст";
+"intent.addNote.prompt" = "Что написать в заметке?";
+"intent.addNote.done" = "Заметка на экране.";
+"intent.addNote.summary ${body}" = "Добавить заметку: ${body}";
+"intent.addNote.short" = "Добавить заметку";
+"plan.notes.dialog" = "Лимит бесплатных заметок исчерпан. Посмотрите тарифы на Mac.";
+"intent.remaining.title" = "Оставшееся время";
+"intent.remaining.description" = "Сообщает, сколько осталось на запущенном таймере, и возвращает это в секундах.";
+"intent.remaining.running %@ %@" = "На таймере «%1$@» осталось %2$@.";
+"intent.remaining.paused %@ %@" = "Таймер «%1$@» на паузе, осталось %2$@.";
+"intent.remaining.none" = "Нет запущенных таймеров.";
+"intent.remaining.short" = "Сколько осталось";

@@ -443,3 +443,19 @@
 "settings.importNotes" = "Importovat poznámky…";
 "settings.notes" = "Poznámky";
 "plan.shortcuts.dialog" = "Spouštění ze Zkratek a Siri je součástí StickyPresenter Pro. Podívejte se na svůj Mac.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Přidat poznámku";
+"intent.addNote.description" = "Přilepí na obrazovku poznámku s vaším textem, aniž by aplikaci přenesl do popředí.";
+"intent.addNote.body" = "Text";
+"intent.addNote.prompt" = "Co mám na poznámku napsat?";
+"intent.addNote.done" = "Poznámka je na obrazovce.";
+"intent.addNote.summary ${body}" = "Přidat poznámku: ${body}";
+"intent.addNote.short" = "Přidat poznámku";
+"plan.notes.dialog" = "Dosáhli jste limitu poznámek zdarma. Tarify najdete na Macu.";
+"intent.remaining.title" = "Zbývající čas";
+"intent.remaining.description" = "Řekne, kolik času zbývá běžícímu časovači, a vrátí ho v sekundách.";
+"intent.remaining.running %@ %@" = "Časovači „%1$@“ zbývá %2$@.";
+"intent.remaining.paused %@ %@" = "„%1$@“ je pozastavený, zbývá %2$@.";
+"intent.remaining.none" = "Neběží žádný časovač.";
+"intent.remaining.short" = "Zbývá";

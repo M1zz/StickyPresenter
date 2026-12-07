@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "${applicationName}で新しい付箋を作成";
 "Add a note in ${applicationName}" = "${applicationName}にメモを追加";
 "Show timers in ${applicationName}" = "${applicationName}でタイマーを表示";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "${applicationName}にメモを書いて";
+"Note something down in ${applicationName}" = "${applicationName}でメモを追加";
+"How much time is left in ${applicationName}" = "${applicationName}の残り時間は？";
+"Time left in ${applicationName}" = "${applicationName}であと何分？";

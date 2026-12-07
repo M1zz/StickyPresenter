@@ -443,3 +443,19 @@
 "settings.importNotes" = "Notizen importieren …";
 "settings.notes" = "Notizen";
 "plan.shortcuts.dialog" = "Starten per Kurzbefehl und Siri gibt es mit StickyPresenter Pro. Sieh dir dazu deinen Mac an.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Notiz hinzufügen";
+"intent.addNote.description" = "Heftet eine Notiz mit deinem Text auf den Bildschirm, ohne die App nach vorn zu holen.";
+"intent.addNote.body" = "Text";
+"intent.addNote.prompt" = "Was soll auf der Notiz stehen?";
+"intent.addNote.done" = "Deine Notiz hängt auf dem Bildschirm.";
+"intent.addNote.summary ${body}" = "Notiz hinzufügen: ${body}";
+"intent.addNote.short" = "Notiz hinzufügen";
+"plan.notes.dialog" = "Du hast die kostenlosen Notizen aufgebraucht. Sieh dir die Pläne auf deinem Mac an.";
+"intent.remaining.title" = "Verbleibende Zeit";
+"intent.remaining.description" = "Sagt dir, wie viel Zeit der laufende Timer noch hat, und gibt sie in Sekunden zurück.";
+"intent.remaining.running %@ %@" = "„%1$@“ läuft noch %2$@.";
+"intent.remaining.paused %@ %@" = "„%1$@“ ist pausiert, noch %2$@.";
+"intent.remaining.none" = "Es läuft kein Timer.";
+"intent.remaining.short" = "Restzeit";

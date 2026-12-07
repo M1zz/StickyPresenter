@@ -443,3 +443,19 @@
 "settings.importNotes" = "輸入便利貼⋯";
 "settings.notes" = "便利貼";
 "plan.shortcuts.dialog" = "透過捷徑和 Siri 開始需要 StickyPresenter Pro。請在 Mac 上查看。";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "新增便利貼";
+"intent.addNote.description" = "用收到的文字在螢幕上貼一張便利貼，App 不會跳到前面擋住簡報畫面。";
+"intent.addNote.body" = "內容";
+"intent.addNote.prompt" = "便利貼上要寫什麼？";
+"intent.addNote.done" = "便利貼貼好了。";
+"intent.addNote.summary ${body}" = "新增便利貼：${body}";
+"intent.addNote.short" = "新增便利貼";
+"plan.notes.dialog" = "免費便利貼已用完。請在 Mac 上查看方案。";
+"intent.remaining.title" = "剩餘時間";
+"intent.remaining.description" = "告訴你正在執行的計時器還剩多少時間，並以秒傳回。";
+"intent.remaining.running %@ %@" = "「%1$@」還剩%2$@。";
+"intent.remaining.paused %@ %@" = "「%1$@」已暫停，還剩%2$@。";
+"intent.remaining.none" = "沒有正在執行的計時器。";
+"intent.remaining.short" = "剩餘時間";

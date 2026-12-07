@@ -443,3 +443,19 @@
 "settings.importNotes" = "Tuo muistilappuja…";
 "settings.notes" = "Muistilaput";
 "plan.shortcuts.dialog" = "Käynnistys Pikakomennoilla ja Sirillä kuuluu StickyPresenter Prohon. Katso Macin näyttöä.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Lisää muistilappu";
+"intent.addNote.description" = "Kiinnittää näytölle muistilapun tekstilläsi tuomatta sovellusta etualalle.";
+"intent.addNote.body" = "Teksti";
+"intent.addNote.prompt" = "Mitä muistilappuun kirjoitetaan?";
+"intent.addNote.done" = "Muistilappu on näytöllä.";
+"intent.addNote.summary ${body}" = "Lisää muistilappu: ${body}";
+"intent.addNote.short" = "Lisää lappu";
+"plan.notes.dialog" = "Ilmaiset muistilaput on käytetty. Katso tilaukset Macista.";
+"intent.remaining.title" = "Aikaa jäljellä";
+"intent.remaining.description" = "Kertoo, paljonko käynnissä olevassa ajastimessa on aikaa jäljellä, ja palauttaa sen sekunteina.";
+"intent.remaining.running %@ %@" = "Ajastimessa ”%1$@” on jäljellä %2$@.";
+"intent.remaining.paused %@ %@" = "”%1$@” on tauolla, jäljellä %2$@.";
+"intent.remaining.none" = "Mikään ajastin ei ole käynnissä.";
+"intent.remaining.short" = "Aikaa jäljellä";

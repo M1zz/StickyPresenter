@@ -8,6 +8,7 @@ import CoreSpotlight
 //
 // 동작은 메뉴·단축키가 부르는 것과 **같은 함수**를 부른다 — 단축어만 다르게 움직이지 않도록.
 // 메뉴 막대 앱이라 꺼져 있으면 켜야 하므로 모두 openAppWhenRun = true.
+// 다만 글을 받아 노트를 붙이는 일 · 남은 시간을 묻는 일은 앞으로 나오지 않고 대답만 한다(발표 화면을 가리지 않게).
 // 문구 번역: 제목은 Localizable.strings, 호출 문장은 AppShortcuts.strings.
 
 struct StartTimerIntent: AppIntent {
@@ -60,6 +61,62 @@ struct NewStickyNoteIntent: AppIntent {
         guard Gate.open(.shortcuts) else { throw ShortcutsLocked() }
         NoteManager.shared.addNoteAtRandomPosition()
         return .result()
+    }
+}
+
+/// "StickyPresenter에 노트 추가" — Siri 가 "노트에 뭐라고 적을까요?" 묻고, 받은 글로 노트를 붙인다.
+/// 다른 앱 · 단축어가 만든 글(회의 메모 · 대본 한 줄)도 그대로 받는다. 붙인 노트를 돌려준다.
+/// 단축어로 하는 일이라 Pro, 노트 수 한도도 메뉴에서 붙일 때와 같다(막히면 Mac 에 페이월).
+struct AddNoteIntent: AppIntent {
+    static var title: LocalizedStringResource = "intent.addNote.title"
+    static var description = IntentDescription("intent.addNote.description")
+    static var openAppWhenRun = false
+
+    @Parameter(title: "intent.addNote.body", inputOptions: String.IntentInputOptions(multiline: true),
+               requestValueDialog: IntentDialog("intent.addNote.prompt"))
+    var body: String
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("intent.addNote.summary \(\.$body)")
+    }
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<NoteEntity> & ProvidesDialog {
+        guard Gate.open(.shortcuts) else { throw ShortcutsLocked() }
+        let text = body.trimmingCharacters(in: .whitespacesAndNewlines)
+        let manager = NoteManager.shared
+        let before = manager.notes.count
+        manager.addNoteAtRandomPosition(text: text)
+        guard manager.notes.count > before, let note = manager.notes.last else { throw NoteLimitReached() }
+        return .result(value: NoteEntity(id: note.id, text: note.text), dialog: "intent.addNote.done")
+    }
+}
+
+/// 무료 노트 수에 닿아 붙이지 못했다. Mac 에는 페이월이 떠 있다.
+struct NoteLimitReached: Error, CustomLocalizedStringResourceConvertible {
+    var localizedStringResource: LocalizedStringResource { "plan.notes.dialog" }
+}
+
+/// "StickyPresenter 남은 시간?" — 돌고 있는 타이머의 남은 시간을 말하고 초로 돌려준다(다음 동작에 숫자로 넘어간다).
+/// 돌고 있는 것이 없으면 멈춘 타이머 중 끝나지 않은 첫 것. 보는 일이라 잠그지 않는다.
+struct RemainingTimeIntent: AppIntent {
+    static var title: LocalizedStringResource = "intent.remaining.title"
+    static var description = IntentDescription("intent.remaining.description")
+    static var openAppWhenRun = false
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<Int> & ProvidesDialog {
+        let entries = NoteManager.shared.timerListManager.entries
+        guard let entry = entries.first(where: \.isRunning) ?? entries.first(where: { !$0.isFinished }) else {
+            return .result(value: 0, dialog: "intent.remaining.none")
+        }
+        let seconds = Int(entry.remaining.rounded(.up))
+        let left = RemainingText.spoken(seconds)
+        let name = entry.displayName.isEmpty ? shortTimeLabel(entry.targetSeconds) : entry.displayName
+        let dialog: LocalizedStringResource = entry.isRunning
+            ? "intent.remaining.running \(name) \(left)"
+            : "intent.remaining.paused \(name) \(left)"
+        return .result(value: seconds, dialog: IntentDialog(dialog))
     }
 }
 
@@ -198,10 +255,28 @@ struct StickyPresenterShortcuts: AppShortcutsProvider {
             intent: NewStickyNoteIntent(),
             phrases: [
                 "New sticky note in \(.applicationName)",
-                "Add a note in \(.applicationName)",
             ],
             shortTitle: "intent.note.short",
             systemImageName: "note.text.badge.plus"
+        )
+        AppShortcut(
+            intent: AddNoteIntent(),
+            phrases: [
+                "Add a note in \(.applicationName)",
+                "Write a note in \(.applicationName)",
+                "Note something down in \(.applicationName)",
+            ],
+            shortTitle: "intent.addNote.short",
+            systemImageName: "note.text"
+        )
+        AppShortcut(
+            intent: RemainingTimeIntent(),
+            phrases: [
+                "How much time is left in \(.applicationName)",
+                "Time left in \(.applicationName)",
+            ],
+            shortTitle: "intent.remaining.short",
+            systemImageName: "hourglass"
         )
         AppShortcut(
             intent: ShowTimersIntent(),

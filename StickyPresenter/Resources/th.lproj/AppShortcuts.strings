@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "สร้างโน้ตใหม่ใน ${applicationName}";
 "Add a note in ${applicationName}" = "เพิ่มโน้ตใน ${applicationName}";
 "Show timers in ${applicationName}" = "แสดงตัวจับเวลาใน ${applicationName}";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "เขียนโน้ตใน ${applicationName}";
+"Note something down in ${applicationName}" = "จดอะไรสักอย่างใน ${applicationName}";
+"How much time is left in ${applicationName}" = "${applicationName} เหลือเวลาเท่าไร";
+"Time left in ${applicationName}" = "${applicationName} เหลืออีกกี่นาที";

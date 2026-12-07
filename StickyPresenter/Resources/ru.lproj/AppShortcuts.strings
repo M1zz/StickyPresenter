@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "Новая заметка в ${applicationName}";
 "Add a note in ${applicationName}" = "Добавить заметку в ${applicationName}";
 "Show timers in ${applicationName}" = "Показать таймеры в ${applicationName}";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "Напиши заметку в ${applicationName}";
+"Note something down in ${applicationName}" = "Запиши в ${applicationName}";
+"How much time is left in ${applicationName}" = "Сколько осталось в ${applicationName}";
+"Time left in ${applicationName}" = "Сколько минут осталось в ${applicationName}";

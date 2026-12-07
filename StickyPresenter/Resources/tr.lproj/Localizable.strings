@@ -443,3 +443,19 @@
 "settings.importNotes" = "Notları içe aktar…";
 "settings.notes" = "Notlar";
 "plan.shortcuts.dialog" = "Kestirmeler ve Siri ile başlatma StickyPresenter Pro ile gelir. Mac’inize bir göz atın.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Not ekle";
+"intent.addNote.description" = "Metninle ekrana bir not yapıştırır, uygulamayı öne getirmez.";
+"intent.addNote.body" = "Metin";
+"intent.addNote.prompt" = "Nota ne yazayım?";
+"intent.addNote.done" = "Not ekranda.";
+"intent.addNote.summary ${body}" = "Not ekle: ${body}";
+"intent.addNote.short" = "Not ekle";
+"plan.notes.dialog" = "Ücretsiz not sınırına ulaştın. Planlara Mac’inden bakabilirsin.";
+"intent.remaining.title" = "Kalan süre";
+"intent.remaining.description" = "Çalışan zamanlayıcıda ne kadar süre kaldığını söyler ve saniye olarak verir.";
+"intent.remaining.running %@ %@" = "“%1$@” için %2$@ kaldı.";
+"intent.remaining.paused %@ %@" = "“%1$@” duraklatıldı, %2$@ kaldı.";
+"intent.remaining.none" = "Çalışan zamanlayıcı yok.";
+"intent.remaining.short" = "Kalan süre";

@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "Ny lapp i ${applicationName}";
 "Add a note in ${applicationName}" = "Lägg till en lapp i ${applicationName}";
 "Show timers in ${applicationName}" = "Visa timers i ${applicationName}";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "Skriv en anteckning i ${applicationName}";
+"Note something down in ${applicationName}" = "Anteckna något i ${applicationName}";
+"How much time is left in ${applicationName}" = "Hur mycket tid är kvar i ${applicationName}?";
+"Time left in ${applicationName}" = "Tid kvar i ${applicationName}";

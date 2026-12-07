@@ -443,3 +443,19 @@
 "settings.importNotes" = "노트 불러오기…";
 "settings.notes" = "노트";
 "plan.shortcuts.dialog" = "단축어 · Siri로 시작하기는 StickyPresenter Pro에서 열려요. Mac 화면을 확인해 주세요.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "노트 추가";
+"intent.addNote.description" = "받은 글로 화면에 스티키 노트를 붙입니다. 앞으로 나오지 않아 발표 화면을 가리지 않아요.";
+"intent.addNote.body" = "내용";
+"intent.addNote.prompt" = "노트에 뭐라고 적을까요?";
+"intent.addNote.done" = "노트를 붙였어요.";
+"intent.addNote.summary ${body}" = "노트 추가: ${body}";
+"intent.addNote.short" = "노트 추가";
+"plan.notes.dialog" = "무료로 붙일 수 있는 노트를 다 썼어요. Mac 화면에서 요금제를 확인해 주세요.";
+"intent.remaining.title" = "남은 시간";
+"intent.remaining.description" = "돌고 있는 타이머의 남은 시간을 알려 주고, 초로 돌려줍니다.";
+"intent.remaining.running %@ %@" = "‘%1$@’ 타이머가 %2$@ 남았어요.";
+"intent.remaining.paused %@ %@" = "‘%1$@’ 타이머는 멈춰 있어요. %2$@ 남았어요.";
+"intent.remaining.none" = "돌고 있는 타이머가 없어요.";
+"intent.remaining.short" = "남은 시간";

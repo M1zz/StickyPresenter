@@ -443,3 +443,19 @@
 "settings.importNotes" = "นำเข้าโน้ต…";
 "settings.notes" = "โน้ต";
 "plan.shortcuts.dialog" = "การเริ่มจากคำสั่งลัดและ Siri มีใน StickyPresenter Pro โปรดดูที่หน้าจอ Mac";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "เพิ่มโน้ต";
+"intent.addNote.description" = "แปะโน้ตพร้อมข้อความของคุณบนหน้าจอ โดยไม่ดึงแอปขึ้นมาบังสไลด์";
+"intent.addNote.body" = "ข้อความ";
+"intent.addNote.prompt" = "จะเขียนอะไรในโน้ต";
+"intent.addNote.done" = "แปะโน้ตแล้ว";
+"intent.addNote.summary ${body}" = "เพิ่มโน้ต: ${body}";
+"intent.addNote.short" = "เพิ่มโน้ต";
+"plan.notes.dialog" = "ใช้โน้ตฟรีครบแล้ว ดูแผนได้ที่หน้าจอ Mac";
+"intent.remaining.title" = "เวลาที่เหลือ";
+"intent.remaining.description" = "บอกเวลาที่เหลือของตัวจับเวลาที่กำลังเดิน และส่งค่ากลับเป็นวินาที";
+"intent.remaining.running %@ %@" = "“%1$@” เหลืออีก %2$@";
+"intent.remaining.paused %@ %@" = "“%1$@” หยุดอยู่ เหลืออีก %2$@";
+"intent.remaining.none" = "ไม่มีตัวจับเวลาที่กำลังเดิน";
+"intent.remaining.short" = "เวลาที่เหลือ";

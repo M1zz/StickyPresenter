@@ -443,3 +443,19 @@
 "settings.importNotes" = "Importera lappar…";
 "settings.notes" = "Lappar";
 "plan.shortcuts.dialog" = "Att starta från Genvägar och Siri ingår i StickyPresenter Pro. Titta på din Mac.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Lägg till anteckning";
+"intent.addNote.description" = "Sätter upp en anteckning med din text på skärmen utan att ta fram appen.";
+"intent.addNote.body" = "Text";
+"intent.addNote.prompt" = "Vad ska det stå på anteckningen?";
+"intent.addNote.done" = "Din anteckning sitter på skärmen.";
+"intent.addNote.summary ${body}" = "Lägg till anteckning: ${body}";
+"intent.addNote.short" = "Lägg till anteckning";
+"plan.notes.dialog" = "Du har nått gränsen för gratis anteckningar. Se abonnemangen på din Mac.";
+"intent.remaining.title" = "Återstående tid";
+"intent.remaining.description" = "Berättar hur mycket tid som är kvar på den pågående timern och returnerar det i sekunder.";
+"intent.remaining.running %@ %@" = "Det är %2$@ kvar på ”%1$@”.";
+"intent.remaining.paused %@ %@" = "”%1$@” är pausad med %2$@ kvar.";
+"intent.remaining.none" = "Ingen timer är igång.";
+"intent.remaining.short" = "Tid kvar";

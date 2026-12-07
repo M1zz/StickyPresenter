@@ -443,3 +443,19 @@
 "settings.importNotes" = "Importuj notatki…";
 "settings.notes" = "Notatki";
 "plan.shortcuts.dialog" = "Uruchamianie ze Skrótów i Siri jest w StickyPresenter Pro. Zajrzyj na ekran Maca.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Dodaj notatkę";
+"intent.addNote.description" = "Przykleja na ekranie notatkę z twoim tekstem, nie wysuwając aplikacji na wierzch.";
+"intent.addNote.body" = "Treść";
+"intent.addNote.prompt" = "Co napisać na notatce?";
+"intent.addNote.done" = "Notatka jest na ekranie.";
+"intent.addNote.summary ${body}" = "Dodaj notatkę: ${body}";
+"intent.addNote.short" = "Dodaj notatkę";
+"plan.notes.dialog" = "Osiągnięto limit darmowych notatek. Sprawdź plany na Macu.";
+"intent.remaining.title" = "Pozostały czas";
+"intent.remaining.description" = "Mówi, ile czasu zostało na działającym minutniku, i zwraca to w sekundach.";
+"intent.remaining.running %@ %@" = "Na „%1$@” zostało %2$@.";
+"intent.remaining.paused %@ %@" = "„%1$@” jest wstrzymany, zostało %2$@.";
+"intent.remaining.none" = "Żaden minutnik nie działa.";
+"intent.remaining.short" = "Ile zostało";

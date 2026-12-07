@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "Nová poznámka v ${applicationName}";
 "Add a note in ${applicationName}" = "Přidat poznámku v ${applicationName}";
 "Show timers in ${applicationName}" = "Zobrazit časovače v ${applicationName}";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "Napiš poznámku do ${applicationName}";
+"Note something down in ${applicationName}" = "Poznamenej si něco v ${applicationName}";
+"How much time is left in ${applicationName}" = "Kolik času zbývá v ${applicationName}?";
+"Time left in ${applicationName}" = "Zbývající čas v ${applicationName}";

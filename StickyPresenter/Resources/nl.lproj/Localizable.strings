@@ -443,3 +443,19 @@
 "settings.importNotes" = "Notities importeren…";
 "settings.notes" = "Notities";
 "plan.shortcuts.dialog" = "Starten via Opdrachten en Siri zit in StickyPresenter Pro. Kijk even op je Mac.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Notitie toevoegen";
+"intent.addNote.description" = "Plakt een notitie met je tekst op het scherm zonder de app naar voren te halen.";
+"intent.addNote.body" = "Tekst";
+"intent.addNote.prompt" = "Wat moet er op de notitie staan?";
+"intent.addNote.done" = "Je notitie staat op het scherm.";
+"intent.addNote.summary ${body}" = "Notitie toevoegen: ${body}";
+"intent.addNote.short" = "Notitie toevoegen";
+"plan.notes.dialog" = "Je hebt het maximum aantal gratis notities bereikt. Bekijk de abonnementen op je Mac.";
+"intent.remaining.title" = "Resterende tijd";
+"intent.remaining.description" = "Vertelt hoeveel tijd de lopende timer nog heeft en geeft dat terug in seconden.";
+"intent.remaining.running %@ %@" = "Nog %2$@ op ‘%1$@’.";
+"intent.remaining.paused %@ %@" = "‘%1$@’ is gepauzeerd, nog %2$@.";
+"intent.remaining.none" = "Er loopt geen timer.";
+"intent.remaining.short" = "Tijd over";

@@ -443,3 +443,19 @@
 "settings.importNotes" = "Importer notater …";
 "settings.notes" = "Notater";
 "plan.shortcuts.dialog" = "Start fra Snarveier og Siri følger med StickyPresenter Pro. Ta en titt på Macen.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Legg til notat";
+"intent.addNote.description" = "Fester et notat med teksten din på skjermen uten å hente appen frem.";
+"intent.addNote.body" = "Tekst";
+"intent.addNote.prompt" = "Hva skal stå på notatet?";
+"intent.addNote.done" = "Notatet ditt er på skjermen.";
+"intent.addNote.summary ${body}" = "Legg til notat: ${body}";
+"intent.addNote.short" = "Legg til notat";
+"plan.notes.dialog" = "Du har nådd grensen for gratis notater. Se abonnementene på Macen.";
+"intent.remaining.title" = "Gjenværende tid";
+"intent.remaining.description" = "Forteller hvor mye tid den aktive tidtakeren har igjen, og returnerer det i sekunder.";
+"intent.remaining.running %@ %@" = "Det er %2$@ igjen på «%1$@».";
+"intent.remaining.paused %@ %@" = "«%1$@» er satt på pause med %2$@ igjen.";
+"intent.remaining.none" = "Ingen tidtaker går.";
+"intent.remaining.short" = "Tid igjen";

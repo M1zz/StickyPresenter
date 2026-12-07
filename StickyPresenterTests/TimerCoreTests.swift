@@ -98,4 +98,13 @@ final class TimerCoreTests: XCTestCase {
         XCTAssertEqual(clock.consume(now: start.addingTimeInterval(-30)), 0)
         XCTAssertEqual(clock.anchor, start)
     }
+
+    // MARK: RemainingText (Siri "남은 시간?")
+
+    func testRemainingTimeIsSpokenInWords() {
+        let en = Locale(identifier: "en_US")
+        XCTAssertEqual(RemainingText.spoken(750, locale: en), "12 minutes, 30 seconds")
+        XCTAssertEqual(RemainingText.spoken(3_900, locale: en), "1 hour, 5 minutes")
+        XCTAssertEqual(RemainingText.spoken(-5, locale: en), "0 seconds")   // 넘어간 시간은 0
+    }
 }

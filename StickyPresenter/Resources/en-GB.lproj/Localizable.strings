@@ -443,3 +443,19 @@
 "settings.importNotes" = "Import Notes…";
 "settings.notes" = "Notes";
 "plan.shortcuts.dialog" = "Starting from Shortcuts and Siri comes with StickyPresenter Pro. Take a look on your Mac.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Add Note";
+"intent.addNote.description" = "Sticks a note with your text on the screen, without bringing the app to the front.";
+"intent.addNote.body" = "Text";
+"intent.addNote.prompt" = "What should the note say?";
+"intent.addNote.done" = "Your note is on the screen.";
+"intent.addNote.summary ${body}" = "Add note: ${body}";
+"intent.addNote.short" = "Add Note";
+"plan.notes.dialog" = "You’ve reached the free note limit. Take a look on your Mac to see the plans.";
+"intent.remaining.title" = "Time Left";
+"intent.remaining.description" = "Tells you how much time the running timer has left and returns it in seconds.";
+"intent.remaining.running %@ %@" = "%2$@ left on ‘%1$@’.";
+"intent.remaining.paused %@ %@" = "‘%1$@’ is paused with %2$@ left.";
+"intent.remaining.none" = "No timer is running.";
+"intent.remaining.short" = "Time Left";

@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "Νέο σημείωμα στο ${applicationName}";
 "Add a note in ${applicationName}" = "Προσθήκη σημειώματος στο ${applicationName}";
 "Show timers in ${applicationName}" = "Εμφάνιση χρονομέτρων στο ${applicationName}";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "Γράψε μια σημείωση στο ${applicationName}";
+"Note something down in ${applicationName}" = "Σημείωσε κάτι στο ${applicationName}";
+"How much time is left in ${applicationName}" = "Πόσος χρόνος μένει στο ${applicationName};";
+"Time left in ${applicationName}" = "Χρόνος που μένει στο ${applicationName}";

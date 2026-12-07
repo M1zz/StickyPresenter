@@ -443,3 +443,19 @@
 "settings.importNotes" = "Nhập ghi chú…";
 "settings.notes" = "Ghi chú";
 "plan.shortcuts.dialog" = "Bắt đầu từ Phím tắt và Siri có trong StickyPresenter Pro. Hãy xem trên Mac của bạn.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Thêm ghi chú";
+"intent.addNote.description" = "Dán một ghi chú với nội dung của bạn lên màn hình mà không đưa ứng dụng ra trước.";
+"intent.addNote.body" = "Nội dung";
+"intent.addNote.prompt" = "Ghi gì vào ghi chú?";
+"intent.addNote.done" = "Đã dán ghi chú.";
+"intent.addNote.summary ${body}" = "Thêm ghi chú: ${body}";
+"intent.addNote.short" = "Thêm ghi chú";
+"plan.notes.dialog" = "Bạn đã dùng hết số ghi chú miễn phí. Hãy xem các gói trên Mac.";
+"intent.remaining.title" = "Thời gian còn lại";
+"intent.remaining.description" = "Cho biết bộ hẹn giờ đang chạy còn bao lâu và trả về số giây.";
+"intent.remaining.running %@ %@" = "“%1$@” còn %2$@.";
+"intent.remaining.paused %@ %@" = "“%1$@” đang tạm dừng, còn %2$@.";
+"intent.remaining.none" = "Không có bộ hẹn giờ nào đang chạy.";
+"intent.remaining.short" = "Còn bao lâu";

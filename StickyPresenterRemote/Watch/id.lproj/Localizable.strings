@@ -22,3 +22,10 @@
 "시작했어요" = "Timer dimulai";
 "시작·일시정지" = "Mulai/Jeda";
 "iPhone 리모컨에서 Pro를 열면 손목에서 남은 시간을 볼 수 있어요" = "Dapatkan Pro di remote iPhone untuk melihat sisa waktu di pergelangan tangan";
+
+/* Siri · 단축어: 남은 시간 */
+"남은 시간" = "Sisa waktu";
+"Mac 발표 타이머의 남은 시간을 알려 주고 초로 돌려줍니다." = "Memberi tahu sisa waktu timer presentasi di Mac dan mengembalikannya dalam detik.";
+"돌고 있는 타이머가 없어요" = "Tidak ada timer yang berjalan.";
+"%@ 남았어요" = "Tinggal %@";
+"멈춰 있어요. %@ 남았어요" = "Dijeda, tinggal %@";

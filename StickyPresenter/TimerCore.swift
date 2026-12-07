@@ -177,3 +177,12 @@ enum TimerActivity {
         }
     }
 }
+
+/// Siri "남은 시간?" 이 읽어 주는 남은 시간 — "12분 30초" · "1시간 5분", 그 언어의 단위 이름으로. 0초면 "0초".
+enum RemainingText {
+    static func spoken(_ seconds: Int, locale: Locale = .current) -> String {
+        var style = Duration.UnitsFormatStyle(allowedUnits: [.hours, .minutes, .seconds], width: .wide)
+        style.locale = locale
+        return Duration.seconds(max(0, seconds)).formatted(style)
+    }
+}

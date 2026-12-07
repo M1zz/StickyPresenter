@@ -443,3 +443,19 @@
 "settings.importNotes" = "Εισαγωγή σημειωμάτων…";
 "settings.notes" = "Σημειώματα";
 "plan.shortcuts.dialog" = "Η έναρξη από Συντομεύσεις και Siri περιλαμβάνεται στο StickyPresenter Pro. Ρίξτε μια ματιά στο Mac σας.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Προσθήκη σημείωσης";
+"intent.addNote.description" = "Κολλάει στην οθόνη μια σημείωση με το κείμενό σου, χωρίς να φέρνει την εφαρμογή μπροστά.";
+"intent.addNote.body" = "Κείμενο";
+"intent.addNote.prompt" = "Τι να γράφει η σημείωση;";
+"intent.addNote.done" = "Η σημείωση είναι στην οθόνη.";
+"intent.addNote.summary ${body}" = "Προσθήκη σημείωσης: ${body}";
+"intent.addNote.short" = "Νέα σημείωση";
+"plan.notes.dialog" = "Έφτασες το όριο δωρεάν σημειώσεων. Δες τα πακέτα στο Mac σου.";
+"intent.remaining.title" = "Υπολειπόμενος χρόνος";
+"intent.remaining.description" = "Σου λέει πόσος χρόνος μένει στο χρονόμετρο που τρέχει και τον επιστρέφει σε δευτερόλεπτα.";
+"intent.remaining.running %@ %@" = "Στο «%1$@» μένουν %2$@.";
+"intent.remaining.paused %@ %@" = "Το «%1$@» είναι σε παύση, μένουν %2$@.";
+"intent.remaining.none" = "Δεν τρέχει κανένα χρονόμετρο.";
+"intent.remaining.short" = "Χρόνος που μένει";

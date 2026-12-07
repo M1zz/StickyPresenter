@@ -443,3 +443,19 @@
 "settings.importNotes" = "Impor Catatan…";
 "settings.notes" = "Catatan";
 "plan.shortcuts.dialog" = "Memulai dari Pintasan dan Siri tersedia di StickyPresenter Pro. Lihat layar Mac Anda.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Tambah catatan";
+"intent.addNote.description" = "Menempelkan catatan berisi teksmu di layar tanpa membawa app ke depan.";
+"intent.addNote.body" = "Teks";
+"intent.addNote.prompt" = "Mau tulis apa di catatan?";
+"intent.addNote.done" = "Catatanmu sudah tertempel.";
+"intent.addNote.summary ${body}" = "Tambah catatan: ${body}";
+"intent.addNote.short" = "Tambah catatan";
+"plan.notes.dialog" = "Batas catatan gratis sudah tercapai. Lihat paketnya di Mac.";
+"intent.remaining.title" = "Sisa waktu";
+"intent.remaining.description" = "Memberi tahu sisa waktu timer yang berjalan dan mengembalikannya dalam detik.";
+"intent.remaining.running %@ %@" = "“%1$@” tinggal %2$@.";
+"intent.remaining.paused %@ %@" = "“%1$@” dijeda, tinggal %2$@.";
+"intent.remaining.none" = "Tidak ada timer yang berjalan.";
+"intent.remaining.short" = "Sisa waktu";

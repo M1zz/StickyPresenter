@@ -6,3 +6,9 @@
 "New sticky note in ${applicationName}" = "Uusi muistilappu: ${applicationName}";
 "Add a note in ${applicationName}" = "Lisää muistilappu: ${applicationName}";
 "Show timers in ${applicationName}" = "Näytä ajastimet: ${applicationName}";
+
+/* 노트 추가 · 남은 시간 */
+"Write a note in ${applicationName}" = "Kirjoita muistilappu sovellukseen ${applicationName}";
+"Note something down in ${applicationName}" = "Kirjaa jotain sovellukseen ${applicationName}";
+"How much time is left in ${applicationName}" = "Paljonko aikaa on jäljellä sovelluksessa ${applicationName}?";
+"Time left in ${applicationName}" = "Aikaa jäljellä sovelluksessa ${applicationName}";

@@ -22,3 +22,10 @@
 "시작했어요" = "Timer started";
 "시작·일시정지" = "Start/Pause";
 "iPhone 리모컨에서 Pro를 열면 손목에서 남은 시간을 볼 수 있어요" = "Get Pro in the iPhone remote to see the time left on your wrist";
+
+/* Siri · 단축어: 남은 시간 */
+"남은 시간" = "Time Left";
+"Mac 발표 타이머의 남은 시간을 알려 주고 초로 돌려줍니다." = "Tells you how much time is left on the Mac presentation timer and returns it in seconds.";
+"돌고 있는 타이머가 없어요" = "No timer is running.";
+"%@ 남았어요" = "%@ left";
+"멈춰 있어요. %@ 남았어요" = "Paused with %@ left";

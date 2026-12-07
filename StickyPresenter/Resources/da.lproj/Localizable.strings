@@ -443,3 +443,19 @@
 "settings.importNotes" = "Importer sedler…";
 "settings.notes" = "Sedler";
 "plan.shortcuts.dialog" = "Start fra Genveje og Siri følger med StickyPresenter Pro. Kig på din Mac.";
+
+/* Siri · 단축어: 노트 추가 · 남은 시간 */
+"intent.addNote.title" = "Tilføj note";
+"intent.addNote.description" = "Sætter en note med din tekst på skærmen uden at hente appen frem.";
+"intent.addNote.body" = "Tekst";
+"intent.addNote.prompt" = "Hvad skal der stå på noten?";
+"intent.addNote.done" = "Din note er på skærmen.";
+"intent.addNote.summary ${body}" = "Tilføj note: ${body}";
+"intent.addNote.short" = "Tilføj note";
+"plan.notes.dialog" = "Du har nået grænsen for gratis noter. Se abonnementerne på din Mac.";
+"intent.remaining.title" = "Resterende tid";
+"intent.remaining.description" = "Fortæller, hvor meget tid den kørende timer har tilbage, og returnerer det i sekunder.";
+"intent.remaining.running %@ %@" = "Der er %2$@ tilbage på “%1$@”.";
+"intent.remaining.paused %@ %@" = "“%1$@” er sat på pause med %2$@ tilbage.";
+"intent.remaining.none" = "Der kører ingen timer.";
+"intent.remaining.short" = "Tid tilbage";
