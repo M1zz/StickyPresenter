@@ -221,7 +221,7 @@ struct RemoteRootView: View {
     private func statusLabel(_ name: String?) -> some View {
         HStack(spacing: 6) {
             Circle()
-                .fill(client.isConnected ? .green : .orange)
+                .fill(client.isConnected ? RemotePalette.live : RemotePalette.laser)
                 .frame(width: 8, height: 8)
             if let name {
                 Text(name)
@@ -382,7 +382,7 @@ struct DisconnectedView: View {
             Image(systemName: headerSymbol)
                 .font(.system(size: 42, weight: .light))
                 // 삼항으로 섞으면 Color 와 계층 스타일의 타입이 달라 컴파일되지 않는다.
-                .foregroundStyle(isFailed ? AnyShapeStyle(.orange) : AnyShapeStyle(.tertiary))
+                .foregroundStyle(isFailed ? AnyShapeStyle(RemotePalette.laser) : AnyShapeStyle(.tertiary))
                 .symbolEffect(.pulse, isActive: !isFailed && !hasHosts)
 
             Text(headerTitle)
@@ -437,7 +437,7 @@ struct DisconnectedView: View {
     private func errorBanner(_ message: String) -> some View {
         HStack(alignment: .top, spacing: 10) {
             Image(systemName: "exclamationmark.circle.fill")
-                .foregroundStyle(.orange)
+                .foregroundStyle(RemotePalette.laser)
             Text(message)
                 .font(.footnote)
                 .fixedSize(horizontal: false, vertical: true)
@@ -635,7 +635,7 @@ struct PairingSheet: View {
                 if let message = client.pairingError {
                     Text(message)
                         .font(.footnote)
-                        .foregroundStyle(.orange)
+                        .foregroundStyle(RemotePalette.laser)
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -646,6 +646,7 @@ struct PairingSheet: View {
                 } label: {
                     Text(isConnecting ? String(localized: "연결하는 중…") : String(localized: "연결"))
                         .frame(maxWidth: .infinity, minHeight: 44)
+                        .foregroundStyle(RemotePalette.stickyInk)
                 }
                 .buttonStyle(.borderedProminent)
                 .disabled(!PairingCode.isComplete(code) || isConnecting)
@@ -768,10 +769,10 @@ struct TimerRemoteRow: View {
             if timer.isFinished {
                 Text("완료")
                     .font(.caption2.weight(.bold))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(RemotePalette.stickyInk)
                     .padding(.horizontal, 7)
                     .padding(.vertical, 3)
-                    .background(Capsule().fill(.red))
+                    .background(Capsule().fill(RemotePalette.laser))
             } else if timer.isHidden {
                 Label("감춤", systemImage: "eye.slash.fill")
                     .font(.caption2.weight(.medium))
@@ -794,7 +795,7 @@ struct TimerRemoteRow: View {
                 .contentTransition(.numericText(countsDown: true))
                 .animation(.linear(duration: 0.3), value: timer.remaining)
             ProgressView(value: timer.progress)
-                .tint(timer.isFinished ? .red : .accentColor)
+                .tint(timer.isFinished ? RemotePalette.laser : .accentColor)
         }
         // "05:00" 을 "오 콜론 영영" 처럼 읽지 않게 한 문장으로 묶는다.
         .accessibilityElement(children: .ignore)
@@ -826,6 +827,7 @@ struct TimerRemoteRow: View {
                 Image(systemName: timer.isRunning ? "pause.fill" : "play.fill")
                     .font(.title3)
                     .frame(maxWidth: .infinity, minHeight: 44)
+                    .foregroundStyle(RemotePalette.stickyInk)
             }
             .buttonStyle(.borderedProminent)
             .accessibilityLabel(timer.isRunning ? String(localized: "일시정지") : String(localized: "시작"))
@@ -945,6 +947,8 @@ struct TimerRemoteRow: View {
                     .minimumScaleFactor(0.75)
             }
             .frame(maxWidth: .infinity, minHeight: 40)
+            // 시스템 빨강은 회색 단추 위에서 3:1 남짓이라 지우기도 대비가 맞는 레이저 주홍으로.
+            .foregroundStyle(role == .destructive ? AnyShapeStyle(RemotePalette.laser) : AnyShapeStyle(.tint))
         }
         .buttonStyle(.bordered)
     }
@@ -1239,4 +1243,18 @@ struct WidgetPositionPad: View {
         let dy = max(rect.minY - point.y, 0, point.y - rect.maxY)
         return dx * dx + dy * dy      // 비교만 하므로 제곱근은 생략
     }
+}
+
+// MARK: - 색
+
+/// 리모컨의 색. 앱 아이콘의 포스트잇 노랑을 중심으로, 모든 글자는 바탕 대비 4.5:1(고대비 7:1) 이상.
+/// 각 색은 Assets 에 라이트 · 고대비 · 다크 · 다크 고대비 네 모양이 있다.
+/// 앱 색(포스트잇 노랑)은 AccentColor 로 두어 `.tint` · `.accentColor` 가 그대로 따른다.
+enum RemotePalette {
+    /// 앱 색 위의 글자 · 아이콘. 라이트는 흰색, 다크는 짙은 갈색 — 다크의 밝은 노랑 위에는 흰 글자가 읽히지 않는다.
+    static let stickyInk = Color("StickyInk")
+    /// 레이저 포인터 주홍. 연결 안 됨 · 연결 실패 · 끝난 타이머.
+    static let laser = Color("Laser")
+    /// 연결됨 초록.
+    static let live = Color("Live")
 }

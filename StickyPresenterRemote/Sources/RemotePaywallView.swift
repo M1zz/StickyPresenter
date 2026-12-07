@@ -246,12 +246,13 @@ struct RemotePaywallView: View {
         } label: {
             Group {
                 if store.purchasingProductID != nil {
-                    ProgressView().tint(.white)
+                    ProgressView().tint(RemotePalette.stickyInk)
                 } else {
                     Text("Pro 열기").font(.headline)
                 }
             }
             .frame(maxWidth: .infinity, minHeight: 50)
+            .foregroundStyle(RemotePalette.stickyInk)
         }
         .buttonStyle(.borderedProminent)
         .disabled(pro.product(selected) == nil || store.purchasingProductID != nil)

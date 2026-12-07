@@ -61,6 +61,7 @@ struct RemoteOnboardingView: View {
                 } label: {
                     Text(page < pages.count - 1 ? "다음" : "Mac 찾기 시작")
                         .frame(maxWidth: .infinity, minHeight: 44)
+                        .foregroundStyle(RemotePalette.stickyInk)
                 }
                 .buttonStyle(.borderedProminent)
             }
