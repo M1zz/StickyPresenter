@@ -80,6 +80,8 @@ struct RemoteRootView: View {
     @AppStorage(RemoteOnboardingView.seenKey) private var hasSeenOnboarding = false
     @State private var showSettings = false
     @Environment(\.foldLayout) private var fold
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 기본은 꺼짐 (→ RemoteClickerView.swift).
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
         NavigationStack {
@@ -175,6 +177,8 @@ struct RemoteRootView: View {
             DisconnectedView()
         } else if client.timers.isEmpty {
             EmptyTimersView()
+        } else if newDesign {
+            RemoteClickerView()
         } else {
             List {
                 ForEach(client.timers) { timer in
@@ -324,6 +328,7 @@ struct EmptyTimersView: View {
 struct DisconnectedView: View {
     @EnvironmentObject private var client: RemoteClient
     @State private var pairingTarget: RemoteClient.DiscoveredHost?
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     private struct Check: Identifiable {
         let id = UUID()
@@ -355,6 +360,118 @@ struct DisconnectedView: View {
     private var hasHosts: Bool { !client.discovered.isEmpty }
 
     var body: some View {
+        Group {
+            if newDesign { nativeList } else { legacyBody }
+        }
+        .sheet(item: $pairingTarget) { host in
+            PairingSheet(host: host)
+        }
+    }
+
+    // MARK: 새 짜임 — 시스템 목록
+    //
+    // 손으로 그린 카드 대신 시스템 목록 하나. 큰 머리 그림을 빼고, 점검표는 처음부터 띄우지 않는다 —
+    // 보통 1~2초면 Mac 이 보이므로 10초 넘게 안 보이거나 연결에 실패했을 때만 선다.
+
+    private var nativeList: some View {
+        List {
+            if let message = client.pairingError {
+                Section {
+                    Label {
+                        Text(message).font(.footnote)
+                    } icon: {
+                        Image(systemName: "exclamationmark.circle.fill")
+                            .foregroundStyle(RemotePalette.laser)
+                    }
+                }
+            }
+
+            Section {
+                if hasHosts {
+                    ForEach(client.discovered) { host in
+                        nativeHostRow(host)
+                    }
+                } else {
+                    HStack(spacing: 12) {
+                        Text(headerTitle)
+                        Spacer(minLength: 0)
+                        if isFailed {
+                            Image(systemName: "exclamationmark.triangle")
+                                .foregroundStyle(RemotePalette.laser)
+                        } else {
+                            ProgressView()
+                        }
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+            } header: {
+                if hasHosts { Text(headerTitle) }
+            } footer: {
+                Text(subtitle)
+            }
+
+            if !hasHosts, isFailed || client.isSearchSlow {
+                Section("확인해 보세요") {
+                    ForEach(checks) { check in
+                        Label {
+                            VStack(alignment: .leading, spacing: 3) {
+                                Text(check.title)
+                                    .font(.subheadline.weight(.medium))
+                                Text(check.detail)
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            }
+                        } icon: {
+                            Image(systemName: check.symbol)
+                        }
+                    }
+                    Button {
+                        guard let url = URL(string: UIApplication.openSettingsURLString) else { return }
+                        UIApplication.shared.open(url)
+                    } label: {
+                        Label("iPhone 설정 열기", systemImage: "gear")
+                    }
+                }
+            }
+        }
+    }
+
+    private func nativeHostRow(_ host: RemoteClient.DiscoveredHost) -> some View {
+        Button {
+            client.pairingError = nil
+            pairingTarget = host
+        } label: {
+            HStack(spacing: 12) {
+                Label {
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(host.name)
+                            .foregroundStyle(.primary)
+                        if let subtitle = hostSubtitle(host) {
+                            Text(subtitle)
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                } icon: {
+                    Image(systemName: "desktopcomputer")
+                }
+                Spacer(minLength: 0)
+                if isConnecting(to: host) {
+                    ProgressView()
+                } else if host.isPairable {
+                    Image(systemName: "chevron.right")
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(.tertiary)
+                }
+            }
+            .contentShape(Rectangle())
+        }
+        .disabled(!host.isPairable)
+    }
+
+    // MARK: 지금 화면
+
+    private var legacyBody: some View {
         ScrollView {
             VStack(spacing: 22) {
                 header
@@ -372,9 +489,6 @@ struct DisconnectedView: View {
             .frame(maxWidth: .infinity)
         }
         .background(Color(.systemGroupedBackground))
-        .sheet(item: $pairingTarget) { host in
-            PairingSheet(host: host)
-        }
     }
 
     private var header: some View {

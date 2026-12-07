@@ -31,6 +31,7 @@
 		7BD3A7E9B710AA02E9069D4D /* RemoteProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71164E2E48251299244D654E /* RemoteProtocolTests.swift */; };
 		89256DF01077656656DFA199 /* RemotePro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25597B40311655C3E9C5ACC4 /* RemotePro.swift */; };
 		8A75839F453BCEC9CCF6C3AD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A33A3FC5F8ED9CE541B90283 /* Assets.xcassets */; };
+		8F5E66B5F0F1B7550A8953C9 /* RemoteClickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB32644F3B96DEAA48287F30 /* RemoteClickerView.swift */; };
 		94250A6CF4116A0082639AE5 /* WatchDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B783F467929E3F880F8598D /* WatchDemo.swift */; };
 		9FE09D2C06B3B8BE7114CF28 /* RemoteSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = AADBE7A2F16B664DAEDA3C87 /* RemoteSpec.swift */; };
 		A2A056540578E7F6380CAC40 /* RemoteSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D95BE6593C8EFC65AD672D5C /* RemoteSettingsView.swift */; };
@@ -235,6 +236,7 @@
 		C2F6EC2E7CA1D1768288F5F8 /* da */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = da; path = da.lproj/Localizable.strings; sourceTree = "<group>"; };
 		C44D934A2D4F3CA258003935 /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		C4DE89ACB67BC3014305EECC /* ToggleTimerIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleTimerIntent.swift; sourceTree = "<group>"; };
+		CB32644F3B96DEAA48287F30 /* RemoteClickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteClickerView.swift; sourceTree = "<group>"; };
 		CFD23D2A08BF4820C7E87F40 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		D2974B12890400A96DA100AC /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pl; path = pl.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		D2F63D875A8E3E59F03C498D /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
@@ -290,6 +292,7 @@
 				CD3A8DBED7284C9A8C1CE062 /* Localizable.strings */,
 				B405F348627AA4B63F0643EA /* PendingCommands.swift */,
 				AFCF09A7AEFAD8E25CE0980C /* RemoteApp.swift */,
+				CB32644F3B96DEAA48287F30 /* RemoteClickerView.swift */,
 				80E63ACA9C91C08DE2F60D7A /* RemoteClient.swift */,
 				DFD392207E8145849F24F519 /* RemoteOnboardingView.swift */,
 				F8713B2EB483E4BE99B945BF /* RemotePaywallView.swift */,
@@ -592,6 +595,7 @@
 			files = (
 				C37109C733169D440EDEE771 /* PendingCommands.swift in Sources */,
 				506154922BACDBC8228173B5 /* RemoteApp.swift in Sources */,
+				8F5E66B5F0F1B7550A8953C9 /* RemoteClickerView.swift in Sources */,
 				7BA01B7E3EC264C43A1D214F /* RemoteClient.swift in Sources */,
 				157CABBB6EFBC831B38787C6 /* RemoteOnboardingView.swift in Sources */,
 				C29D81380172F475003E9E0B /* RemotePaywallView.swift in Sources */,

@@ -141,3 +141,6 @@
 "Mac과 함께 열기" = "Mac ile Birlikte Aç";
 "Mac의 StickyPresenter에서 연 Pro가 리모컨에도 그대로 열려요. 한 번만 고르면 돼요." = "Mac'teki StickyPresenter'da açtığınız Pro, kumandayı da açar. Yalnızca bir kez seçersiniz.";
 "Mac의 StickyPresenter와 같은 Pro예요. 한 번 열면 Mac에서도 열려요." = "Mac’teki StickyPresenter ile aynı Pro. Bir kez açtığınızda orada da açılır.";
+
+/* 새 짜임(발표용 리모컨) — 오른쪽 위 메뉴 */
+"더 보기" = "Daha Fazla";

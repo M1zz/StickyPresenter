@@ -141,3 +141,6 @@
 "Mac과 함께 열기" = "與 Mac 一起解鎖";
 "Mac의 StickyPresenter에서 연 Pro가 리모컨에도 그대로 열려요. 한 번만 고르면 돼요." = "在 Mac 上的 StickyPresenter 中解鎖的 Pro，也會同時解鎖遙控器。只需選擇一次。";
 "Mac의 StickyPresenter와 같은 Pro예요. 한 번 열면 Mac에서도 열려요." = "與 Mac 上 StickyPresenter 的 Pro 相同。解鎖一次，Mac 上也同樣可用。";
+
+/* 새 짜임(발표용 리모컨) — 오른쪽 위 메뉴 */
+"더 보기" = "更多";

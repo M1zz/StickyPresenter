@@ -45,6 +45,8 @@ enum RemoteSpec: LeeoAppSpec {
     /// 새 항목 `.planned` → 손대기 시작 `.building` → 내보냄 `.shipped("버전")`. id 는 바꾸지 않는다.
     /// 문구는 사용자 말로, 24개 언어 모두 Sources/<언어>.lproj/Localizable.strings 에.
     static var roadmap: [LeeoRoadmapItem] {[
+        // 새 화면 짜임(발표용 리모컨처럼 단추 셋)은 스위치 뒤에 있다. 기본은 꺼짐 (→ RemoteClickerView.swift).
+        .newDesign(),
         .init(id: "watch", status: .shipped("1.1.0"),
               title: String(localized: "Apple Watch"),
               detail: String(localized: "발표 중 남은 시간을 손목 진동으로 알려 주고, 손목에서 시작·일시정지와 30초 조정을 해요.")),
