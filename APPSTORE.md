@@ -305,7 +305,7 @@ Keynoteのフルスクリーン中も、原稿とカウントダウンを画面�
 BGM
 ・集中、リラックス、ジャズ、アップテンポの4つのムード
 ・タイマーに合わせて、フェードイン・フェードアウトしながら再生と停止
-・曲はご自身で用意します。ムードごとのフォルダがアプリによって作られ、入れた曲が再生されます
+・ムードごとに曲が入っていて、ムードのフォルダに入れた曲も一緒に再生されます
 
 どこでも使えるショートカット
 ・Command-Controlのショートカットで、ほかのアプリが前面にあっても付箋、タイマー、プロンプターを開けます
@@ -391,7 +391,7 @@ StickyPresenter：幻灯片演示助手
 背景音乐
 • 四种氛围：专注、舒缓、爵士和轻快
 • 随计时器开始和停止，并带有淡入淡出
-• 曲目由你自己提供。App 会为每种氛围创建一个文件夹，放进什么就播放什么
+• 每种氛围都自带曲目，放进对应文件夹的音乐也会一起播放
 
 随处可用的快捷键
 • 无论哪个 App 在最前面，都可以用 Command-Control 快捷键打开便签、计时器和提词器
@@ -476,7 +476,7 @@ TELEPROMPTER
 MÚSICA DE FONDO
 • Cuatro ambientes: Concentración, Calma, Jazz y Animada
 • Empieza y se detiene con tu temporizador, con fundido de entrada y salida
-• Las pistas las pones tú. La app crea una carpeta para cada ambiente y reproduce lo que guardes en ella
+• Cada ambiente trae pistas incluidas, y lo que guardes en su carpeta suena junto a ellas
 
 ATAJOS QUE FUNCIONAN EN TODAS PARTES
 • Los atajos con Comando y Control abren las notas, los temporizadores y el teleprompter aunque otra app esté en primer plano
@@ -561,7 +561,7 @@ TELEPROMPTER
 HINTERGRUNDMUSIK
 • Vier Stimmungen: Fokus, Ruhig, Jazz und Schwungvoll
 • Startet und stoppt mit deinem Timer und blendet sanft ein und aus
-• Die Titel bringst du selbst mit. Die App legt für jede Stimmung einen Ordner an und spielt ab, was du hineinlegst
+• Jede Stimmung bringt eigene Titel mit, und was du in ihren Ordner legst, läuft mit
 
 KURZBEFEHLE, DIE ÜBERALL FUNKTIONIEREN
 • Mit Befehl-Control-Kurzbefehlen öffnest du Notizen, Timer und Teleprompter, während eine andere App im Vordergrund ist
@@ -645,7 +645,7 @@ PROMPTEUR
 MUSIQUE DE FOND
 • Quatre ambiances : Concentration, Calme, Jazz et Entraînant
 • Démarre et s’arrête avec votre minuteur, en fondu à l’entrée comme à la sortie
-• Les morceaux sont les vôtres : l’app crée un dossier par ambiance et lit tout ce que vous y déposez
+• Chaque ambiance a ses morceaux intégrés, et ce que vous déposez dans son dossier est lu avec eux
 
 DES RACCOURCIS QUI FONCTIONNENT PARTOUT
 • Les raccourcis Commande-Contrôle ouvrent les notes, les minuteurs et le prompteur même quand une autre app est au premier plan
@@ -729,7 +729,7 @@ GOBBO ELETTRONICO
 MUSICA DI SOTTOFONDO
 • Quattro atmosfere: Concentrazione, Calma, Jazz ed Energia
 • Parte e si ferma insieme al timer, con dissolvenza in entrata e in uscita
-• I brani sono i tuoi: l’app crea una cartella per ogni atmosfera e riproduce quello che ci metti dentro
+• Ogni atmosfera ha i suoi brani inclusi, e quello che metti nella sua cartella suona insieme a loro
 
 SCORCIATOIE CHE FUNZIONANO OVUNQUE
 • Le scorciatoie Comando-Control aprono note, timer e gobbo anche con un’altra app in primo piano
@@ -815,7 +815,7 @@ TELEPROMPTER
 MÚSICA DE FUNDO
 • Quatro climas: Foco, Calma, Jazz e Animado
 • Começa e termina junto com o timer, com fade na entrada e na saída
-• As músicas são suas: o app cria uma pasta para cada clima e toca o que você colocar nela
+• Cada clima já vem com músicas, e o que você colocar na pasta dele toca junto
 
 ATALHOS QUE FUNCIONAM EM QUALQUER LUGAR
 • Os atalhos Command-Control abrem notas, timers e teleprompter mesmo com outro app à frente
@@ -901,7 +901,7 @@ StickyPresenter: Презентация
 ФОНОВАЯ МУЗЫКА
 • Четыре настроения: «Концентрация», «Спокойствие», «Джаз» и «Бодрость»
 • Включается и выключается вместе с таймером, плавно нарастая и затихая
-• Треки ваши: приложение создаёт папку для каждого настроения и играет всё, что вы туда положите
+• В каждом настроении есть встроенные треки, а то, что вы положите в его папку, играет вместе с ними
 
 СОЧЕТАНИЯ КЛАВИШ, КОТОРЫЕ РАБОТАЮТ ВЕЗДЕ
 • Сочетания с Command и Control открывают заметки, таймеры и телесуфлёр, даже когда поверх другое приложение
@@ -987,7 +987,7 @@ StickyPresenter：演講提詞機
 背景音樂
 • 四種氛圍：專注、放鬆、爵士、活力
 • 隨計時器開始與停止，音量漸入漸出
-• 曲目由你自己提供：App 會為每種氛圍建立資料夾，並播放你放進去的內容
+• 每種氛圍都內建曲目，放進對應資料夾的音樂也會一起播放
 
 到哪都能用的快速鍵
 • 即使其他 App 在前景，Command-Control 快速鍵也能開啟便利貼、計時器和提詞機
@@ -1073,7 +1073,7 @@ StickyPresenter: นำเสนองาน
 เพลงประกอบ
 • สี่บรรยากาศ: โฟกัส ผ่อนคลาย แจ๊ส และคึกคัก
 • เริ่มและหยุดพร้อมตัวจับเวลา โดยเสียงค่อยๆ ดังขึ้นและเบาลง
-• เพลงเป็นของคุณเอง แอปสร้างโฟลเดอร์ให้แต่ละบรรยากาศและเล่นทุกอย่างที่คุณใส่ไว้
+• ทุกบรรยากาศมีเพลงในตัว และเพลงที่คุณใส่ไว้ในโฟลเดอร์ก็จะเล่นไปด้วยกัน
 
 ปุ่มลัดที่ใช้ได้ทุกที่
 • ปุ่มลัด Command-Control เปิดโน้ต ตัวจับเวลา และเทเลพรอมป์เตอร์ได้แม้มีแอปอื่นอยู่ด้านหน้า
@@ -1159,7 +1159,7 @@ MÁY NHẮC CHỮ
 NHẠC NỀN
 • Bốn không khí: Tập trung, Thư giãn, Jazz và Sôi động
 • Bật và tắt cùng bộ hẹn giờ, âm lượng tăng giảm êm ái
-• Bài hát do bạn chọn: ứng dụng tạo một thư mục cho mỗi không khí và phát mọi thứ bạn bỏ vào
+• Mỗi không khí đều có sẵn nhạc, và bài bạn bỏ vào thư mục của nó cũng được phát cùng
 
 PHÍM TẮT DÙNG Ở MỌI NƠI
 • Phím tắt Command-Control mở ghi chú, bộ hẹn giờ và máy nhắc chữ ngay cả khi ứng dụng khác ở phía trước
@@ -1245,7 +1245,7 @@ TELEPROMPTER
 HUDBA NA POZADÍ
 • Čtyři nálady: Soustředění, Klid, Jazz a Energie
 • Spouští se a zastavuje s časovačem, zvuk plynule sílí a slábne
-• Skladby jsou vaše: aplikace vytvoří složku pro každou náladu a přehraje vše, co do ní vložíte
+• Každá nálada má vestavěné skladby a vše, co vložíte do její složky, hraje s nimi
 
 ZKRATKY, KTERÉ FUNGUJÍ VŠUDE
 • Zkratky s Command a Control otevřou poznámky, časovače i teleprompter, i když je vpředu jiná aplikace
@@ -1331,7 +1331,7 @@ TELEPROMPTER
 BAGGRUNDSMUSIK
 • Fire stemninger: Fokus, Ro, Jazz og Energi
 • Starter og stopper sammen med din timer, med bløde ind- og udtoninger
-• Numrene er dine egne: Appen opretter en mappe til hver stemning og afspiller alt, hvad du lægger i den
+• Hver stemning har indbyggede numre, og det, du lægger i dens mappe, afspilles sammen med dem
 
 GENVEJE, DER VIRKER OVERALT
 • Genvejene med Kommando-Control åbner sedler, timere og teleprompter, selv når et andet program er forrest
@@ -1416,7 +1416,7 @@ StickyPresenter: Παρουσίαση
 ΜΟΥΣΙΚΗ ΥΠΟΚΡΟΥΣΗ
 • Τέσσερις διαθέσεις: Συγκέντρωση, Ηρεμία, Τζαζ και Ζωντάνια
 • Ξεκινά και σταματά μαζί με το χρονόμετρο, με σταδιακή ένταση και εξασθένιση
-• Τα κομμάτια είναι δικά σας: η εφαρμογή δημιουργεί έναν φάκελο για κάθε διάθεση και παίζει ό,τι βάλετε μέσα
+• Κάθε διάθεση έχει ενσωματωμένα κομμάτια, και ό,τι βάλετε στον φάκελό της παίζει μαζί τους
 
 ΣΥΝΤΟΜΕΥΣΕΙΣ ΠΟΥ ΛΕΙΤΟΥΡΓΟΥΝ ΠΑΝΤΟΥ
 • Οι συντομεύσεις Command-Control ανοίγουν σημειώματα, χρονόμετρα και τηλεπροτροπέα ακόμη και όταν άλλη εφαρμογή βρίσκεται μπροστά
@@ -1500,7 +1500,7 @@ TELEPROMPTER
 TAUSTAMUSIIKKI
 • Neljä tunnelmaa: Keskittyminen, Rauha, Jazz ja Eloisa
 • Käynnistyy ja pysähtyy ajastimen mukana, äänenvoimakkuus nousee ja laskee pehmeästi
-• Kappaleet ovat omiasi: appi luo kansion jokaiselle tunnelmalle ja soittaa kaiken, minkä sinne lisäät
+• Jokaisessa tunnelmassa on valmiit kappaleet, ja sen kansioon lisäämäsi musiikki soi niiden kanssa
 
 PIKANÄPPÄIMET, JOTKA TOIMIVAT KAIKKIALLA
 • Command-Control-pikanäppäimet avaavat laput, ajastimet ja telepromptterin, vaikka toinen appi olisi päällimmäisenä
@@ -1586,7 +1586,7 @@ TELEPROMPTER
 MUSIK LATAR
 • Empat suasana: Fokus, Tenang, Jazz, dan Ceria
 • Mulai dan berhenti bersama timer, dengan volume naik dan turun perlahan
-• Lagunya milik Anda: aplikasi membuat satu folder untuk tiap suasana dan memutar apa pun yang Anda taruh di dalamnya
+• Tiap suasana sudah punya lagu bawaan, dan apa pun yang Anda taruh di foldernya ikut diputar
 
 PINTASAN YANG BERFUNGSI DI MANA SAJA
 • Pintasan Command-Control membuka catatan, timer, dan teleprompter meski aplikasi lain berada di depan
@@ -1672,7 +1672,7 @@ TELEPROMPTER
 BAKGRUNNSMUSIKK
 • Fire stemninger: Fokus, Ro, Jazz og Energi
 • Starter og stopper sammen med tidtakeren, med myk inn- og uttoning
-• Sporene er dine egne: Appen lager en mappe for hver stemning og spiller alt du legger i den
+• Hver stemning har innebygde spor, og det du legger i mappen, spilles sammen med dem
 
 SNARVEIER SOM VIRKER OVERALT
 • Snarveiene med Kommando-Control åpner notater, tidtakere og teleprompter selv når en annen app er foran
@@ -1758,7 +1758,7 @@ TELEPROMPTER
 ACHTERGRONDMUZIEK
 • Vier sferen: Focus, Kalm, Jazz en Opgewekt
 • Start en stopt samen met je timer, met zacht in- en uitfaden
-• De nummers zijn van jou: de app maakt per sfeer een map en speelt alles af wat je erin zet
+• Elke sfeer heeft ingebouwde nummers, en wat je in de map zet, speelt mee
 
 SNELTOETSEN DIE OVERAL WERKEN
 • De sneltoetsen met Command-Control openen notities, timers en teleprompter, ook als een andere app vooraan staat
@@ -1844,7 +1844,7 @@ TELEPROMPTER
 MUZYKA W TLE
 • Cztery nastroje: Skupienie, Spokój, Jazz i Energia
 • Włącza się i wyłącza razem z minutnikiem, z płynnym wyciszaniem i przyciszaniem
-• Utwory są Twoje: aplikacja tworzy folder dla każdego nastroju i odtwarza wszystko, co do niego wrzucisz
+• Każdy nastrój ma wbudowane utwory, a to, co wrzucisz do jego folderu, gra razem z nimi
 
 SKRÓTY DZIAŁAJĄCE WSZĘDZIE
 • Skróty z klawiszami Command i Control otwierają notatki, minutniki i teleprompter, nawet gdy na wierzchu jest inna aplikacja
@@ -1930,7 +1930,7 @@ TELEPROMPTER
 BAKGRUNDSMUSIK
 • Fyra stämningar: Fokus, Lugn, Jazz och Pigg
 • Startar och stoppar tillsammans med timern, med mjuk in- och uttoning
-• Spåren är dina egna: appen skapar en mapp för varje stämning och spelar allt du lägger i den
+• Varje stämning har inbyggda spår, och det du lägger i dess mapp spelas tillsammans med dem
 
 KORTKOMMANDON SOM FUNGERAR ÖVERALLT
 • Kortkommandona med Kommando-Control öppnar lappar, timers och teleprompter även när ett annat program ligger överst
@@ -2016,7 +2016,7 @@ TELEPROMPTER
 ARKA PLAN MÜZİĞİ
 • Dört atmosfer: Odak, Sakin, Caz ve Canlı
 • Zamanlayıcıyla birlikte başlar ve durur; ses yumuşakça açılıp kısılır
-• Parçalar sizin: uygulama her atmosfer için bir klasör oluşturur ve içine koyduğunuz her şeyi çalar
+• Her atmosferin hazır parçaları var, klasörüne koyduklarınız da onlarla birlikte çalar
 
 HER YERDE ÇALIŞAN KISAYOLLAR
 • Command-Control kısayolları, başka bir uygulama öndeyken bile notları, zamanlayıcıları ve teleprompter’ı açar
