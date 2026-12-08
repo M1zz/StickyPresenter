@@ -15,6 +15,7 @@
 		1E58EBD355CD262905414C5B /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF99E57239D4D71B87840235 /* TimerView.swift */; };
 		2D83C5FAA9288959394C1C25 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 046557680922D4C0EA38EB5D /* OnboardingView.swift */; };
 		2E61AA6885F159A58591C278 /* StickyNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D93BDEA48650FA7A04F708DB /* StickyNoteView.swift */; };
+		370555D4A097EFE0ED5ABC49 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 442A90D778451C7EBF1E1E89 /* PrivacyInfo.xcprivacy */; };
 		3C063BF546CD7A922D510E52 /* AppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3401A20234C0910765EDB3 /* AppShortcuts.swift */; };
 		3FA28E76FC2A4BC08D77CD3A /* GlobalHotKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAAEEDA08C1A4BFF91AE75F8 /* GlobalHotKeys.swift */; };
 		4520B10FC76C4332457425D1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85B18F240C26BA63598B84FC /* Models.swift */; };
@@ -61,6 +62,7 @@
 		F70D0A179ADFB07064549AF1 /* TeleprompterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E071E9DE16ADEA99C6891E0B /* TeleprompterView.swift */; };
 		F831A66C645B701AF1EA892D /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 980AE3F1718A3E5D6A0C99EC /* AppShortcuts.strings */; };
 		F9CA84B6EA1EA015CC5974F6 /* TimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67845E0D54867A0253FA4103 /* TimerSnapshot.swift */; };
+		FAC7F4B25E6B986DA00E58AC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1846F65CE9CBD64305021D25 /* PrivacyInfo.xcprivacy */; };
 		FD24403C7B6C1997E5A41B7A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 410D2C3E3B48D9CF561B79A0 /* Assets.xcassets */; };
 		FD6A714E61A86468E6ED7A9D /* TimerCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9078113A530A93CFC52F7438 /* TimerCoreTests.swift */; };
 /* End PBXBuildFile section */
@@ -105,6 +107,7 @@
 		1322A2E01499F2E96FA95366 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		13C3EEFCEFE7D5C993A311A0 /* StickyPresenter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StickyPresenter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1534F47FD18CEA1EE37E4824 /* NoteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteStore.swift; sourceTree = "<group>"; };
+		1846F65CE9CBD64305021D25 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		1A927324D78D5FECFC9D9D39 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		1DDA58D4E0AE0FA5F8D17E29 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/AppShortcuts.strings"; sourceTree = "<group>"; };
 		1FB4829076B6DD273000CA7A /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -125,6 +128,7 @@
 		3E3401A20234C0910765EDB3 /* AppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcuts.swift; sourceTree = "<group>"; };
 		3EB8A14F80A40DB7E8BF7E07 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		410D2C3E3B48D9CF561B79A0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		442A90D778451C7EBF1E1E89 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		4598F9D2B4161E5D249C1810 /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTests.swift; sourceTree = "<group>"; };
 		4C5E8A61602AAC5FDD9B49C3 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = cs.lproj/Localizable.strings; sourceTree = "<group>"; };
 		4FA9D694944DA8E0C43D1FCB /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
@@ -284,6 +288,7 @@
 				DF99E57239D4D71B87840235 /* TimerView.swift */,
 				52DA15621F87984BF287F7FA /* WidgetSync.swift */,
 				9A3CC110BE65138F17DF3924 /* Resources */,
+				442A90D778451C7EBF1E1E89 /* PrivacyInfo.xcprivacy */,
 			);
 			path = StickyPresenter;
 			sourceTree = "<group>";
@@ -338,6 +343,7 @@
 				8D466572AD7F3D57FAAA5F5E /* Widget.swift */,
 				693CDC6530CDA0FE07D952D5 /* WidgetBundle.swift */,
 				9D41BDA28319F0C8059713DD /* Resources */,
+				1846F65CE9CBD64305021D25 /* PrivacyInfo.xcprivacy */,
 			);
 			path = Widget;
 			sourceTree = "<group>";
@@ -396,8 +402,6 @@
 			dependencies = (
 			);
 			name = StickyPresenterTests;
-			packageProductDependencies = (
-			);
 			productName = StickyPresenterTests;
 			productReference = DE399B498CBCA502822BEAC0 /* StickyPresenterTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -414,8 +418,6 @@
 			dependencies = (
 			);
 			name = WidgetExtension;
-			packageProductDependencies = (
-			);
 			productName = WidgetExtension;
 			productReference = F5EC97CF9B635926B756EDE7 /* WidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
@@ -480,6 +482,7 @@
 				A84C16C6E41292AE50884A0D /* XCRemoteSwiftPackageReference "LeeoKit" */,
 			);
 			preferredProjectObjectVersion = 77;
+			productRefGroup = 3ADF417140C9F07A946E64C3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -497,6 +500,7 @@
 			files = (
 				9FF93CE7F5C60CE0290F7437 /* Assets.xcassets in Resources */,
 				BE31FD5D6A30DDD8F23DAB90 /* Localizable.strings in Resources */,
+				FAC7F4B25E6B986DA00E58AC /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -509,6 +513,7 @@
 				72249494A7AE606B2DA4695F /* BundledMusic in Resources */,
 				9D6A8492D0BBAE1E570437AE /* InfoPlist.strings in Resources */,
 				651F1EABC44F17252FC30D69 /* Localizable.strings in Resources */,
+				370555D4A097EFE0ED5ABC49 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
