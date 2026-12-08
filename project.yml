@@ -19,7 +19,7 @@ configFiles:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    from: 3.66.1
+    from: 3.68.1
 
 targets:
   StickyPresenter:
