@@ -213,9 +213,14 @@ class TimerEntry: ObservableObject, Identifiable {
 
     var isPomodoro: Bool { pomodoro != nil }
 
-    var remaining: TimeInterval { max(0, targetSeconds - elapsed) }
+    /// 시간 셈은 `Countdown` 이 한다 (→ TimerCore.swift, 테스트가 직접 검사한다).
+    private var countdown: Countdown { Countdown(target: targetSeconds, elapsed: elapsed) }
+
+    var remaining: TimeInterval { countdown.remaining }
     /// 뽀모도로는 구간이 끝나도 곧바로 다음 구간으로 넘어가므로 "완료" 상태가 없다.
-    var isFinished: Bool { !isPomodoro && elapsed >= targetSeconds }
+    var isFinished: Bool { !isPomodoro && countdown.isFinished }
+    /// 끝이 다가와 붉게 바뀌는 구간인가. 뽀모도로도 구간이 끝나기 전에 붉어진다.
+    var isWarning: Bool { countdown.isWarning }
     var progress: Double { min(1.0, elapsed / max(1, targetSeconds)) }
 
     /// 위젯·창 제목에 쓰는 이름. 뽀모도로는 현재 구간을 함께 보여준다.
@@ -302,8 +307,10 @@ class TimerEntry: ObservableObject, Identifiable {
             // 발표 타이머가 실제 시각에 맞춰 끝나도록 (TickClock 주석 참고).
             let passed = self.clock.consume()
             guard passed > 0 else { return }
-            self.elapsed = min(self.elapsed + TimeInterval(passed), self.targetSeconds)
-            guard self.elapsed >= self.targetSeconds else { return }
+            var countdown = self.countdown
+            countdown.advance(by: passed)
+            self.elapsed = countdown.elapsed
+            guard countdown.isFinished else { return }
 
             // 뽀모도로는 멈추지 않는다 — 집중이 끝나면 휴식으로, 휴식이 끝나면 다시 집중으로.
             // 잠자기처럼 한 구간보다 길게 건너뛰었어도 한 구간만 넘긴다. 깨어난 사람이
@@ -1661,11 +1668,6 @@ struct TimerWidgetView: View {
 
     // MARK: - 종료 임박 경고
 
-    /// 남은 시간이 이 값 이하로 떨어지면 붉은색으로 바뀐다.
-    ///
-    /// 비율(예: 남은 10%)로 정하지 않는다. 5분 타이머의 10%(30초)와 1시간 타이머의
-    /// 10%(6분)는 체감이 전혀 다르고, 짧은 타이머일수록 훨씬 늦게 알려야 쓸모가 있다.
-    /// 그래서 설정 시간대별 표로 둔다.
     /// VoiceOver 가 위젯을 한 번에 읽는 문장 — 이름 · 남은 시간 · 상태.
     private var accessibilitySummary: String {
         let remaining = L("a11y.timer.remaining", formatTime(entry.remaining))
@@ -1676,20 +1678,8 @@ struct TimerWidgetView: View {
         return name.isEmpty ? state : "\(name), \(state)"
     }
 
-    private var warningThreshold: TimeInterval {
-        switch entry.targetSeconds {
-        case ..<300:  return 10    // 5분 미만  → 마지막 10초
-        case ..<600:  return 60    // 10분 미만 → 마지막 1분
-        case ..<1800: return 120   // 30분 미만 → 마지막 2분
-        case ..<3600: return 180   // 1시간 미만 → 마지막 3분
-        default:      return 300   // 1시간 이상 → 마지막 5분
-        }
-    }
-
-    /// 완료 직전 구간인지. 이미 끝난 타이머는 완료 색이 따로 있으므로 제외한다.
-    private var isWarning: Bool {
-        !entry.isFinished && entry.remaining > 0 && entry.remaining <= warningThreshold
-    }
+    /// 완료 직전 구간인지 (기준표 → `Countdown.warningThreshold`).
+    private var isWarning: Bool { entry.isWarning }
 
     /// 뽀모도로 구간 색. 카멜레온 모드에서는 대비가 확보된 값으로 바뀐다.
     private var phaseColor: Color { adapted(entry.phase.color) }

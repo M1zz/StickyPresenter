@@ -47,10 +47,16 @@ final class Purchases: ObservableObject {
     // MARK: 판정
 
     /// 이 기능이 지금 열려 있는가.
-    func allows(_ feature: PlanFeature) -> Bool { !gatesActive || tier >= feature.tier }
+    func allows(_ feature: PlanFeature) -> Bool {
+        PlanEntitlement.allows(feature, tier: tier, gatesActive: gatesActive)
+    }
 
-    func canAddNote(having count: Int) -> Bool { allows(.notes) || count < PlanEntitlement.freeNotes }
-    func canAddTimer(having count: Int) -> Bool { allows(.timers) || count < PlanEntitlement.freeTimers }
+    func canAddNote(having count: Int) -> Bool {
+        PlanEntitlement.canAddNote(having: count, tier: tier, gatesActive: gatesActive)
+    }
+    func canAddTimer(having count: Int) -> Bool {
+        PlanEntitlement.canAddTimer(having: count, tier: tier, gatesActive: gatesActive)
+    }
 
     /// 리모컨 명령을 받아도 되는가. 체험 중이면 그 발표를 이어 가고, 붙은 채 오래 쉬었다면 남은 체험 한 번을 쓴다.
     func remoteControlAllowed() -> Bool {

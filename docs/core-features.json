@@ -8,24 +8,28 @@
     },
     {
       "id": "note-restore",
+      "test": "StickyPresenterTests/NoteStoreTests",
       "title": "노트가 저장되고 다시 열림",
       "steps": ["노트에 글을 적고 앱을 끈다", "앱을 다시 켠다"],
       "expect": "같은 글의 노트가 같은 자리에 돌아온다"
     },
     {
       "id": "timer",
+      "test": "StickyPresenterTests/TimerCoreTests",
       "title": "카운트다운 타이머",
       "steps": ["타이머에 0:10 을 넣고 시작", "끝날 때까지 기다린다"],
       "expect": "시간이 줄고, 끝이 다가오면 붉게 바뀌며, 끝나면 알림음과 깜빡이는 테두리가 나온다"
     },
     {
       "id": "teleprompter",
+      "test": "StickyPresenterTests/TeleprompterScrollTests",
       "title": "텔레프롬프터",
       "steps": ["대본을 넣고 재생"],
       "expect": "글이 일정한 속도로 올라가고 대본 끝에서 저절로 멈춘다"
     },
     {
       "id": "music",
+      "test": "StickyPresenterTests/MusicCoreTests",
       "title": "배경음악",
       "steps": ["음악 막대에서 분위기를 고르고 타이머를 시작", "타이머를 멈춘다"],
       "expect": "기본 곡이 부드럽게 켜지고, 타이머를 멈추면 부드럽게 꺼진다"
@@ -38,6 +42,7 @@
     },
     {
       "id": "purchase",
+      "test": "StickyPresenterTests/PlanTests",
       "title": "Plus · Pro 가 열림",
       "steps": ["요금제 화면을 연다", "구매 복원을 누른다"],
       "expect": "가격이 보이고, 산 등급의 기능(노트 무제한 등)이 열려 있다"

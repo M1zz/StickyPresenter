@@ -23,10 +23,9 @@ struct TeleprompterView: View {
     /// 좌우 반전은 Plus 에서 열린다. 켜 둔 채 칸이 내려가면 바로 읽히게 되돌려 보인다.
     private var mirrored: Bool { isMirrored && Gate.isOpen(.mirror) }
 
-    /// 마지막 줄이 화면 위쪽 40% 지점에 닿으면 끝난 것으로 본다 — 끝까지 밀어 올리면
-    /// 빈 화면만 남아 발표자가 대본이 끝났는지 잠깐 헷갈린다.
+    /// 끝으로 보는 자리 (→ TeleprompterScroll).
     private var maxOffset: CGFloat {
-        max(0, contentHeight - viewportHeight * 0.4)
+        TeleprompterScroll.maxOffset(content: contentHeight, viewport: viewportHeight)
     }
     
     init(initialText: String, onClose: @escaping () -> Void) {
@@ -265,7 +264,7 @@ struct TeleprompterView: View {
 
     /// 끝에서 재생을 누르면 처음부터 다시 — 끝난 자리에서 눌러도 아무 일 없으면 고장 난 것처럼 보인다.
     private func togglePlayback() {
-        if !isScrolling, scrollOffset >= maxOffset, maxOffset > 0 {
+        if !isScrolling, TeleprompterScroll.reachedEnd(scrollOffset, maxOffset: maxOffset), maxOffset > 0 {
             scrollOffset = 0
         }
         isScrolling.toggle()
@@ -273,10 +272,10 @@ struct TeleprompterView: View {
 
     private func startTicker() {
         stopTicker()
-        let t = Timer(timeInterval: 1.0 / 60.0, repeats: true) { _ in
+        let t = Timer(timeInterval: TeleprompterScroll.tick, repeats: true) { _ in
             DispatchQueue.main.async {
-                scrollOffset = min(scrollOffset + scrollSpeed / 60.0, maxOffset)
-                if scrollOffset >= maxOffset, isScrolling {
+                scrollOffset = TeleprompterScroll.step(scrollOffset, speed: scrollSpeed, maxOffset: maxOffset)
+                if TeleprompterScroll.reachedEnd(scrollOffset, maxOffset: maxOffset), isScrolling {
                     let readThrough = maxOffset > 0
                     isScrolling = false
                     // 원고를 끝까지 읽었다 — 만족도 질문의 근거

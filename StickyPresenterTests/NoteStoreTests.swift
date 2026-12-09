@@ -29,6 +29,33 @@ final class NoteStoreTests: XCTestCase {
         XCTAssertEqual(store.load(), .loaded(archive))
     }
 
+    /// 핵심 기능 note-restore: 노트에 글을 적고 앱을 껐다 켜면 같은 글의 노트가 같은 자리에 돌아온다.
+    /// 앱이 끌 때 쓰는 길(`StickyNote.record` → 저장)과 켤 때 쓰는 길(읽기 → `StickyNote(record:)` → 화면 안 자리)을 그대로 지난다.
+    func testNoteComesBackWithSameTextAtSamePlace() throws {
+        let note = StickyNote(text: "인사 → 문제 → 해결\n마무리 질문 받기", color: .blue,
+                              position: CGPoint(x: 812, y: 433), size: CGSize(width: 320, height: 260),
+                              opacity: 0.7, fontSize: 20, isLocked: true)
+        try store.save(NoteArchive(notes: [note.record]))
+
+        // 다시 켠 앱 — 같은 파일을 새로 연다.
+        guard case .loaded(let archive) = NoteFileStore(fileURL: store.fileURL).load() else {
+            return XCTFail("저장한 노트를 읽지 못했다")
+        }
+        XCTAssertEqual(archive.notes.count, 1)
+        let back = StickyNote(record: archive.notes[0])
+        XCTAssertEqual(back.id, note.id)
+        XCTAssertEqual(back.text, note.text)
+        XCTAssertEqual(back.color, .blue)
+        XCTAssertEqual(back.opacity, 0.7)
+        XCTAssertEqual(back.fontSize, 20)
+        XCTAssertTrue(back.isLocked)
+
+        // 화면이 그대로면 자리도 그대로다.
+        let screen = CGRect(x: 0, y: 0, width: 1512, height: 944)
+        let frame = visibleNoteFrame(CGRect(origin: back.position, size: back.size), screens: [screen], fallback: screen)
+        XCTAssertEqual(frame, CGRect(x: 812, y: 433, width: 320, height: 260))
+    }
+
     /// 깨진 파일은 지우지 않고 옆으로 옮겨 둔다 — 다음 저장이 원본을 덮어쓰지 않게.
     func testCorruptFileIsMovedAsideNotDeleted() throws {
         try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)

@@ -91,6 +91,24 @@ enum PlanEntitlement {
         productIDs.contains { lifetimeIDs.contains($0) && tierByProduct[$0] == tier }
     }
 
+    // MARK: 열림 판정
+
+    /// 이 칸에서 이 기능이 열려 있는가. 유료 상품을 아직 한 번도 불러오지 못했으면(`gatesActive` 가 false)
+    /// 살 수 없는데 막히는 사람이 없게 다 연다.
+    static func allows(_ feature: PlanFeature, tier: PlanTier, gatesActive: Bool) -> Bool {
+        !gatesActive || tier >= feature.tier
+    }
+
+    /// 노트를 한 장 더 붙여도 되는가 (`count` = 지금 붙은 노트 수).
+    static func canAddNote(having count: Int, tier: PlanTier, gatesActive: Bool) -> Bool {
+        allows(.notes, tier: tier, gatesActive: gatesActive) || count < freeNotes
+    }
+
+    /// 타이머를 하나 더 띄워도 되는가 (`count` = 지금 타이머 수).
+    static func canAddTimer(having count: Int, tier: PlanTier, gatesActive: Bool) -> Bool {
+        allows(.timers, tier: tier, gatesActive: gatesActive) || count < freeTimers
+    }
+
     // MARK: 먼저 쓰던 사람
 
     /// 페이월이 생기기 전 마지막 마케팅 버전. 그때까지 받은 사람은 Pro 를 그대로 쓴다 —

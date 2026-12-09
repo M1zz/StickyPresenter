@@ -58,6 +58,66 @@ final class PlanTests: XCTestCase {
         XCTAssertEqual(E.freeRemoteTalks, 3)
     }
 
+    /// 앱이 부르는 상품 ID 가 StoreKit 설정 파일의 상품과 글자 하나까지 같다 — 하나라도 어긋나면 그 단추는 가격이 안 뜬다.
+    func testProductIDsMatchStoreKitConfiguration() throws {
+        let url = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("StickyPresenter.storekit")
+        let json = try JSONSerialization.jsonObject(with: Data(contentsOf: url))
+        var found = Set<String>()
+        func collect(_ node: Any) {
+            if let dict = node as? [String: Any] {
+                if let id = dict["productID"] as? String { found.insert(id) }
+                dict.values.forEach(collect)
+            } else if let array = node as? [Any] {
+                array.forEach(collect)
+            }
+        }
+        collect(json)
+        XCTAssertEqual(found, Set(E.productIDs + E.tipProductIDs))
+    }
+
+    // MARK: 칸 → 열림 (핵심 기능 purchase)
+
+    /// 산 것(복원한 영수증)에서 칸을 정하고, 그 칸이 여는 기능만 열린다.
+    func testBoughtTierOpensItsFeaturesOnly() {
+        let cases: [(owned: Set<String>, tier: PlanTier)] = [
+            ([], .free),
+            ([E.plusLifetimeID], .plus),
+            ([E.plusMonthlyID], .plus),
+            ([E.proYearlyID], .pro),
+            ([E.plusLifetimeID, E.upgradeID], .pro),
+        ]
+        for (owned, expected) in cases {
+            let tier = E.tier(owning: owned)
+            XCTAssertEqual(tier, expected, "\(owned)")
+            for feature in PlanFeature.allCases {
+                XCTAssertEqual(E.allows(feature, tier: tier, gatesActive: true), feature.tier <= expected,
+                               "\(expected) 의 \(feature)")
+            }
+        }
+    }
+
+    /// 무료는 노트 5장 · 타이머 2개까지, Plus 부터 무제한.
+    func testFreeLimitsAndUnlimitedWhenPaid() {
+        XCTAssertTrue(E.canAddNote(having: 4, tier: .free, gatesActive: true))
+        XCTAssertFalse(E.canAddNote(having: 5, tier: .free, gatesActive: true))
+        XCTAssertTrue(E.canAddTimer(having: 1, tier: .free, gatesActive: true))
+        XCTAssertFalse(E.canAddTimer(having: 2, tier: .free, gatesActive: true))
+        for tier in [PlanTier.plus, .pro] {
+            XCTAssertTrue(E.canAddNote(having: 500, tier: tier, gatesActive: true))
+            XCTAssertTrue(E.canAddTimer(having: 50, tier: tier, gatesActive: true))
+        }
+    }
+
+    /// 상품을 아직 불러오지 못했으면(살 수 없으면) 아무것도 잠그지 않는다.
+    func testNothingIsLockedBeforeProductsLoad() {
+        for feature in PlanFeature.allCases {
+            XCTAssertTrue(E.allows(feature, tier: .free, gatesActive: false))
+        }
+        XCTAssertTrue(E.canAddNote(having: 99, tier: .free, gatesActive: false))
+    }
+
     // MARK: 먼저 쓰던 사람
 
     func testEarlyUsersAreThoseBeforeThePaywall() {

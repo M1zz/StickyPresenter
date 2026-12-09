@@ -155,6 +155,41 @@ struct TickClock {
     }
 }
 
+// MARK: - Countdown
+/// 카운트다운 한 개의 셈 — 흐른 시간 · 남은 시간 · 끝 임박 경고 · 끝남.
+/// `TimerEntry` 가 틱마다 이것으로 시간을 더하고, 위젯이 이것으로 붉게 바꿀 때를 정한다.
+struct Countdown: Equatable {
+    var target: TimeInterval
+    var elapsed: TimeInterval = 0
+
+    var remaining: TimeInterval { max(0, target - elapsed) }
+    var isFinished: Bool { elapsed >= target }
+
+    /// 끝이 다가와 붉게 바뀌는 구간인가. 이미 끝난 것은 끝남 색이 따로 있어 빼낸다.
+    var isWarning: Bool { !isFinished && remaining <= Self.warningThreshold(for: target) }
+
+    /// 흐른 초를 더한다. 목표를 넘어가지 않는다.
+    mutating func advance(by seconds: Int) {
+        guard seconds > 0 else { return }
+        elapsed = min(elapsed + TimeInterval(seconds), target)
+    }
+
+    /// 남은 시간이 이 값 이하로 떨어지면 붉은색으로 바뀐다.
+    ///
+    /// 비율(예: 남은 10%)로 정하지 않는다. 5분 타이머의 10%(30초)와 1시간 타이머의
+    /// 10%(6분)는 체감이 전혀 다르고, 짧은 타이머일수록 훨씬 늦게 알려야 쓸모가 있다.
+    /// 그래서 설정 시간대별 표로 둔다.
+    static func warningThreshold(for target: TimeInterval) -> TimeInterval {
+        switch target {
+        case ..<300:  return 10    // 5분 미만  → 마지막 10초
+        case ..<600:  return 60    // 10분 미만 → 마지막 1분
+        case ..<1800: return 120   // 30분 미만 → 마지막 2분
+        case ..<3600: return 180   // 1시간 미만 → 마지막 3분
+        default:      return 300   // 1시간 이상 → 마지막 5분
+        }
+    }
+}
+
 // MARK: - Timer Activity (App Nap)
 /// 타이머가 도는 동안 App Nap 에 들지 않게 붙잡는다.
 ///

@@ -2,65 +2,6 @@ import SwiftUI
 import AVFoundation
 import AppKit
 
-// MARK: - Music Mood
-// 분위기별로 폴더를 나눠, 사용자가 직접 넣은 음원을 골라 틀 수 있게 한다.
-// 폴더명은 Finder에서 순서대로 보이도록 숫자 접두사를 붙인 영문 고정값.
-enum MusicMood: String, CaseIterable, Identifiable {
-    case focus      // 집중 — 잔잔한 반복, 가사 없음
-    case calm       // 차분 — 앰비언트/피아노
-    case jazz       // 재즈 — 카페 재즈, 보사노바
-    case upbeat     // 활기 — 가벼운 팝/펑크
-
-    var id: String { rawValue }
-
-    /// 디스크상의 폴더명
-    var folderName: String {
-        switch self {
-        case .focus:  return "1-Focus"
-        case .calm:   return "2-Calm"
-        case .jazz:   return "3-Jazz"
-        case .upbeat: return "4-Upbeat"
-        }
-    }
-
-    var label: String {
-        switch self {
-        case .focus:  return L("mood.focus")
-        case .calm:   return L("mood.calm")
-        case .jazz:   return L("mood.jazz")
-        case .upbeat: return L("mood.upbeat")
-        }
-    }
-
-    var icon: String {
-        switch self {
-        case .focus:  return "brain.head.profile"
-        case .calm:   return "moon.stars.fill"
-        case .jazz:   return "music.quarternote.3"
-        case .upbeat: return "bolt.fill"
-        }
-    }
-
-    var tint: Color {
-        switch self {
-        case .focus:  return Color(red: 0.35, green: 0.55, blue: 0.95)
-        case .calm:   return Color(red: 0.55, green: 0.45, blue: 0.85)
-        case .jazz:   return Color(red: 0.85, green: 0.55, blue: 0.25)
-        case .upbeat: return Color(red: 0.95, green: 0.40, blue: 0.45)
-        }
-    }
-
-    /// 툴팁·안내문에 쓰는 설명
-    var hint: String {
-        switch self {
-        case .focus:  return L("mood.focus.hint")
-        case .calm:   return L("mood.calm.hint")
-        case .jazz:   return L("mood.jazz.hint")
-        case .upbeat: return L("mood.upbeat.hint")
-        }
-    }
-}
-
 // MARK: - Music Library
 // 앱에 담긴 기본 곡(BundledMusic, Kevin MacLeod · CC BY 4.0)과
 // 앱 컨테이너 안의 Music 폴더에 사용자가 넣은 곡을 분위기별로 합쳐 재생 목록을 만든다.
@@ -288,10 +229,10 @@ final class MusicPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
     func syncWithTimers() {
         guard followsTimer else { return }
         let anyRunning = NoteManager.shared.timerListManager.entries.contains { $0.isRunning }
-        if anyRunning {
-            if !isPlaying { start() }
-        } else if isPlaying {
-            stop()
+        switch MusicFollow.decide(followsTimer: followsTimer, anyTimerRunning: anyRunning, isPlaying: isPlaying) {
+        case .start: start()
+        case .stop:  stop()
+        case .keep:  break
         }
     }
 
@@ -351,16 +292,14 @@ final class MusicPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
     private func fade(to target: Double, duration: TimeInterval = 0.8, completion: (() -> Void)? = nil) {
         fadeTimer?.invalidate()
 
-        let step = 1.0 / 30.0
-        let delta = (target - fadeGain) / (duration / step)
-        guard abs(delta) > 0 else { fadeGain = target; applyVolume(); completion?(); return }
+        let ramp = FadeRamp(from: fadeGain, to: target, duration: duration)
+        guard !ramp.isInstant else { fadeGain = target; applyVolume(); completion?(); return }
 
-        let t = Foundation.Timer(timeInterval: step, repeats: true) { [weak self] timer in
+        let t = Foundation.Timer(timeInterval: FadeRamp.step, repeats: true) { [weak self] timer in
             guard let self else { timer.invalidate(); return }
-            self.fadeGain += delta
-            let done = delta > 0 ? self.fadeGain >= target : self.fadeGain <= target
+            let (gain, done) = ramp.next(after: self.fadeGain)
+            self.fadeGain = gain
             if done {
-                self.fadeGain = target
                 timer.invalidate()
                 self.fadeTimer = nil
             }

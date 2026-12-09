@@ -99,6 +99,64 @@ final class TimerCoreTests: XCTestCase {
         XCTAssertEqual(clock.anchor, start)
     }
 
+    // MARK: Countdown (핵심 기능 timer)
+
+    /// "0:10" 을 넣고 시작 → 1초마다 줄고, 끝 근처에서 붉어지고, 0 에서 끝난다.
+    /// 시간은 벽시계(`TickClock`)에 날짜를 넣어 빠르게 흘린다 — 앱의 틱과 같은 셈이다.
+    func testTenSecondCountdownRunsToTheEnd() {
+        var countdown = Countdown(target: parseTimerInput("0:10"))
+        XCTAssertEqual(countdown.target, 10)
+        let start = Date(timeIntervalSinceReferenceDate: 5000)
+        var clock = TickClock(start: start)
+
+        for second in 1...10 {
+            XCTAssertFalse(countdown.isFinished, "\(second - 1)초에 벌써 끝났다")
+            countdown.advance(by: clock.consume(now: start.addingTimeInterval(Double(second))))
+            XCTAssertEqual(countdown.remaining, TimeInterval(10 - second))
+            if second < 10 { XCTAssertTrue(countdown.isWarning, "10초 타이머는 마지막 10초 내내 붉다") }
+        }
+        XCTAssertTrue(countdown.isFinished)
+        XCTAssertFalse(countdown.isWarning, "끝나면 경고가 아니라 끝남 상태")
+
+        // 끝난 뒤 시간이 더 흘러도 목표를 넘지 않는다.
+        countdown.advance(by: clock.consume(now: start.addingTimeInterval(15)))
+        XCTAssertEqual(countdown.elapsed, 10)
+        XCTAssertEqual(countdown.remaining, 0)
+    }
+
+    /// 5분 타이머는 마지막 1분에야 붉어진다 — 처음부터 붉으면 경고가 아니다.
+    func testWarningStartsNearTheEndOnly() {
+        var countdown = Countdown(target: parseTimerInput("5"))
+        XCTAssertFalse(countdown.isWarning)
+        countdown.advance(by: 239)                // 남은 61초
+        XCTAssertFalse(countdown.isWarning)
+        countdown.advance(by: 1)                  // 남은 60초
+        XCTAssertTrue(countdown.isWarning)
+        countdown.advance(by: 60)
+        XCTAssertTrue(countdown.isFinished)
+        XCTAssertFalse(countdown.isWarning)
+    }
+
+    func testWarningThresholdsByLength() {
+        XCTAssertEqual(Countdown.warningThreshold(for: 60), 10)
+        XCTAssertEqual(Countdown.warningThreshold(for: 300), 60)
+        XCTAssertEqual(Countdown.warningThreshold(for: 1200), 120)
+        XCTAssertEqual(Countdown.warningThreshold(for: 2700), 180)
+        XCTAssertEqual(Countdown.warningThreshold(for: 5400), 300)
+    }
+
+    /// Mac 이 잠들었다 깨도 흐른 시간만큼 줄고, 지나쳤으면 바로 끝난다.
+    func testCountdownCatchesUpAfterSleep() {
+        var countdown = Countdown(target: 600)
+        let start = Date(timeIntervalSinceReferenceDate: 0)
+        var clock = TickClock(start: start)
+        countdown.advance(by: clock.consume(now: start.addingTimeInterval(200)))
+        XCTAssertEqual(countdown.remaining, 400)
+        countdown.advance(by: clock.consume(now: start.addingTimeInterval(1000)))
+        XCTAssertTrue(countdown.isFinished)
+        XCTAssertEqual(countdown.elapsed, 600)
+    }
+
     // MARK: RemainingText (Siri "남은 시간?")
 
     func testRemainingTimeIsSpokenInWords() {
