@@ -161,7 +161,7 @@ Privacy Policy: https://m1zz.github.io/StickyPresenter/en/privacy.html
 
 ### 키워드
 
-public,speaking,webinar,stickies,presenter,overlay,rehearsal,teleprompter,cue,script,lecture,speech
+presentation,teleprompter,pitch,stage,floating,meeting,talk,lecture,speech,rehearsal,webinar,cue
 
 ### 지원 URL
 
