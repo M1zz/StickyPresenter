@@ -175,8 +175,9 @@ class NoteManager: ObservableObject {
             backing: .buffered,
             defer: false
         )
-        panel.level = NSWindow.Level(rawValue: Int(CGWindowLevelForKey(.maximumWindow)))
         panel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary]
+        // 높이는 .floating(일반 창 바로 위) — 전체 화면 발표 위에 뜨는 것은 fullScreenAuxiliary 가 맡는다.
+        // (예전 '.maximumWindow' 줄은 이 줄이 곧바로 덮어써서 쓰이지 않았다 — 2026-12-11 지움, 동작 그대로)
         panel.isFloatingPanel = true
         panel.hidesOnDeactivate = false
         panel.title = L("window.timers")
