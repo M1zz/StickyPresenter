@@ -266,10 +266,7 @@ final class RemoteControlHost: NSObject, ObservableObject {
             broadcastState()
 
         case .toggleRun(let id):
-            guard let e = entry(id) else { return }
-            // 완료된 타이머를 다시 누르면 되감고 시작 — 패널의 재생 버튼과 같은 동작.
-            if e.isFinished { e.reset() }
-            e.toggleRunning()
+            guard RemoteInbox.toggleRun(id, among: entries) else { return }
 
         case .addSeconds(let id):      entry(id)?.addSeconds()
         case .subtractSeconds(let id): entry(id)?.subtractSeconds()
@@ -320,6 +317,8 @@ final class RemoteControlHost: NSObject, ObservableObject {
     }
 }
 
+extension TimerEntry: RemoteDrivenTimer {}
+
 private extension RemoteCommand {
     var isStateRequest: Bool {
         if case .requestState = self { return true }
@@ -352,9 +351,7 @@ extension RemoteControlHost: MCSessionDelegate {
     }
 
     nonisolated func session(_ session: MCSession, didReceive data: Data, fromPeer peerID: MCPeerID) {
-        guard let packet = try? RemotePacket.decode(data) else { return }
-        // 리모컨이 상태를 보내오는 일은 없다. 명령만 처리한다.
-        guard case .command(let command) = packet else { return }
+        guard let command = RemoteInbox.command(from: data) else { return }
         Task { @MainActor in self.apply(command) }
     }
 
@@ -380,29 +377,23 @@ extension RemoteControlHost: MCNearbyServiceAdvertiserDelegate {
         // 발표 직전에 Mac 을 만지게 만드는 수락 다이얼로그는 여전히 띄우지 않는다 —
         // 확인은 리모컨 쪽에서 코드를 한 번 입력하는 것으로 끝난다.
         Task { @MainActor in
-            guard let context, let request = try? PairingRequest.decode(context) else {
+            let verdict = InvitationVerdict.judge(context: context, pairingCode: self.pairingCode) {
+                self.pairedRemotes[$0] != nil
+            }
+            switch verdict {
+            case .outdated:
                 // 컨텍스트가 없는 초대 = 페어링을 모르는 옛 리모컨 앱. 두 앱을 함께 올려야 한다.
                 NSLog("[Remote] 신원이 없는 초대를 거절함 (리모컨 앱 업데이트 필요)")
                 self.problem = .outdatedRemote
                 invitationHandler(false, nil)
-                return
-            }
-
-            if self.pairedRemotes[request.remoteID] != nil {
-                self.remember(request)   // 기기 이름이 바뀌었을 수 있으니 갱신해 둔다
-                invitationHandler(true, self.makeSession())
-                return
-            }
-
-            guard request.code == self.pairingCode else {
+            case .wrongCode(let request):
                 NSLog("[Remote] 코드가 맞지 않아 거절함: \(request.remoteName)")
                 self.problem = .wrongCode(remoteName: request.remoteName)
                 invitationHandler(false, nil)
-                return
+            case .paired(let request), .codeMatched(let request):
+                self.remember(request)   // 아는 리모컨이면 바뀌었을 수 있는 기기 이름을 갱신한다
+                invitationHandler(true, self.makeSession())
             }
-
-            self.remember(request)
-            invitationHandler(true, self.makeSession())
         }
     }
 

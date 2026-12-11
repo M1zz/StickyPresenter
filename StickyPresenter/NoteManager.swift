@@ -140,33 +140,6 @@ class NoteManager: ObservableObject {
         }
     }
 
-    // MARK: - Create floating panel (no chrome)
-    private func createFloatingPanel(frame: NSRect) -> NSPanel {
-        let panel = NSPanel(
-            contentRect: frame,
-            styleMask: [.nonactivatingPanel, .titled, .closable, .resizable, .fullSizeContentView],
-            backing: .buffered,
-            defer: false
-        )
-        panel.level = NSWindow.Level(rawValue: Int(CGWindowLevelForKey(.maximumWindow)))
-        panel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary]
-        panel.isFloatingPanel = true
-        panel.hidesOnDeactivate = false
-        panel.titleVisibility = .hidden
-        panel.titlebarAppearsTransparent = true
-        panel.isMovableByWindowBackground = true
-        panel.isOpaque = false
-        panel.backgroundColor = .clear
-        panel.hasShadow = true
-        panel.standardWindowButton(.closeButton)?.isHidden = true
-        panel.standardWindowButton(.miniaturizeButton)?.isHidden = true
-        panel.standardWindowButton(.zoomButton)?.isHidden = true
-        panel.becomesKeyOnlyIfNeeded = true
-        panel.worksWhenModal = true
-        panel.isReleasedWhenClosed = false  // Swift ARC와 충돌 방지 (이중 해제 크래시)
-        return panel
-    }
-
     // MARK: - Create timer widget window (NSWindow for AirPlay/screen sharing support)
     private func createTimerWidgetWindow(frame: NSRect) -> NSWindow {
         // .resizable 을 넣지 말 것.
@@ -410,7 +383,7 @@ class NoteManager: ObservableObject {
     func showNote(_ note: StickyNote) {
         if note.panel != nil { note.panel?.orderFront(nil); return }
         let frame = NSRect(x: note.position.x, y: note.position.y, width: note.size.width, height: note.size.height)
-        let panel = createFloatingPanel(frame: frame)
+        let panel = FloatingPanel.make(frame: frame)
         panel.alphaValue = note.opacity
         panel.minSize = NSSize(width: 200, height: 150)
         panel.contentView = NSHostingView(rootView:
@@ -706,7 +679,7 @@ class NoteManager: ObservableObject {
         let sf = ScreenMap.mainFrame()
         let w: CGFloat = 600, h: CGFloat = 400
         let frame = NSRect(x: (sf.width - w) / 2, y: sf.height - h - 80, width: w, height: h)
-        let panel = createFloatingPanel(frame: frame)
+        let panel = FloatingPanel.make(frame: frame)
         panel.alphaValue = 0.88
         panel.minSize = NSSize(width: 400, height: 250)
         panel.contentView = NSHostingView(rootView:

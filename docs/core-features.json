@@ -2,6 +2,7 @@
   "features": [
     {
       "id": "note-over-fullscreen",
+      "test": "StickyPresenterTests/NoteOverFullscreenTests",
       "title": "전체 화면 발표 위에 노트 띄우기",
       "steps": ["Keynote 를 전체 화면으로 재생", "단축키로 새 노트를 만들고 글을 적는다"],
       "expect": "노트가 슬라이드 위에 그대로 떠 있고 글이 적힌다"
@@ -36,6 +37,7 @@
     },
     {
       "id": "remote",
+      "test": "StickyPresenterTests/RemoteCoreTests",
       "title": "iPhone 리모컨",
       "steps": ["iPhone 앱에서 네 자리 코드로 Mac 에 연결", "iPhone 에서 타이머를 시작하고 멈춘다"],
       "expect": "Mac 의 타이머가 iPhone 에서 누른 대로 움직인다"

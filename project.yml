@@ -102,7 +102,8 @@ targets:
 
   # 순수 로직 단위 테스트. 앱을 호스트로 띄우지 않고 검사 대상 파일을 직접 컴파일한다 —
   # 앱을 띄우면 메뉴 막대·패널·Bonjour 광고까지 켜져 테스트가 느려지고 흔들린다.
-  # 그래서 여기 넣는 파일은 AppKit 창이나 싱글턴에 기대지 않아야 한다 (TimerCore · NoteStore · Models · Plan · TeleprompterScroll · MusicCore).
+  # 그래서 여기 넣는 파일은 싱글턴이나 LeeoKit 에 기대지 않아야 한다 (TimerCore · NoteStore · Models · Plan · TeleprompterScroll · MusicCore · RemoteCore).
+  # 창은 FloatingPanel 하나만 — 노트 창을 만들기만 하고 띄우지 않는다.
   StickyPresenterTests:
     type: bundle.unit-test
     platform: macOS
@@ -115,6 +116,9 @@ targets:
       - path: StickyPresenter/Plan.swift
       - path: StickyPresenter/TeleprompterScroll.swift
       - path: StickyPresenter/MusicCore.swift
+      - path: StickyPresenter/FloatingPanel.swift
+      - path: StickyPresenter/RemoteCore.swift
+      - path: Shared/RemoteProtocol.swift
       - path: Shared/Localization.swift
       - path: Shared/PlanTier.swift
       - path: Shared/SharedTimerStore.swift
