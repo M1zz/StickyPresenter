@@ -11,7 +11,7 @@
 "menu.remote" = "📱 리모컨";
 "menu.contact.email" = "✉️ 이메일 (leeo@kakao.com)";
 "menu.contact.instagram" = "📷 인스타그램 DM (@lee25_ios)";
-"menu.quit" = "StickyPresenter 종료";
+"menu.quit" = "발표자 도구 종료";
 
 "color.yellow" = "🟡 노랑";
 "color.pink" = "🩷 분홍";
@@ -41,7 +41,7 @@
 "alert.removeAll.confirm" = "모두 지우기";
 
 /* ===== 첫 실행 안내 노트 ===== */
-"guide.note" = "👋 StickyPresenter 사용법\n\n📌 끌어서 노트 옮기기\n🖱 마우스를 올리면 조절 버튼\n🎨 색상 · 투명도 · 글자 크기\n🔒 잠금 버튼으로 편집 막기\n\n⌘⌃N  새 스티키 노트\n⌘⌃T  타이머 열기\n⌘⌃B  뽀모도로 (25/5)\n⌘⌃P  텔레프롬프터\n⌘⌃S  모든 노트 보이기\n⌘⌃H  모든 노트 감추기\n\n💡 타이머 창에서도 스티키 노트를\n   바로 만들 수 있어요!";
+"guide.note" = "👋 발표자 도구 사용법\n\n📌 끌어서 노트 옮기기\n🖱 마우스를 올리면 조절 버튼\n🎨 색상 · 투명도 · 글자 크기\n🔒 잠금 버튼으로 편집 막기\n\n⌘⌃N  새 스티키 노트\n⌘⌃T  타이머 열기\n⌘⌃B  뽀모도로 (25/5)\n⌘⌃P  텔레프롬프터\n⌘⌃S  모든 노트 보이기\n⌘⌃H  모든 노트 감추기\n\n💡 타이머 창에서도 스티키 노트를\n   바로 만들 수 있어요!";
 
 /* ===== 텔레프롬프터 ===== */
 "teleprompter.placeholder" = "여기에 대본을 붙여 넣으세요...\n\n텔레프롬프터가 대본을 자동으로 넘겨 줍니다.\n\n아래 조절 막대로 속도와 글자 크기를 맞추세요.";
@@ -155,11 +155,11 @@
 "alert.notesCorrupt.title" = "저장된 노트를 읽지 못했습니다";
 "alert.notesCorrupt.message" = "노트 파일이 손상되어 빈 상태로 시작합니다. 원래 파일은 지우지 않고 %@ 이름으로 보관해 두었습니다. 복구가 필요하면 이 파일을 개발자에게 보내 주세요.";
 "alert.notesCorrupt.reveal" = "Finder에서 보기";
-"window.guide" = "StickyPresenter 사용 가이드";
+"window.guide" = "발표자 도구 사용 가이드";
 "settings.general" = "일반";
 "settings.launchAtLogin" = "로그인할 때 자동으로 열기";
 "settings.launchAtLogin.failed" = "로그인 항목을 바꾸지 못했습니다: %@";
-"settings.launchAtLogin.approval" = "시스템 설정 ▸ 일반 ▸ 로그인 항목에서 StickyPresenter를 허용해 주세요.";
+"settings.launchAtLogin.approval" = "시스템 설정 ▸ 일반 ▸ 로그인 항목에서 발표자 도구를 허용해 주세요.";
 "settings.defaultColor" = "새 노트 색";
 "settings.help" = "도움말";
 "settings.showGuide" = "사용 가이드 열기";
@@ -194,7 +194,7 @@
 "timer.inputHelp.pomodoro" = "집중/휴식 반복 뽀모도로";
 "timer.inputHelp.footer" = "예시를 누르면 입력창에 채워집니다. 최대 99:59:59까지 설정할 수 있어요.";
 "chameleon.permission.title" = "카멜레온 테마에는 화면 기록 권한이 필요해요";
-"chameleon.permission.message" = "카멜레온은 타이머 바로 뒤 화면의 색을 1초에 한 번 읽어 배경색을 맞춥니다. 읽은 화면은 색을 계산하는 데만 쓰고 저장하거나 어디로도 보내지 않습니다.\n\n계속하면 macOS가 권한을 묻습니다. 예전에 거부했다면 시스템 설정에서 StickyPresenter를 켜 주세요.";
+"chameleon.permission.message" = "카멜레온은 타이머 바로 뒤 화면의 색을 1초에 한 번 읽어 배경색을 맞춥니다. 읽은 화면은 색을 계산하는 데만 쓰고 저장하거나 어디로도 보내지 않습니다.\n\n계속하면 macOS가 권한을 묻습니다. 예전에 거부했다면 시스템 설정에서 발표자 도구를 켜 주세요.";
 "chameleon.permission.continue" = "계속";
 "chameleon.permission.openSettings" = "시스템 설정 열기";
 "chameleon.permission.skip" = "건너뛰기";
@@ -206,7 +206,7 @@
 "hotkey.showNotes" = "모든 노트 보이기";
 "hotkey.hideNotes" = "모든 노트 감추기";
 "guide.welcome.title" = "시작하기";
-"guide.welcome.summary" = "StickyPresenter는 Keynote 전체 화면 위에도 떠 있는 발표용 노트·타이머·텔레프롬프터입니다.";
+"guide.welcome.summary" = "발표자 도구는 Keynote 전체 화면 위에도 떠 있는 발표용 노트·타이머·텔레프롬프터입니다.";
 "guide.welcome.1" = "모든 창은 전체 화면 발표 위에 떠 있고, 발표 앱의 포커스를 빼앗지 않습니다.";
 "guide.welcome.2" = "메뉴 막대의 노트 아이콘에서 모든 기능을 열 수 있어요. Dock에는 아이콘이 없습니다.";
 "guide.welcome.3" = "노트는 적는 즉시 이 Mac에 저장되어, 앱을 다시 켜도 같은 자리에 돌아옵니다.";
@@ -255,14 +255,14 @@
 "remote.unavailable" = "iPhone 리모컨을 잠시 쓸 수 없습니다";
 
 /* Onboarding (first launch) */
-"onboarding.window" = "StickyPresenter에 오신 걸 환영합니다";
-"onboarding.menubar.title" = "StickyPresenter는 메뉴 막대에 있어요";
+"onboarding.window" = "발표자 도구에 오신 걸 환영합니다";
+"onboarding.menubar.title" = "발표자 도구는 메뉴 막대에 있어요";
 "onboarding.menubar.body" = "Dock 아이콘이 없습니다. 노트·타이머·텔레프롬프터·설정은 모두 화면 오른쪽 위 노트 아이콘 안에 있습니다.";
 "onboarding.menubar.icon" = "메뉴 막대에서 이 아이콘을 찾으세요";
 "onboarding.hotkeys.title" = "발표 중에 쓰는 단축키";
 "onboarding.hotkeys.body" = "Keynote나 PowerPoint가 전체 화면이어도, 슬라이드에서 벗어나지 않고 바로 듣습니다.";
 "onboarding.launch.title" = "발표 전에 미리 켜 두기";
-"onboarding.launch.body" = "로그인할 때 StickyPresenter를 열어 두면, 무대에 오를 때 노트와 타이머가 이미 기다리고 있습니다.";
+"onboarding.launch.body" = "로그인할 때 발표자 도구를 열어 두면, 무대에 오를 때 노트와 타이머가 이미 기다리고 있습니다.";
 "onboarding.launch.later" = "설정에서 언제든 바꿀 수 있습니다.";
 "onboarding.back" = "이전";
 "onboarding.openGuide" = "사용 가이드 보기";
@@ -319,7 +319,7 @@
 "roadmap.siri-ai.detail" = "앱 이름을 말하지 않아도 Siri가 노트를 찾아 주고 타이머를 바로 시작해요.";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"tip.talks" = "StickyPresenter 와 함께 발표를 %d번 마쳤어요";
+"tip.talks" = "발표자 도구와 함께 발표를 %d번 마쳤어요";
 
 /* ===== 손쉬운 사용 (VoiceOver 이름 · 음성 명령 단어) ===== */
 "a11y.timer.input" = "타이머 시간";
@@ -355,10 +355,10 @@
 
 /* ===== Plus · Pro ===== */
 "notes.export.failed" = "노트를 저장하지 못했어요";
-"notes.export.filename" = "StickyPresenter 노트.json";
+"notes.export.filename" = "발표자 도구 노트.json";
 "notes.import.done" = "노트 %d장을 불러왔어요";
 "notes.import.failed" = "노트를 불러오지 못했어요";
-"notes.import.failed.detail" = "StickyPresenter에서 내보낸 노트 파일을 골라 주세요.";
+"notes.import.failed.detail" = "발표자 도구에서 내보낸 노트 파일을 골라 주세요.";
 "notes.import.nothing" = "새로 불러올 노트가 없어요. 이 파일의 노트는 이미 화면에 있어요.";
 "plan.buy.lifetime" = "평생으로 사기";
 "plan.buy.monthly" = "월 구독 시작";
@@ -443,7 +443,7 @@
 "settings.exportNotes" = "노트 내보내기…";
 "settings.importNotes" = "노트 불러오기…";
 "settings.notes" = "노트";
-"plan.shortcuts.dialog" = "단축어 · Siri로 시작하기는 StickyPresenter Pro에서 열려요. Mac 화면을 확인해 주세요.";
+"plan.shortcuts.dialog" = "단축어 · Siri로 시작하기는 발표자 도구 Pro에서 열려요. Mac 화면을 확인해 주세요.";
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
 "intent.addNote.title" = "노트 추가";
