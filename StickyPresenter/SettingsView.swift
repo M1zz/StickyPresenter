@@ -21,7 +21,7 @@ struct SettingsView: View {
             Section {
                 PlanSettingsRows()
             } header: {
-                Text(verbatim: "StickyPresenter Plus · Pro")
+                Text(verbatim: "\(StickyPresenterSpec.displayName) Plus · Pro")
             }
 
             Section(L("settings.general")) {

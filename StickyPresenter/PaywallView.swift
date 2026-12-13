@@ -36,7 +36,7 @@ enum Paywall {
     /// 막힌 자리에서 부른다.
     static func present(_ cause: PaywallCause? = nil, initialTerm: PlanTerm = .yearly) {
         show(PaywallView(cause: cause, initialTerm: initialTerm, onClose: close),
-             title: "StickyPresenter Plus · Pro")
+             title: "\(StickyPresenterSpec.displayName) Plus · Pro")
         LeeoAnalyticsCenter.track(.paywallShown(reason: cause.map(reasonName) ?? "settings"))
     }
 
@@ -392,8 +392,8 @@ extension PlanTier {
     var title: String {
         switch self {
         case .free: return L("plan.tier.free")
-        case .plus: return "StickyPresenter Plus"
-        case .pro:  return "StickyPresenter Pro"
+        case .plus: return "\(StickyPresenterSpec.displayName) Plus"
+        case .pro:  return "\(StickyPresenterSpec.displayName) Pro"
         }
     }
 
