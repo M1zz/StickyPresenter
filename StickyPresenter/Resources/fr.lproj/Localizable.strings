@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "La fenêtre de minuteur est incluse dans Pro";
 "plan.reload" = "Réessayer";
 "plan.restore" = "Restaurer les achats";
+"settings.gift" = "Offrir";
 "plan.restore.none" = "Aucun achat trouvé pour ce compte Apple.";
 "plan.settings.earlyUser" = "Vous êtes là depuis que tout était gratuit : Pro reste à vous.";
 "plan.settings.seePlans" = "Voir les formules";

@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Το ξεχωριστό παράθυρο χρονομέτρου περιλαμβάνεται στο Pro";
 "plan.reload" = "Δοκιμή ξανά";
 "plan.restore" = "Επαναφορά αγορών";
+"settings.gift" = "Στείλτε δώρο";
 "plan.restore.none" = "Δεν βρέθηκαν αγορές για αυτόν τον λογαριασμό Apple.";
 "plan.settings.earlyUser" = "Είστε μαζί μας από τότε που όλα ήταν δωρεάν, γι’ αυτό το Pro μένει δικό σας.";
 "plan.settings.seePlans" = "Δείτε τα προγράμματα";

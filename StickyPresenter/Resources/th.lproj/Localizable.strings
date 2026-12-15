@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "หน้าต่างตัวจับเวลาแยกมีใน Pro";
 "plan.reload" = "ลองอีกครั้ง";
 "plan.restore" = "กู้คืนการซื้อ";
+"settings.gift" = "ส่งของขวัญ";
 "plan.restore.none" = "ไม่พบการซื้อสำหรับบัญชี Apple นี้";
 "plan.settings.earlyUser" = "คุณใช้มาตั้งแต่ตอนที่ทุกอย่างยังฟรี จึงได้ใช้ Pro ต่อไปเหมือนเดิม";
 "plan.settings.seePlans" = "ดูแผน";

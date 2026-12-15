@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Samostatné okno časovače je součástí Pro";
 "plan.reload" = "Zkusit znovu";
 "plan.restore" = "Obnovit nákupy";
+"settings.gift" = "Poslat dárek";
 "plan.restore.none" = "Pro tento Apple účet nebyly nalezeny žádné nákupy.";
 "plan.settings.earlyUser" = "Jste s námi od doby, kdy bylo všechno zdarma, takže Pro vám zůstává.";
 "plan.settings.seePlans" = "Zobrazit tarify";

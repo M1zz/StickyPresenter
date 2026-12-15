@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Timer windows come with Pro";
 "plan.reload" = "Try Again";
 "plan.restore" = "Restore Purchases";
+"settings.gift" = "Send a Gift";
 "plan.restore.none" = "No purchases were found for this Apple Account.";
 "plan.settings.earlyUser" = "You've been here since everything was free, so Pro is yours to keep.";
 "plan.settings.seePlans" = "See Plans";

@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Osobne okno minutnika jest w Pro";
 "plan.reload" = "Spróbuj ponownie";
 "plan.restore" = "Przywróć zakupy";
+"settings.gift" = "Podaruj";
 "plan.restore.none" = "Nie znaleziono zakupów dla tego konta Apple.";
 "plan.settings.earlyUser" = "Korzystasz z aplikacji od czasów, gdy wszystko było za darmo, więc Pro zostaje u Ciebie.";
 "plan.settings.seePlans" = "Zobacz plany";

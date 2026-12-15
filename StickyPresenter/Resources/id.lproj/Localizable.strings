@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Jendela timer terpisah tersedia di Pro";
 "plan.reload" = "Coba lagi";
 "plan.restore" = "Pulihkan Pembelian";
+"settings.gift" = "Kirim hadiah";
 "plan.restore.none" = "Tidak ditemukan pembelian untuk Akun Apple ini.";
 "plan.settings.earlyUser" = "Anda sudah memakai app ini sejak semuanya gratis, jadi Pro tetap milik Anda.";
 "plan.settings.seePlans" = "Lihat Paket";

@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Отдельное окно таймера доступно в Pro";
 "plan.reload" = "Повторить";
 "plan.restore" = "Восстановить покупки";
+"settings.gift" = "Подарить";
 "plan.restore.none" = "Для этого Аккаунта Apple покупки не найдены.";
 "plan.settings.earlyUser" = "Вы с нами с тех пор, когда всё было бесплатным, поэтому Pro остаётся за вами.";
 "plan.settings.seePlans" = "Посмотреть тарифы";

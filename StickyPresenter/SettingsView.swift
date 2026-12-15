@@ -61,6 +61,9 @@ struct SettingsView: View {
                 // 친구에게 소개하기 — App Store ID 가 없으면 그리지 않는다
                 LeeoShareAppLink<StickyPresenterSpec>()
                 TipJarRow()
+                if let first = Purchases.shared.store.gifts.first, let last = Purchases.shared.store.gifts.last {
+                    GiftRow(first: first, last: last, gifts: Purchases.shared.store.gifts)
+                }
             } header: {
                 Text(L("settings.support"))
             }
@@ -154,6 +157,51 @@ private struct TipJarRow: View {
                             }
                     }
                     .frame(minWidth: 420, minHeight: 480)
+                }
+        }
+    }
+}
+
+// MARK: - 선물하기
+
+/// 설정의 '선물하기' 줄. 칸 · 기간(Plus · Pro 1개월 · 1년)을 고르고 선물하는 한 화면을 시트로 연다(LeeoKit `LeeoGiftPickerView`).
+/// 설정 창에는 내비게이션이 없어 응원하기처럼 시트로 연다.
+/// ⚠️ 상품이 App Store 에서 와야 줄이 선다(`isAvailable`). 이미 보냈거나 결제만 되고 코드를 못 받은 선물이 있으면 늘 선다.
+/// ⚠️ 선물 엔진은 따로 지켜본다 — 상품은 앱이 뜬 뒤에 온다. 적힌 순서대로 불러오므로 마지막이 오면 다 온 것이다.
+private struct GiftRow: View {
+    @ObservedObject var first: LeeoGiftStore
+    @ObservedObject var last: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
+    @State private var showGift = false
+    @State private var showSupport = false
+
+    private var senders: [LeeoGiftStore] {
+        gifts.filter { $0.isAvailable || $0.pendingCount > 0 || !$0.sentGifts.isEmpty }
+    }
+
+    var body: some View {
+        let senders = self.senders
+        if !senders.isEmpty {
+            Button(L("settings.gift")) { showGift = true }
+                .sheet(isPresented: $showGift) {
+                    NavigationStack {
+                        LeeoGiftPickerView<StickyPresenterSpec>(gifts: senders, showsRedeemLink: false,
+                                                                onContactSupport: { showSupport = true })
+                            .toolbar {
+                                ToolbarItem(placement: .cancellationAction) {
+                                    Button(L("Close")) { showGift = false }
+                                }
+                            }
+                            .sheet(isPresented: $showSupport) {
+                                NavigationStack {
+                                    LeeoFeedbackView<StickyPresenterSpec>(initialType: .bug,
+                                                                          extraInfo: gifts.flatMap(\.supportLines),
+                                                                          initialCategory: .purchase)
+                                }
+                                .frame(minWidth: 420, minHeight: 480)
+                            }
+                    }
+                    .frame(minWidth: 420, minHeight: 520)
                 }
         }
     }

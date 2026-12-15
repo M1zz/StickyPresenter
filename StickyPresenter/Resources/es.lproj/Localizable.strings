@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "La ventana de temporizador viene con Pro";
 "plan.reload" = "Reintentar";
 "plan.restore" = "Restaurar compras";
+"settings.gift" = "Regalar";
 "plan.restore.none" = "No se han encontrado compras para esta cuenta de Apple.";
 "plan.settings.earlyUser" = "Estás con nosotros desde que todo era gratis, así que Pro sigue siendo tuyo.";
 "plan.settings.seePlans" = "Ver planes";

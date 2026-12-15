@@ -141,6 +141,86 @@
       "productID": "com.leeo.StickyPresenter.tip.large",
       "referenceName": "Tip Large",
       "type": "Consumable"
+    },
+    {
+      "displayPrice": "1.99",
+      "familyShareable": false,
+      "internalID": "gift_plus_month",
+      "localizations": [
+        {
+          "description": "A gift of StickyPresenter Plus 1 month for someone else.",
+          "displayName": "Gift Plus 1 Month",
+          "locale": "en_US"
+        },
+        {
+          "description": "다른 사람에게 보내는 StickyPresenter Plus 1개월 선물",
+          "displayName": "Plus 1개월 선물",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.leeo.StickyPresenter.gift.mac.plus.monthly",
+      "referenceName": "Gift mac.plus.monthly",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "6.49",
+      "familyShareable": false,
+      "internalID": "gift_plus_year",
+      "localizations": [
+        {
+          "description": "A gift of StickyPresenter Plus 1 year for someone else.",
+          "displayName": "Gift Plus 1 Year",
+          "locale": "en_US"
+        },
+        {
+          "description": "다른 사람에게 보내는 StickyPresenter Plus 1년 선물",
+          "displayName": "Plus 1년 선물",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.leeo.StickyPresenter.gift.mac.plus.yearly",
+      "referenceName": "Gift mac.plus.yearly",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "gift_pro_month",
+      "localizations": [
+        {
+          "description": "A gift of StickyPresenter Pro 1 month for someone else.",
+          "displayName": "Gift Pro 1 Month",
+          "locale": "en_US"
+        },
+        {
+          "description": "다른 사람에게 보내는 StickyPresenter Pro 1개월 선물",
+          "displayName": "Pro 1개월 선물",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.leeo.StickyPresenter.gift.mac.pro.monthly",
+      "referenceName": "Gift mac.pro.monthly",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "9.49",
+      "familyShareable": false,
+      "internalID": "gift_pro_year",
+      "localizations": [
+        {
+          "description": "A gift of StickyPresenter Pro 1 year for someone else.",
+          "displayName": "Gift Pro 1 Year",
+          "locale": "en_US"
+        },
+        {
+          "description": "다른 사람에게 보내는 StickyPresenter Pro 1년 선물",
+          "displayName": "Pro 1년 선물",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.leeo.StickyPresenter.gift.mac.pro.yearly",
+      "referenceName": "Gift mac.pro.yearly",
+      "type": "Consumable"
     }
   ],
   "settings": {

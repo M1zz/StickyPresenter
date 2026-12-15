@@ -58,6 +58,12 @@ enum PlanEntitlement {
     static let upgradeID      = paid + ".pro.upgrade"
     /// 구독 중인 사람의 졸업가 Pro 평생 (→ LeeoGraduation).
     static let graduateID     = paid + ".pro.graduate"
+    /// 구독 선물(소모성). 사면 받는 사람에게 그 구독의 무료 기간(1개월 · 1년)이 App Store 오퍼 코드로 간다.
+    /// 값은 같은 구독보다 20% 싸다(2026-12-15 결정). ⚠️ `productIDs` · `tierByProduct` 에 넣지 않는다 — 넣으면 선물을 산 사람이 그 칸이 된다.
+    static let giftPlusMonthlyID = base + ".gift.mac.plus.monthly"
+    static let giftPlusYearlyID  = base + ".gift.mac.plus.yearly"
+    static let giftProMonthlyID  = base + ".gift.mac.pro.monthly"
+    static let giftProYearlyID   = base + ".gift.mac.pro.yearly"
 
     /// 개발자 응원 팁. 아무것도 열지 않는다 — `tierByProduct` 에 넣지 않는다.
     static let tipProductIDs = [base + ".tip.small", base + ".tip.medium", base + ".tip.large"]

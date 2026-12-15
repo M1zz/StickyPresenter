@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Cửa sổ hẹn giờ riêng có trong Pro";
 "plan.reload" = "Thử lại";
 "plan.restore" = "Khôi phục giao dịch mua";
+"settings.gift" = "Tặng quà";
 "plan.restore.none" = "Không tìm thấy giao dịch mua nào của Tài khoản Apple này.";
 "plan.settings.earlyUser" = "Bạn đã dùng từ khi mọi thứ còn miễn phí, nên Pro vẫn là của bạn.";
 "plan.settings.seePlans" = "Xem các gói";

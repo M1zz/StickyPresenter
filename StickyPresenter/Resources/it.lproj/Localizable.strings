@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "La finestra del timer è inclusa in Pro";
 "plan.reload" = "Riprova";
 "plan.restore" = "Ripristina acquisti";
+"settings.gift" = "Regala";
 "plan.restore.none" = "Nessun acquisto trovato per questo Account Apple.";
 "plan.settings.earlyUser" = "Sei con noi da quando era tutto gratis: Pro resta tuo.";
 "plan.settings.seePlans" = "Vedi i piani";

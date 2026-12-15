@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "タイマーの別ウインドウはProで使えます";
 "plan.reload" = "再読み込み";
 "plan.restore" = "購入を復元";
+"settings.gift" = "ギフトを贈る";
 "plan.restore.none" = "このAppleアカウントでの購入は見つかりませんでした。";
 "plan.settings.earlyUser" = "すべて無料だった頃から使ってくださっているので、Proをそのままお使いいただけます。";
 "plan.settings.seePlans" = "プランを見る";

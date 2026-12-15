@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Ajastinikkuna kuuluu Prohon";
 "plan.reload" = "Yritä uudelleen";
 "plan.restore" = "Palauta ostot";
+"settings.gift" = "Lähetä lahja";
 "plan.restore.none" = "Tälle Apple-tilille ei löytynyt ostoja.";
 "plan.settings.earlyUser" = "Olet ollut mukana siitä asti, kun kaikki oli ilmaista, joten Pro jää sinulle.";
 "plan.settings.seePlans" = "Näytä tilaukset";

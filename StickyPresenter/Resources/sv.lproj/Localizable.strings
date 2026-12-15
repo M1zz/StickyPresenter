@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Timerfönster ingår i Pro";
 "plan.reload" = "Försök igen";
 "plan.restore" = "Återställ köp";
+"settings.gift" = "Skicka en gåva";
 "plan.restore.none" = "Inga köp hittades för det här Apple-kontot.";
 "plan.settings.earlyUser" = "Du har varit med sedan allt var gratis, så Pro får du behålla.";
 "plan.settings.seePlans" = "Visa abonnemang";

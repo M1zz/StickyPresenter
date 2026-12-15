@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Tidtakervindu følger med Pro";
 "plan.reload" = "Prøv igjen";
 "plan.restore" = "Gjenopprett kjøp";
+"settings.gift" = "Send en gave";
 "plan.restore.none" = "Fant ingen kjøp for denne Apple-kontoen.";
 "plan.settings.earlyUser" = "Du har vært med siden alt var gratis, så Pro får du beholde.";
 "plan.settings.seePlans" = "Se abonnementer";

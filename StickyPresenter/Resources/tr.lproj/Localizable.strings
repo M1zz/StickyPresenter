@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Ayrı zamanlayıcı penceresi Pro ile gelir";
 "plan.reload" = "Yeniden dene";
 "plan.restore" = "Satın alınanları geri yükle";
+"settings.gift" = "Hediye et";
 "plan.restore.none" = "Bu Apple Hesabı için satın alma bulunamadı.";
 "plan.settings.earlyUser" = "Her şey ücretsizken de bizimleydiniz; bu yüzden Pro sizde kalıyor.";
 "plan.settings.seePlans" = "Planları gör";

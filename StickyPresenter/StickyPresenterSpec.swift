@@ -24,6 +24,18 @@ enum StickyPresenterSpec: LeeoAppSpec {
                              PlanFeature.timers.rawValue: PlanEntitlement.freeTimers],
                 proOnly: Set(PlanFeature.allCases.filter { $0 != .notes && $0 != .timers }.map(\.rawValue))),
             // 개발자 응원하기(팁, 소모성 셋). 기능을 열지 않는다. LeeoStore 가 결제 리스너를 함께 쓴다.
+            // 선물하기 — 칸(Plus · Pro) × 기간(1개월 · 1년) 구독 선물. 보내는 사람이 소모성 선물 상품을 사면
+            // 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: [
+                (PlanEntitlement.giftPlusMonthlyID, PlanEntitlement.plusMonthlyID, "Plus", LeeoGiftTerm.month),
+                (PlanEntitlement.giftPlusYearlyID, PlanEntitlement.plusYearlyID, "Plus", .year),
+                (PlanEntitlement.giftProMonthlyID, PlanEntitlement.proMonthlyID, "Pro", .month),
+                (PlanEntitlement.giftProYearlyID, PlanEntitlement.proYearlyID, "Pro", .year),
+            ].map { gift, grants, tier, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: tier, term: term)
+            },
             tipJar: LeeoTipJarConfig(productIDs: PlanEntitlement.tipProductIDs)))
     /// 백업 금고가 함께 담는 앱 그룹.
     static let appGroups = ["QGAQ3AY3R3.group.com.leeo.StickyPresenter"]

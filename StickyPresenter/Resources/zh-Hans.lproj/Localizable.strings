@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "计时器独立窗口需要 Pro";
 "plan.reload" = "重试";
 "plan.restore" = "恢复购买";
+"settings.gift" = "送礼物";
 "plan.restore.none" = "未找到此 Apple 账户的购买记录。";
 "plan.settings.earlyUser" = "你从全部免费时就在使用，Pro 将继续为你保留。";
 "plan.settings.seePlans" = "查看方案";

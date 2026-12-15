@@ -408,6 +408,7 @@
 "plan.reason.timerWindow.title" = "Timervinduer følger med Pro";
 "plan.reload" = "Prøv igen";
 "plan.restore" = "Gendan køb";
+"settings.gift" = "Send en gave";
 "plan.restore.none" = "Der blev ikke fundet nogen køb for denne Apple-konto.";
 "plan.settings.earlyUser" = "Du har været med, siden alt var gratis, så Pro er stadig dit.";
 "plan.settings.seePlans" = "Se abonnementer";
