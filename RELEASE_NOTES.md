@@ -4,6 +4,152 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` ▸ `### 앱스토어 (.
 App Store Connect 의 '이 버전의 새로운 기능' 칸에 그대로 올린다.
 개발자용 상세 기록은 CHANGELOG.md 에 둔다.
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+Plus와 Pro 구독을 1개월이나 1년으로 선물할 수 있어요
+선물은 같은 구독보다 20% 싸게 보낼 수 있어요
+선물 화면에 원래 가격도 함께 보여 드려요
+
+### App Store (en-US)
+
+Gift Plus or Pro for one month or one year
+Gifts cost 20% less than the same subscription
+The gift screen also shows the regular price
+
+### App Store (en-GB)
+
+Gift Plus or Pro for one month or one year
+Gifts cost 20% less than the same subscription
+The gift screen also shows the regular price
+
+### 앱스토어 (일본어)
+
+Plus と Pro を1か月または1年分贈れるようになりました
+ギフトは同じサブスクリプションより 20% お得です
+ギフト画面に通常価格も表示されます
+
+### 앱스토어 (zh-Hans)
+
+可赠送 1 个月或 1 年的 Plus 和 Pro 订阅
+赠送比同等订阅便宜 20%
+赠送页面同时显示原价
+
+### 앱스토어 (스페인어)
+
+Regala Plus o Pro durante un mes o un año
+Los regalos cuestan un 20% menos que la misma suscripción
+La pantalla de regalo muestra también el precio normal
+
+### 앱스토어 (독일어)
+
+Verschenke Plus oder Pro für einen Monat oder ein Jahr
+Geschenke kosten 20% weniger als dasselbe Abo
+Der Geschenkbildschirm zeigt auch den regulären Preis
+
+### 앱스토어 (프랑스어)
+
+Offrez Plus ou Pro pour un mois ou un an
+Les cadeaux coûtent 20% de moins que le même abonnement
+L’écran cadeau affiche aussi le prix habituel
+
+### 앱스토어 (이탈리아어)
+
+Regala Plus o Pro per un mese o un anno
+I regali costano il 20% in meno dello stesso abbonamento
+La schermata regalo mostra anche il prezzo pieno
+
+### 앱스토어 (pt-BR)
+
+Presenteie Plus ou Pro por um mês ou um ano
+Presentes custam 20% menos que a mesma assinatura
+A tela de presente também mostra o preço normal
+
+### 앱스토어 (러시아어)
+
+Дарите Plus или Pro на месяц или на год
+Подарок стоит на 20% дешевле такой же подписки
+На экране подарка видна и обычная цена
+
+### 앱스토어 (zh-Hant)
+
+可贈送 1 個月或 1 年的 Plus 與 Pro 訂閱
+贈送比同等訂閱便宜 20%
+贈送畫面同時顯示原價
+
+### 앱스토어 (태국어)
+
+ส่ง Plus หรือ Pro เป็นของขวัญได้ 1 เดือนหรือ 1 ปี
+ของขวัญถูกกว่าการสมัครแบบเดียวกัน 20%
+หน้าของขวัญแสดงราคาปกติด้วย
+
+### 앱스토어 (베트남어)
+
+Tặng gói Plus hoặc Pro trong một tháng hoặc một năm
+Quà tặng rẻ hơn 20% so với cùng gói
+Màn hình quà tặng hiện cả giá gốc
+
+### 앱스토어 (체코어)
+
+Darujte Plus nebo Pro na měsíc nebo na rok
+Dárek stojí o 20 % méně než stejné předplatné
+Obrazovka dárku ukazuje i běžnou cenu
+
+### 앱스토어 (덴마크어)
+
+Giv Plus eller Pro i en måned eller et år
+Gaver koster 20 % mindre end samme abonnement
+Gaveskærmen viser også normalprisen
+
+### 앱스토어 (그리스어)
+
+Χαρίστε Plus ή Pro για έναν μήνα ή έναν χρόνο
+Τα δώρα κοστίζουν 20% λιγότερο από την ίδια συνδρομή
+Η οθόνη δώρου δείχνει και την κανονική τιμή
+
+### 앱스토어 (핀란드어)
+
+Anna Plus tai Pro lahjaksi kuukaudeksi tai vuodeksi
+Lahja maksaa 20 % vähemmän kuin sama tilaus
+Lahjanäkymä näyttää myös normaalihinnan
+
+### 앱스토어 (인도네시아어)
+
+Hadiahkan Plus atau Pro selama sebulan atau setahun
+Hadiah 20% lebih murah dari langganan yang sama
+Layar hadiah juga menampilkan harga normal
+
+### 앱스토어 (노르웨이어(보크말))
+
+Gi Plus eller Pro i gave for en måned eller et år
+Gaver koster 20 % mindre enn samme abonnement
+Gaveskjermen viser også ordinær pris
+
+### 앱스토어 (네덜란드어)
+
+Geef Plus of Pro cadeau voor een maand of een jaar
+Cadeaus kosten 20% minder dan hetzelfde abonnement
+Het cadeauscherm toont ook de normale prijs
+
+### 앱스토어 (폴란드어)
+
+Podaruj Plus lub Pro na miesiąc albo rok
+Prezent kosztuje 20% mniej niż ta sama subskrypcja
+Ekran prezentu pokazuje też zwykłą cenę
+
+### 앱스토어 (스웨덴어)
+
+Ge bort Plus eller Pro i en månad eller ett år
+Presenter kostar 20 % mindre än samma abonnemang
+Presentskärmen visar även ordinarie pris
+
+### 앱스토어 (튀르키예어)
+
+Plus veya Pro'yu bir aylığına ya da bir yıllığına hediye edin
+Hediyeler aynı abonelikten %20 daha ucuz
+Hediye ekranında normal fiyat da görünür
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
