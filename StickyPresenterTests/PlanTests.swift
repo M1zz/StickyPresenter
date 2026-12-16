@@ -74,7 +74,10 @@ final class PlanTests: XCTestCase {
             }
         }
         collect(json)
-        XCTAssertEqual(found, Set(E.productIDs + E.tipProductIDs))
+        // 구독 선물(소모성)도 이 원본에 있다 — 파는 상품 목록(productIDs)에는 일부러 넣지 않는다.
+        let giftIDs: Set<String> = [E.giftPlusMonthlyID, E.giftPlusYearlyID, E.giftProMonthlyID, E.giftProYearlyID]
+        XCTAssertTrue(giftIDs.isDisjoint(with: E.entitlementIDs), "선물을 사도 권한이 열리면 안 된다")
+        XCTAssertEqual(found, Set(E.productIDs + E.tipProductIDs).union(giftIDs))
     }
 
     // MARK: 칸 → 열림 (핵심 기능 purchase)
