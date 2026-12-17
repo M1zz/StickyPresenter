@@ -77,6 +77,7 @@
 		F70D0A179ADFB07064549AF1 /* TeleprompterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E071E9DE16ADEA99C6891E0B /* TeleprompterView.swift */; };
 		F831A66C645B701AF1EA892D /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 980AE3F1718A3E5D6A0C99EC /* AppShortcuts.strings */; };
 		F9CA84B6EA1EA015CC5974F6 /* TimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67845E0D54867A0253FA4103 /* TimerSnapshot.swift */; };
+		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		FD24403C7B6C1997E5A41B7A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 410D2C3E3B48D9CF561B79A0 /* Assets.xcassets */; };
 		FD6A714E61A86468E6ED7A9D /* TimerCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9078113A530A93CFC52F7438 /* TimerCoreTests.swift */; };
 /* End PBXBuildFile section */
@@ -145,6 +146,7 @@
 		3E3401A20234C0910765EDB3 /* AppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcuts.swift; sourceTree = "<group>"; };
 		3EB8A14F80A40DB7E8BF7E07 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		410D2C3E3B48D9CF561B79A0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		4598F9D2B4161E5D249C1810 /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTests.swift; sourceTree = "<group>"; };
 		4C5E8A61602AAC5FDD9B49C3 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = cs.lproj/Localizable.strings; sourceTree = "<group>"; };
 		4FA9D694944DA8E0C43D1FCB /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
@@ -284,6 +286,7 @@
 			children = (
 				3E3401A20234C0910765EDB3 /* AppShortcuts.swift */,
 				410D2C3E3B48D9CF561B79A0 /* Assets.xcassets */,
+				A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */,
 				B7FB6F6D1A78520DC119C6AB /* Chameleon.swift */,
 				A2880FC7EADE7AACD21DC871 /* FeatureTips.swift */,
 				D661EF519B65B4BB0DA35F62 /* FloatingPanel.swift */,
@@ -543,6 +546,7 @@
 			files = (
 				F831A66C645B701AF1EA892D /* AppShortcuts.strings in Resources */,
 				FD24403C7B6C1997E5A41B7A /* Assets.xcassets in Resources */,
+				A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */,
 				72249494A7AE606B2DA4695F /* BundledMusic in Resources */,
 				9D6A8492D0BBAE1E570437AE /* InfoPlist.strings in Resources */,
 				651F1EABC44F17252FC30D69 /* Localizable.strings in Resources */,
