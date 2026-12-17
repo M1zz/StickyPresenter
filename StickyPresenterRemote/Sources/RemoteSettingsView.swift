@@ -40,8 +40,6 @@ struct RemoteSettingsView: View {
 
                 Section {
                     LeeoSupportSection<RemoteSpec>()
-                    // 판매 중인 팁이 있어야 선다
-                    LeeoTipJarLink<RemoteSpec>(tipJar: RemoteSpec.tipJar)
                 }
             }
             .sheet(isPresented: $showsPaywall) { RemotePaywallView() }
@@ -63,7 +61,7 @@ struct RemoteSettingsView: View {
         }
     }
 
-    // MARK: Pro
+    // MARK: 요금제와 응원
 
     @ViewBuilder
     private var proSection: some View {
@@ -79,11 +77,15 @@ struct RemoteSettingsView: View {
                 Button { showsPaywall = true } label: {
                     Label("Pro 둘러보기", systemImage: "sparkles")
                 }
+            }
+            // 판매 중인 팁이 있어야 선다
+            LeeoTipJarLink<RemoteSpec>(tipJar: RemoteSpec.tipJar)
+            if !pro.hasPro {
                 Button("구매 복원") { Task { await pro.store.restore(); await pro.didPurchase() } }
                     .disabled(pro.store.isRestoring)
             }
         } header: {
-            Text(verbatim: "Pro")
+            Text(LeeoTipText.planSection)
         }
     }
 }

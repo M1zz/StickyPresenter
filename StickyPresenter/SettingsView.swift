@@ -18,10 +18,16 @@ struct SettingsView: View {
 
     var body: some View {
         Form {
+            // 요금제 · 응원 · 선물을 맨 위 한 칸에. 복원은 칸 끝에.
             Section {
                 PlanSettingsRows()
+                TipJarRow()
+                if let first = Purchases.shared.store.gifts.first, let last = Purchases.shared.store.gifts.last {
+                    GiftRow(first: first, last: last, gifts: Purchases.shared.store.gifts)
+                }
+                RestorePurchasesRow()
             } header: {
-                Text(verbatim: "\(StickyPresenterSpec.displayName) Plus · Pro")
+                Text(LeeoTipText.planSection)
             }
 
             Section(L("settings.general")) {
@@ -60,10 +66,6 @@ struct SettingsView: View {
                 Button(LeeoRoadmapText.entry) { showRoadmap = true }
                 // 친구에게 소개하기 — App Store ID 가 없으면 그리지 않는다
                 LeeoShareAppLink<StickyPresenterSpec>()
-                TipJarRow()
-                if let first = Purchases.shared.store.gifts.first, let last = Purchases.shared.store.gifts.last {
-                    GiftRow(first: first, last: last, gifts: Purchases.shared.store.gifts)
-                }
             } header: {
                 Text(L("settings.support"))
             }
@@ -99,12 +101,10 @@ struct SettingsView: View {
 
 // MARK: - Plus · Pro
 
-/// 지금 쓰는 칸 · 요금제 보기 · 평생으로 바꾸기 · 구독 관리 · 구매 복원.
+/// 지금 쓰는 칸 · 요금제 보기 · 평생으로 바꾸기 · 구독 관리.
 private struct PlanSettingsRows: View {
     @ObservedObject private var purchases = Purchases.shared
     @Environment(\.openURL) private var openURL
-    /// 구매 복원을 누른 뒤에만 보이는 한 줄.
-    @State private var restoreMessage: String?
 
     var body: some View {
         LabeledContent(L("plan.current"), value: purchases.tier.title)
@@ -122,6 +122,16 @@ private struct PlanSettingsRows: View {
         if purchases.subscription != nil, let url = URL(string: "https://apps.apple.com/account/subscriptions") {
             Button(LeeoLadderText.manageSubscription) { openURL(url) }
         }
+    }
+}
+
+/// 구매 복원. 요금제 칸 맨 끝(응원 · 선물 아래)에 선다.
+private struct RestorePurchasesRow: View {
+    @ObservedObject private var purchases = Purchases.shared
+    /// 구매 복원을 누른 뒤에만 보이는 한 줄.
+    @State private var restoreMessage: String?
+
+    var body: some View {
         Button(L("plan.restore")) {
             Task {
                 await purchases.restore()
