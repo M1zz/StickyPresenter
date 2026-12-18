@@ -142,7 +142,7 @@ struct GuideView: View {
                     if GlobalHotKeys.shared.failed.contains(action) {
                         Text(L("guide.shortcuts.taken"))
                             .font(.system(size: 11))
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(Color("OrangeText"))
                     }
                 }
             }
