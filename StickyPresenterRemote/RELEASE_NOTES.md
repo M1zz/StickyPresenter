@@ -4,6 +4,152 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` ▸ `### 앱스토어 (.
 리모컨 앱의 '이 버전의 새로운 기능' 칸에 그대로 올린다.
 Mac 앱 노트는 레포 최상단 `RELEASE_NOTES.md` 에 따로 있다.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+리모컨 화면을 더 쓰기 쉽게 새로 짰어요
+Siri에게 남은 시간을 물어볼 수 있어요
+설정에서 내 회원 카드를 볼 수 있어요
+
+### App Store (en-US)
+
+A redesigned remote that's easier to use
+Ask Siri how much time is left
+See your membership card in Settings
+
+### App Store (en-GB)
+
+A redesigned remote that's easier to use
+Ask Siri how much time is left
+See your membership card in Settings
+
+### App Store (Japanese)
+
+リモコン画面を使いやすく作り直しました
+Siriに残り時間を聞けるようになりました
+設定で自分の会員カードを確認できます
+
+### App Store (zh-Hans)
+
+重新设计了遥控界面，更易操作
+可以问 Siri 还剩多少时间
+可在设置中查看你的会员卡
+
+### App Store (Spanish)
+
+Rediseñamos el mando para que sea más fácil de usar
+Pregunta a Siri cuánto tiempo queda
+Consulta tu tarjeta de miembro en Ajustes
+
+### App Store (German)
+
+Die Fernbedienung ist neu gestaltet und einfacher
+Frag Siri, wie viel Zeit noch bleibt
+Deine Mitgliedskarte findest du in den Einstellungen
+
+### App Store (French)
+
+La télécommande a été repensée, plus simple à utiliser
+Demandez à Siri le temps restant
+Retrouvez votre carte de membre dans les réglages
+
+### App Store (Italian)
+
+Telecomando ridisegnato, più facile da usare
+Chiedi a Siri quanto tempo resta
+Trovi la tua tessera nelle impostazioni
+
+### App Store (pt-BR)
+
+Controle redesenhado e mais fácil de usar
+Pergunte à Siri quanto tempo falta
+Veja seu cartão de membro nos Ajustes
+
+### App Store (Russian)
+
+Экран пульта переработан и стал удобнее
+Спросите Siri, сколько времени осталось
+Ваша карта участника теперь в настройках
+
+### App Store (zh-Hant)
+
+重新設計了遙控畫面，更易操作
+可以問 Siri 還剩多少時間
+可在設定中查看你的會員卡
+
+### App Store (Thai)
+
+ออกแบบหน้ารีโมตใหม่ให้ใช้ง่ายขึ้น
+ถาม Siri ได้ว่าเหลือเวลาอีกเท่าไร
+ดูบัตรสมาชิกของคุณได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Màn hình điều khiển được thiết kế lại, dễ dùng hơn
+Hỏi Siri còn lại bao nhiêu thời gian
+Xem thẻ thành viên của bạn trong Cài đặt
+
+### App Store (Czech)
+
+Ovladač má nový, přehlednější vzhled
+Zeptejte se Siri, kolik času zbývá
+Svou členskou kartu najdete v nastavení
+
+### App Store (Danish)
+
+Fjernbetjeningen er redesignet og nemmere at bruge
+Spørg Siri, hvor lang tid der er tilbage
+Se dit medlemskort i indstillingerne
+
+### App Store (Greek)
+
+Το τηλεχειριστήριο επανασχεδιάστηκε και είναι πιο εύχρηστο
+Ρωτήστε το Siri πόσος χρόνος απομένει
+Δείτε την κάρτα μέλους σας στις ρυθμίσεις
+
+### App Store (Finnish)
+
+Kaukosäädin on uudistettu ja helpompi käyttää
+Kysy Siriltä, paljonko aikaa on jäljellä
+Näet jäsenkorttisi asetuksista
+
+### App Store (Indonesian)
+
+Tampilan remote dirancang ulang, lebih mudah dipakai
+Tanya Siri berapa waktu yang tersisa
+Lihat kartu anggota Anda di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Fjernkontrollen er redesignet og enklere å bruke
+Spør Siri hvor mye tid som er igjen
+Se medlemskortet ditt i innstillingene
+
+### App Store (Dutch)
+
+De afstandsbediening is vernieuwd en gebruiksvriendelijker
+Vraag Siri hoeveel tijd er nog is
+Bekijk je lidmaatschapskaart in de instellingen
+
+### App Store (Polish)
+
+Pilot ma nowy, wygodniejszy wygląd
+Zapytaj Siri, ile czasu zostało
+Twoja karta członkowska jest w ustawieniach
+
+### App Store (Swedish)
+
+Fjärrkontrollen är omgjord och enklare att använda
+Fråga Siri hur mycket tid som är kvar
+Se ditt medlemskort i inställningarna
+
+### App Store (Turkish)
+
+Kumanda ekranı yenilendi, kullanımı daha kolay
+Siri'ye ne kadar süre kaldığını sorun
+Üyelik kartınızı Ayarlar'da görün
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
