@@ -21,6 +21,7 @@ struct SettingsView: View {
             // 요금제 · 응원 · 선물을 맨 위 한 칸에. 복원은 칸 끝에.
             Section {
                 PlanSettingsRows()
+                MemberCardRow()
                 TipJarRow()
                 if let first = Purchases.shared.store.gifts.first, let last = Purchases.shared.store.gifts.last {
                     GiftRow(first: first, last: last, gifts: Purchases.shared.store.gifts)
@@ -142,6 +143,37 @@ private struct RestorePurchasesRow: View {
         if let restoreMessage {
             Text(restoreMessage)
                 .foregroundStyle(.secondary)
+        }
+    }
+}
+
+// MARK: - 내 회원 카드
+
+/// 설정의 '내 회원 카드' 줄. 요금제나 응원으로 등급이 있을 때만 선다.
+/// 설정 창에는 내비게이션이 없어 `LeeoMemberCardRow` 대신 시트로 연다(응원하기와 같다).
+private struct MemberCardRow: View {
+    @ObservedObject private var membership = LeeoMembership.shared
+    @State private var showCard = false
+
+    var body: some View {
+        if let grade = membership.grade {
+            Button {
+                showCard = true
+            } label: {
+                LabeledContent(LeeoMemberCardText.entry, value: grade.title)
+            }
+            .buttonStyle(.plain)
+            .sheet(isPresented: $showCard) {
+                NavigationStack {
+                    LeeoMemberCardView<StickyPresenterSpec>()
+                        .toolbar {
+                            ToolbarItem(placement: .cancellationAction) {
+                                Button(L("Close")) { showCard = false }
+                            }
+                        }
+                }
+                .frame(minWidth: 420, minHeight: 560)
+            }
         }
     }
 }

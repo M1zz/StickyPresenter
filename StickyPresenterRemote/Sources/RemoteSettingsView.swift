@@ -78,6 +78,8 @@ struct RemoteSettingsView: View {
                     Label("Pro 둘러보기", systemImage: "sparkles")
                 }
             }
+            // 등급(요금제 · 응원)이 있을 때만 선다
+            LeeoMemberCardRow<RemoteSpec>()
             // 판매 중인 팁이 있어야 선다
             LeeoTipJarLink<RemoteSpec>(tipJar: RemoteSpec.tipJar)
             if !pro.hasPro {
