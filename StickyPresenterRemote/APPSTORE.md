@@ -12,11 +12,11 @@ Mac 앱 문구는 레포 최상단 `APPSTORE.md` 에 따로 있다.
 
 ### 이름
 
-StickyPresenter - 발표 대본 · 타이머
+스티키 타이머 - 워크숍 · 회의
 
 ### 부제
 
-슬라이드 위에 뜨는 메모와 남은 시간
+슬라이드 위에 띄워 모두가 보는 시간
 
 ### 키워드
 
@@ -28,9 +28,9 @@ Mac은 저 멀리 있어도 괜찮아요. 타이머 시작·일시정지, 30초 
 
 ### 설명
 
-StickyPresenterRemote는 Mac용 StickyPresenter의 iPhone 리모컨입니다. 발표 중 손이 닿지 않는 Mac 대신, 타이머 조작을 손안으로 가져옵니다.
+스티키 리모컨은 Mac용 스티키 타이머의 iPhone 리모컨입니다. 발표 중 손이 닿지 않는 Mac 대신, 타이머 조작을 손안으로 가져옵니다.
 
-혼자 쓰는 앱이 아닙니다. 같은 Wi-Fi에 있는 Mac에서 StickyPresenter가 실행 중이어야 합니다.
+혼자 쓰는 앱이 아닙니다. 같은 Wi-Fi에 있는 Mac에서 스티키 타이머가 실행 중이어야 합니다.
 
 할 수 있는 것
 • 남은 시간 보기 — 남은 시간과 진행률, 뽀모도로 집중·휴식 구간과 몇 번째 사이클인지 1초마다 보여 줍니다
@@ -56,11 +56,11 @@ Mac을 찾지 못하면 흔한 원인을 체크리스트로 보여 줍니다.
 
 준비물
 • iOS 17 이상의 iPhone
-• 같은 Wi-Fi에서 StickyPresenter가 실행 중인 Mac
+• 같은 Wi-Fi에서 스티키 타이머가 실행 중인 Mac
 • 두 기기 모두 로컬 네트워크 접근 허용
 
 구독 안내
-StickyPresenterRemote Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
+스티키 리모컨 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 개인정보처리방침: https://m1zz.github.io/StickyPresenter/ko/remote-privacy.html
 
