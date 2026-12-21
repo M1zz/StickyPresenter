@@ -64,6 +64,8 @@ enum PlanEntitlement {
     static let giftPlusYearlyID  = base + ".gift.mac.plus.yearly"
     static let giftProMonthlyID  = base + ".gift.mac.pro.monthly"
     static let giftProYearlyID   = base + ".gift.mac.pro.yearly"
+    /// Pro 평생 선물(소모성, $9.99). 받는 사람에게 Pro 평생(`proLifetimeID`)이 열린다.
+    static let giftProLifetimeID = base + ".gift.mac.pro"
 
     /// 개발자 응원 팁. 아무것도 열지 않는다 — `tierByProduct` 에 넣지 않는다.
     static let tipProductIDs = [base + ".tip.small", base + ".tip.medium", base + ".tip.large"]

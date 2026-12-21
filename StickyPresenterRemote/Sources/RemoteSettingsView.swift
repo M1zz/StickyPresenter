@@ -82,12 +82,45 @@ struct RemoteSettingsView: View {
             LeeoMemberCardRow<RemoteSpec>()
             // 판매 중인 팁이 있어야 선다
             LeeoTipJarLink<RemoteSpec>(tipJar: RemoteSpec.tipJar)
+            if let first = pro.store.gifts.first, let last = pro.store.gifts.last {
+                RemoteGiftRow(first: first, last: last, gifts: pro.store.gifts)
+            }
             if !pro.hasPro {
                 Button("구매 복원") { Task { await pro.store.restore(); await pro.didPurchase() } }
                     .disabled(pro.store.isRestoring)
             }
         } header: {
             Text(LeeoTipText.planSection)
+        }
+    }
+}
+
+// MARK: - 선물하기
+
+/// 요금제 칸의 '선물하기' 줄 — Pro 평생 · 1개월 · 1년 중 골라 보낸다(LeeoKit `LeeoGiftPickerView`).
+/// 상품이 App Store 에서 와야 선다. 적힌 순서대로 불러오므로 마지막이 오면 다 온 것이다.
+private struct RemoteGiftRow: View {
+    @ObservedObject var first: LeeoGiftStore
+    @ObservedObject var last: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
+    @State private var showSupport = false
+
+    var body: some View {
+        let senders = gifts.filter { $0.isAvailable || $0.pendingCount > 0 || !$0.sentGifts.isEmpty }
+        if !senders.isEmpty {
+            NavigationLink {
+                LeeoGiftPickerView<RemoteSpec>(gifts: senders, showsRedeemLink: false,
+                                               onContactSupport: { showSupport = true })
+                    .sheet(isPresented: $showSupport) {
+                        NavigationStack {
+                            LeeoFeedbackView<RemoteSpec>(initialType: .bug,
+                                                         extraInfo: gifts.flatMap(\.supportLines),
+                                                         initialCategory: .purchase)
+                        }
+                    }
+            } label: {
+                Label(LeeoGiftText.sendEntry, systemImage: "gift.fill")
+            }
         }
     }
 }

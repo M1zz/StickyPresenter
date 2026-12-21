@@ -63,6 +63,14 @@ enum RemoteProducts {
     /// Mac 에서 산 Plus 평생. 리모컨에서는 아무것도 열지 않고, 평생 단추를 올리기 값으로 바꿀 뿐이다.
     static let plusLifetime = "com.leeo.StickyPresenter.mac.plus.lifetime"
 
+    /// Pro 선물(소모성) — 평생 · 1개월 · 1년. 사면 받는 사람에게 App Store 오퍼 코드가 간다. Mac 앱과 같은 상품이다.
+    /// ⚠️ `all` 에 넣지 않는다 — 넣으면 선물을 산 사람이 Pro 가 된다.
+    static let gifts: [(gift: String, grants: String, term: LeeoGiftTerm)] = [
+        ("com.leeo.StickyPresenter.gift.mac.pro", lifetime, .lifetime),
+        ("com.leeo.StickyPresenter.gift.mac.pro.monthly", monthly, .month),
+        ("com.leeo.StickyPresenter.gift.mac.pro.yearly", yearly, .year),
+    ]
+
     /// 페이월이 불러올 상품. 연 구독이 기본이다.
     /// ⚠️ 팁 상품은 넣지 않는다 — 넣으면 팁을 낸 사람이 Pro 가 된다.
     static let all = [yearly, lifetime, monthly, weekly, graduate, upgrade]

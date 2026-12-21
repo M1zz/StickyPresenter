@@ -25,6 +25,12 @@ enum RemoteSpec: LeeoAppSpec {
             // 자체 약관이 없으므로 애플 표준 사용권 계약(EULA)을 건다. 구독을 파는 앱의 심사 필수 항목이다.
             termsURL: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!,
             gate: LeeoGatePolicy(proOnly: Set(RemoteProFeature.allCases.map(\.rawValue))),
+            // 선물하기 — 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: RemoteProducts.gifts.map { gift in
+                LeeoGiftConfig(productID: gift.gift, grantsProductID: gift.grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: "Pro", term: gift.term)
+            },
             // 개발자 응원하기(팁, 소모성 세 가지 — 작은 것부터). 기능을 열지 않는다.
             // ⚠️ productIDs 에 넣지 않는다 — 넣으면 팁을 낸 사람이 Pro 가 된다.
             tipJar: LeeoTipJarConfig(productIDs: [
