@@ -121,6 +121,8 @@ targets:
       path: Clip/Info.plist
       properties:
         ITSAppUsesNonExemptEncryption: false
+        # 없으면 업로드가 막힌다(Invalid Bundle OS Type code, 2026.52.1 빌드 19).
+        CFBundlePackageType: APPL
         CFBundleDisplayName: Remote Controller
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
