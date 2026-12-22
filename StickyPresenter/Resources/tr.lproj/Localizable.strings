@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "“%1$@” duraklatıldı, %2$@ kaldı.";
 "intent.remaining.none" = "Çalışan zamanlayıcı yok.";
 "intent.remaining.short" = "Kalan süre";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "Süreyi katılımcıların telefonunda göster";
+"timer.share.help" = "QR kodu okutunca kalan süre telefonda büyük görünür. Duraklatır ya da süreyi değiştirirsen yeniden göster.";
+"timer.share.copy" = "Bağlantıyı Kopyala";
+"roadmap.invite.clip.title" = "Süreyi katılımcıların telefonunda göster";
+"roadmap.invite.clip.detail" = "Katılımcılar bağlantıyı ya da QR kodunu açar, kalan süreyi uygulama olmadan büyük görür.";

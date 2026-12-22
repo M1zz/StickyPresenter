@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "«%1$@» está en pausa, quedan %2$@.";
 "intent.remaining.none" = "No hay ningún temporizador en marcha.";
 "intent.remaining.short" = "Tiempo restante";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "El tiempo en los teléfonos de los participantes";
+"timer.share.help" = "Al escanear el código QR, el tiempo restante aparece en grande en el teléfono. Si pausas o cambias el tiempo, vuelve a mostrarlo.";
+"timer.share.copy" = "Copiar enlace";
+"roadmap.invite.clip.title" = "El tiempo en los teléfonos de los participantes";
+"roadmap.invite.clip.detail" = "Los participantes abren un enlace o código QR y ven el tiempo restante en grande, sin la app.";

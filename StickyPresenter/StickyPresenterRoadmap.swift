@@ -18,6 +18,9 @@ import LeeoKit
 extension StickyPresenterSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 다음에 만들어요
+        .init(id: "invite.clip", status: .building,
+              title: NSLocalizedString("roadmap.invite.clip.title", comment: "Roadmap item: participants see the timer on their phones"),
+              detail: NSLocalizedString("roadmap.invite.clip.detail", comment: "Roadmap item detail: participants see the timer on their phones")),
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("roadmap.a11y.voiceover.title", comment: "Roadmap item: Better VoiceOver support"),
               detail: NSLocalizedString("roadmap.a11y.voiceover.detail", comment: "Roadmap item detail: Better VoiceOver support")),

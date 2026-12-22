@@ -71,6 +71,12 @@ struct StickyPresenterRemoteApp: App {
 
 // MARK: - Root
 
+/// 시트로 여는 참가자용 타이머.
+struct ParticipantTimer: Identifiable {
+    let id = UUID()
+    let invite: ClipInvite
+}
+
 struct RemoteRootView: View {
     @EnvironmentObject private var client: RemoteClient
     @ObservedObject private var inbox = RemoteIntentInbox.shared
@@ -79,6 +85,8 @@ struct RemoteRootView: View {
     @State private var showsGraduation = false
     @AppStorage(RemoteOnboardingView.seenKey) private var hasSeenOnboarding = false
     @State private var showSettings = false
+    /// 진행자가 보낸 타이머 링크 — 앱이 깔려 있으면 앱 클립 대신 여기서 연다 (→ ClipCountdownView).
+    @State private var participantTimer: ParticipantTimer?
     @Environment(\.foldLayout) private var fold
     /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 기본은 꺼짐 (→ RemoteClickerView.swift).
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
@@ -105,6 +113,12 @@ struct RemoteRootView: View {
                 }
                 .safeAreaInset(edge: .bottom) { pendingBanner }
         }
+        .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
+            if let invite = ClipInvite(url: activity.webpageURL) { participantTimer = ParticipantTimer(invite: invite) }
+        }
+        // 앱 클립에서 본 타이머가 아직 돌고 있으면, 앱을 받아 처음 열 때 이어서 보여 준다.
+        .onAppear { if let invite = ClipInvite.takeFromClip() { participantTimer = ParticipantTimer(invite: invite) } }
+        .sheet(item: $participantTimer) { ClipCountdownView(invite: $0.invite).presentationDragIndicator(.visible) }
         .sheet(isPresented: $showSettings) {
             RemoteSettingsView(onShowIntro: {
                 client.stop()
@@ -880,6 +894,14 @@ struct TimerRemoteRow: View {
                     .foregroundStyle(.secondary)
             }
             Spacer(minLength: 8)
+            // 참가자 휴대폰에 남은 시간 — 링크를 열면 앱 없이 크게 뜬다 (→ Shared/ClipInvite.swift). 무료.
+            if role != .status, !timer.isFinished {
+                ShareLink(item: participantLink.url, message: Text("남은 시간을 내 폰에서 크게 볼 수 있어요.")) {
+                    Image(systemName: "person.2.wave.2")
+                        .font(.caption.weight(.semibold))
+                }
+                .accessibilityLabel("참가자에게 보여 주기")
+            }
             if timer.isFinished {
                 Text("완료")
                     .font(.caption2.weight(.bold))
@@ -894,6 +916,13 @@ struct TimerRemoteRow: View {
             }
         }
         .lineLimit(1)
+    }
+
+    /// 지금 남은 시간으로 만든 참가자용 링크. 뽀모도로는 지금 구간 이름을 싣는다.
+    private var participantLink: ClipInvite {
+        let name = timer.isPomodoro ? [timer.name, timer.phaseTitle ?? ""].filter { !$0.isEmpty }.joined(separator: " · ")
+                                    : timer.name
+        return ClipInvite(name: name, remaining: timer.remaining, total: timer.target, isRunning: timer.isRunning)
     }
 
     // MARK: 남은 시간

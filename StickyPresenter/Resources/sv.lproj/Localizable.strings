@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "”%1$@” är pausad med %2$@ kvar.";
 "intent.remaining.none" = "Ingen timer är igång.";
 "intent.remaining.short" = "Tid kvar";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "Tiden i deltagarnas telefoner";
+"timer.share.help" = "Skanna QR-koden för att se återstående tid i stort format i en telefon. Om du pausar eller ändrar tiden, visa den igen.";
+"timer.share.copy" = "Kopiera länk";
+"roadmap.invite.clip.title" = "Tiden i deltagarnas telefoner";
+"roadmap.invite.clip.detail" = "Deltagarna öppnar en länk eller QR-kod och ser återstående tid i stort format utan appen.";

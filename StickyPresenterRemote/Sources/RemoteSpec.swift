@@ -53,6 +53,9 @@ enum RemoteSpec: LeeoAppSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 화면 짜임(발표용 리모컨처럼 단추 셋)은 스위치 뒤에 있다. 기본은 꺼짐 (→ RemoteClickerView.swift).
         .newDesign(),
+        .init(id: "invite.clip", status: .building,
+              title: String(localized: "참가자 휴대폰에 남은 시간 띄우기"),
+              detail: String(localized: "링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요.")),
         .init(id: "watch", status: .shipped("1.1.0"),
               title: String(localized: "Apple Watch"),
               detail: String(localized: "발표 중 남은 시간을 손목 진동으로 알려 주고, 손목에서 시작·일시정지와 30초 조정을 해요.")),

@@ -18,7 +18,7 @@ configFiles:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    from: 3.94.0
+    from: 3.95.1
 
 targets:
   StickyPresenterRemote:
@@ -29,10 +29,14 @@ targets:
       - path: Shared
       # Mac 앱과 같은 규약 파일 하나를 함께 쓴다 — 사본이 어긋나지 않게.
       - path: ../Shared/RemoteProtocol.swift
+      # 참가자 휴대폰에 남은 시간 띄우기 — 링크 규약. Mac 앱 · 앱 클립과 같은 파일.
+      - path: ../Shared/ClipInvite.swift
     dependencies:
       - package: LeeoKit
       # Apple Watch 앱을 iPhone 앱 안에 담아 함께 올린다 (Embed Watch Content).
       - target: StickyPresenterRemoteWatch
+      # 앱 클립을 함께 싣는다 (Embed App Clips).
+      - target: StickyPresenterClip
     # 피드백 · 통계 · 킬스위치가 쓰는 FeedbackHub CloudKit 컨테이너 (Mac 앱과 같은 컨테이너).
     entitlements:
       path: Sources/StickyPresenterRemote.entitlements
@@ -41,6 +45,11 @@ targets:
           - iCloud.com.Ysoup.FeedbackHub
         com.apple.developer.icloud-services:
           - CloudKit
+        # 앱 클립과 잇기 · 앱 클립이 남긴 타이머를 받아 오기 (→ Shared/ClipInvite.swift)
+        com.apple.developer.associated-appclip-app-identifiers:
+          - $(AppIdentifierPrefix)com.leeo.StickyPresenter.Clip
+        com.apple.security.application-groups:
+          - group.com.leeo.StickyPresenter.Remote
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.leeo.StickyPresenter
@@ -80,6 +89,47 @@ targets:
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+
+  # 앱 클립 — 참가자가 진행자의 링크(QR)를 열면 앱 없이 남은 시간이 크게 뜬다.
+  # Bonjour · Multipeer 는 앱 클립에서 쓸 수 없어 Mac 에 붙지 않는다. 링크에 실린 끝나는 시각으로 혼자 센다.
+  # 리모컨 앱의 화면 파일 하나(ClipCountdownView)와 링크 규약만 같이 쓴다. LeeoKit 은 넣지 않는다(작게).
+  StickyPresenterClip:
+    type: application.on-demand-install-capable
+    platform: iOS
+    sources:
+      - path: Clip
+      - path: Sources/ClipCountdownView.swift
+      - path: Sources/Assets.xcassets
+      - path: ../Shared/ClipInvite.swift
+    entitlements:
+      path: Clip/StickyPresenterClip.entitlements
+      properties:
+        com.apple.developer.parent-application-identifiers:
+          - $(AppIdentifierPrefix)com.leeo.StickyPresenter
+        com.apple.security.application-groups:
+          - group.com.leeo.StickyPresenter.Remote
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leeo.StickyPresenter.Clip
+        DEVELOPMENT_TEAM: QGAQ3AY3R3
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Clip/Info.plist
+      properties:
+        ITSAppUsesNonExemptEncryption: false
+        CFBundleDisplayName: Remote Controller
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSAppClip:
+          NSAppClipRequestEphemeralUserNotification: false
+          NSAppClipRequestLocationConfirmation: false
 
   # Apple Watch — 발표 중 손목 위 한 화면 (남은 시간 · 시작·일시정지 · Crown ±30초 · 5분/1분/끝 진동).
   # Mac 과 직접 붙지 않고 iPhone 리모컨이 중계한다(Sources/WatchRelay.swift ↔ Watch/WatchLink.swift).
@@ -145,6 +195,7 @@ targets:
       - path: Tests
       - path: Sources/PendingCommands.swift
       - path: ../Shared/RemoteProtocol.swift
+      - path: ../Shared/ClipInvite.swift
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.leeo.StickyPresenter.RemoteTests

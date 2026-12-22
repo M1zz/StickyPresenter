@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "‘%1$@’ 타이머는 멈춰 있어요. %2$@ 남았어요.";
 "intent.remaining.none" = "돌고 있는 타이머가 없어요.";
 "intent.remaining.short" = "남은 시간";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "참가자 휴대폰에 남은 시간 띄우기";
+"timer.share.help" = "QR을 찍으면 참가자 휴대폰에 남은 시간이 크게 보여요. 멈추거나 시간을 바꾸면 다시 보여 주세요.";
+"timer.share.copy" = "링크 복사";
+"roadmap.invite.clip.title" = "참가자 휴대폰에 남은 시간 띄우기";
+"roadmap.invite.clip.detail" = "링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요.";

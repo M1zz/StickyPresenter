@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "「%1$@」已暫停，還剩%2$@。";
 "intent.remaining.none" = "沒有正在執行的計時器。";
 "intent.remaining.short" = "剩餘時間";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "在參與者手機上顯示剩餘時間";
+"timer.share.help" = "掃描 QR 碼，參與者手機上就會大大地顯示剩餘時間。暫停或調整時間後，請再展示一次。";
+"timer.share.copy" = "拷貝連結";
+"roadmap.invite.clip.title" = "在參與者手機上顯示剩餘時間";
+"roadmap.invite.clip.detail" = "參與者打開連結或掃描 QR 碼，不用 App 就能大大地看到剩餘時間。";

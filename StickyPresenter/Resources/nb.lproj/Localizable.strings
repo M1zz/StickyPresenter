@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "«%1$@» er satt på pause med %2$@ igjen.";
 "intent.remaining.none" = "Ingen tidtaker går.";
 "intent.remaining.short" = "Tid igjen";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "Tiden på deltakernes telefoner";
+"timer.share.help" = "Skann QR-koden for å se gjenstående tid i stort format på en telefon. Hvis du pauser eller endrer tiden, vis den igjen.";
+"timer.share.copy" = "Kopier lenke";
+"roadmap.invite.clip.title" = "Tiden på deltakernes telefoner";
+"roadmap.invite.clip.detail" = "Deltakerne åpner en lenke eller QR-kode og ser gjenstående tid i stort format uten appen.";

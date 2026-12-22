@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		020F97614F581F39BE5451B0 /* RemoteProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E05D8C7A25A123688734D95 /* RemoteProtocol.swift */; };
+		03523CE0EEA4BC6D4BD0BA14 /* ClipInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE889A4AC992942ED5894EA0 /* ClipInvite.swift */; };
 		03D4665B98F599A843678C5E /* StickyPresenterFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF4614316425C461E1140E10 /* StickyPresenterFlags.swift */; };
 		07A98FE8236FE91630B07CDD /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1303CA611A125FDA1158E9C /* PaywallView.swift */; };
 		08B27903A8BDC4667DAEDCAE /* WidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F5EC97CF9B635926B756EDE7 /* WidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -23,6 +24,7 @@
 		3C063BF546CD7A922D510E52 /* AppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3401A20234C0910765EDB3 /* AppShortcuts.swift */; };
 		3FA28E76FC2A4BC08D77CD3A /* GlobalHotKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAAEEDA08C1A4BFF91AE75F8 /* GlobalHotKeys.swift */; };
 		4520B10FC76C4332457425D1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85B18F240C26BA63598B84FC /* Models.swift */; };
+		5110A34B5588A6F461DE11E0 /* ParticipantQRView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8E19DABA50022D598E846DA /* ParticipantQRView.swift */; };
 		527464F65BA38CE5061C8CAF /* RemoteProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E05D8C7A25A123688734D95 /* RemoteProtocol.swift */; };
 		566692F340340208C97269A2 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9205B987B4BB72ED1752239A /* LeeoKit */; };
 		596873B7E9C1C54ECD86CD36 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85B18F240C26BA63598B84FC /* Models.swift */; };
@@ -49,6 +51,7 @@
 		9DCB699BE4113387BD457844 /* RemoteCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37140FC0CD0B0E2340DDAEC4 /* RemoteCore.swift */; };
 		9FF22F401CE0F60EF6825D5B /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D661EF519B65B4BB0DA35F62 /* FloatingPanel.swift */; };
 		9FF93CE7F5C60CE0290F7437 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57FC43C738503D17298F0CA1 /* Assets.xcassets */; };
+		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		A9E321BD80F7EBA0B59A0CA4 /* NoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1534F47FD18CEA1EE37E4824 /* NoteStore.swift */; };
 		A9EF416AACC3D9A7D56A6617 /* SharedTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF9684AB311403806FC69164 /* SharedTimerStore.swift */; };
 		AA42B5AEE6DA8E74DF352BF0 /* StickyPresenterRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = A967999A33F8954CC021BE23 /* StickyPresenterRoadmap.swift */; };
@@ -65,6 +68,7 @@
 		D0244E9101869D1179EAFC8F /* NoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1534F47FD18CEA1EE37E4824 /* NoteStore.swift */; };
 		D6EB57F643CD2CDD97E41090 /* PlanTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC0BF27367B0F8CA50CAF8B /* PlanTier.swift */; };
 		D9A999D9C91A9EAEE3AE14D0 /* RemoteCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37140FC0CD0B0E2340DDAEC4 /* RemoteCore.swift */; };
+		DE0F1A4D58F758E1B850F1EA /* ClipInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE889A4AC992942ED5894EA0 /* ClipInvite.swift */; };
 		E47B5DA45D96A0E8FE9FD1D0 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A806401B4BBE35486188185 /* Localization.swift */; };
 		E9BFA213E83CB28DC1EA35A5 /* RemoteProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E05D8C7A25A123688734D95 /* RemoteProtocol.swift */; };
 		EA761B0C5CED8656C75029AF /* NoteOverFullscreenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA86CC0CEFB1754BD36D3C2 /* NoteOverFullscreenTests.swift */; };
@@ -77,7 +81,6 @@
 		F70D0A179ADFB07064549AF1 /* TeleprompterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E071E9DE16ADEA99C6891E0B /* TeleprompterView.swift */; };
 		F831A66C645B701AF1EA892D /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 980AE3F1718A3E5D6A0C99EC /* AppShortcuts.strings */; };
 		F9CA84B6EA1EA015CC5974F6 /* TimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67845E0D54867A0253FA4103 /* TimerSnapshot.swift */; };
-		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		FD24403C7B6C1997E5A41B7A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 410D2C3E3B48D9CF561B79A0 /* Assets.xcassets */; };
 		FD6A714E61A86468E6ED7A9D /* TimerCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9078113A530A93CFC52F7438 /* TimerCoreTests.swift */; };
 /* End PBXBuildFile section */
@@ -146,7 +149,6 @@
 		3E3401A20234C0910765EDB3 /* AppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcuts.swift; sourceTree = "<group>"; };
 		3EB8A14F80A40DB7E8BF7E07 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		410D2C3E3B48D9CF561B79A0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		4598F9D2B4161E5D249C1810 /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTests.swift; sourceTree = "<group>"; };
 		4C5E8A61602AAC5FDD9B49C3 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = cs.lproj/Localizable.strings; sourceTree = "<group>"; };
 		4FA9D694944DA8E0C43D1FCB /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
@@ -194,6 +196,7 @@
 		9FD32201DBDEEE0AA042D260 /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = vi.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		A173C6A8F4D4542938844164 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = cs.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		A1A9D6DE8614822D13A4BE32 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A2880FC7EADE7AACD21DC871 /* FeatureTips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureTips.swift; sourceTree = "<group>"; };
 		A3094AEB099855B268E18FED /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/AppShortcuts.strings"; sourceTree = "<group>"; };
 		A4FA7857A98F058B586AA2C3 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -201,6 +204,7 @@
 		A967999A33F8954CC021BE23 /* StickyPresenterRoadmap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickyPresenterRoadmap.swift; sourceTree = "<group>"; };
 		ACC16479084DAF3C7266B9D7 /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		AD64CDE9AF59A3388DAB0F01 /* nb */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nb; path = nb.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AE889A4AC992942ED5894EA0 /* ClipInvite.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipInvite.swift; sourceTree = "<group>"; };
 		B355008D8C609FE1B877D8DA /* da */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = da; path = da.lproj/Localizable.strings; sourceTree = "<group>"; };
 		B407751845F77F47774F35AB /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/Localizable.strings; sourceTree = "<group>"; };
 		B438635018AA9F552C4F5031 /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = th.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
@@ -220,6 +224,7 @@
 		C4D7A931898EE4BC1C22193C /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pl; path = pl.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		C5824EB647E0895095951927 /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
 		C586EA8F2C85D4CCF0C4EEFE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		C8E19DABA50022D598E846DA /* ParticipantQRView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ParticipantQRView.swift; sourceTree = "<group>"; };
 		C9D1EA23E7624296432988CF /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		C9EFE16B5CE392B1F3E77188 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		CD476D8DBC7C186167B71429 /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pl; path = pl.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -318,6 +323,7 @@
 				DF99E57239D4D71B87840235 /* TimerView.swift */,
 				52DA15621F87984BF287F7FA /* WidgetSync.swift */,
 				9A3CC110BE65138F17DF3924 /* Resources */,
+				C8E19DABA50022D598E846DA /* ParticipantQRView.swift */,
 			);
 			path = StickyPresenter;
 			sourceTree = "<group>";
@@ -361,6 +367,7 @@
 				3E05D8C7A25A123688734D95 /* RemoteProtocol.swift */,
 				BF9684AB311403806FC69164 /* SharedTimerStore.swift */,
 				67845E0D54867A0253FA4103 /* TimerSnapshot.swift */,
+				AE889A4AC992942ED5894EA0 /* ClipInvite.swift */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
@@ -435,8 +442,6 @@
 			dependencies = (
 			);
 			name = StickyPresenterTests;
-			packageProductDependencies = (
-			);
 			productName = StickyPresenterTests;
 			productReference = DE399B498CBCA502822BEAC0 /* StickyPresenterTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -453,8 +458,6 @@
 			dependencies = (
 			);
 			name = WidgetExtension;
-			packageProductDependencies = (
-			);
 			productName = WidgetExtension;
 			productReference = F5EC97CF9B635926B756EDE7 /* WidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
@@ -519,6 +522,7 @@
 				A84C16C6E41292AE50884A0D /* XCRemoteSwiftPackageReference "LeeoKit" */,
 			);
 			preferredProjectObjectVersion = 77;
+			productRefGroup = 3ADF417140C9F07A946E64C3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -595,6 +599,8 @@
 				C98F6A75B3B17F66D056B410 /* TimerSnapshot.swift in Sources */,
 				1E58EBD355CD262905414C5B /* TimerView.swift in Sources */,
 				9247BED7BC2C17F8896286B4 /* WidgetSync.swift in Sources */,
+				5110A34B5588A6F461DE11E0 /* ParticipantQRView.swift in Sources */,
+				DE0F1A4D58F758E1B850F1EA /* ClipInvite.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -636,6 +642,7 @@
 				F9CA84B6EA1EA015CC5974F6 /* TimerSnapshot.swift in Sources */,
 				67D3A00AFE0F87842E702003 /* Widget.swift in Sources */,
 				67CA2B74D4B805FEEA4EEB41 /* WidgetBundle.swift in Sources */,
+				03523CE0EEA4BC6D4BD0BA14 /* ClipInvite.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1093,7 +1100,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.94.0;
+				minimumVersion = 3.95.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

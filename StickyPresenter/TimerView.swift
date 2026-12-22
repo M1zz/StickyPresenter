@@ -824,6 +824,8 @@ struct TimerRowView: View {
 
     /// 끝난 뒤 선택지를 X 로 접었는지.
     @State private var choicesDismissed = false
+    /// 참가자 휴대폰에 남은 시간 띄우기 — QR (→ ParticipantQRView).
+    @State private var showsParticipantQR = false
 
     private var showsNextChoices: Bool { entry.isFinished && !choicesDismissed }
 
@@ -897,6 +899,18 @@ struct TimerRowView: View {
                     .help(L("timer.theme", entry.theme.localizedName))
                     .accessibilityLabel(L("timer.theme", entry.theme.localizedName))
                     .accessibilityInputLabels([L("a11y.input.theme"), L("timer.theme", entry.theme.localizedName)])
+
+                    // 참가자 휴대폰에 남은 시간 — QR 을 찍으면 앱 없이 크게 뜬다. 무료.
+                    Button(action: { showsParticipantQR = true }) {
+                        Image(systemName: "qrcode")
+                            .modifier(CtrlButtonStyle(fg: .secondary, bg: Color.primary.opacity(0.06)))
+                    }
+                    .buttonStyle(.plain)
+                    .help(L("timer.share.title"))
+                    .accessibilityLabel(L("timer.share.title"))
+                    .popover(isPresented: $showsParticipantQR, arrowEdge: .bottom) {
+                        ParticipantQRView(entry: entry)
+                    }
 
                     // 프리셋 크기 S / M / L
                     HStack(spacing: 3) {

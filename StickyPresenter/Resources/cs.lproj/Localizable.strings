@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "„%1$@“ je pozastavený, zbývá %2$@.";
 "intent.remaining.none" = "Neběží žádný časovač.";
 "intent.remaining.short" = "Zbývá";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "Čas na telefonech účastníků";
+"timer.share.help" = "Naskenujte QR kód a na telefonu uvidíte zbývající čas velkým písmem. Po pozastavení nebo změně času ho ukažte znovu.";
+"timer.share.copy" = "Kopírovat odkaz";
+"roadmap.invite.clip.title" = "Čas na telefonech účastníků";
+"roadmap.invite.clip.detail" = "Účastníci otevřou odkaz nebo QR kód a uvidí zbývající čas velkým písmem, bez aplikace.";

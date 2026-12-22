@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "‘%1$@’ is gepauzeerd, nog %2$@.";
 "intent.remaining.none" = "Er loopt geen timer.";
 "intent.remaining.short" = "Tijd over";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "De tijd op de telefoons van deelnemers";
+"timer.share.help" = "Scan de QR-code om de resterende tijd groot op een telefoon te zien. Pauzeer je of verander je de tijd, toon hem dan opnieuw.";
+"timer.share.copy" = "Link kopiëren";
+"roadmap.invite.clip.title" = "De tijd op de telefoons van deelnemers";
+"roadmap.invite.clip.detail" = "Deelnemers openen een link of QR-code en zien de resterende tijd groot, zonder app.";

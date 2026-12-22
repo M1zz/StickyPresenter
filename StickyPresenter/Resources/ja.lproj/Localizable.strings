@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "「%1$@」は一時停止中で、あと%2$@です。";
 "intent.remaining.none" = "動いているタイマーはありません。";
 "intent.remaining.short" = "残り時間";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "参加者のスマホに残り時間を表示";
+"timer.share.help" = "QRコードを読み取ると、参加者のスマホに残り時間が大きく表示されます。止めたり時間を変えたりしたら、もう一度見せてください。";
+"timer.share.copy" = "リンクをコピー";
+"roadmap.invite.clip.title" = "参加者のスマホに残り時間を表示";
+"roadmap.invite.clip.detail" = "リンクやQRコードを開くと、アプリなしで参加者のスマホに残り時間が大きく表示されます。";

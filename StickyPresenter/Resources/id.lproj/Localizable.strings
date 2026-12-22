@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "“%1$@” dijeda, tinggal %2$@.";
 "intent.remaining.none" = "Tidak ada timer yang berjalan.";
 "intent.remaining.short" = "Sisa waktu";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "Tampilkan waktu di ponsel peserta";
+"timer.share.help" = "Pindai kode QR untuk melihat sisa waktu besar di ponsel. Jika dijeda atau waktunya diubah, tunjukkan lagi.";
+"timer.share.copy" = "Salin Tautan";
+"roadmap.invite.clip.title" = "Tampilkan waktu di ponsel peserta";
+"roadmap.invite.clip.detail" = "Peserta membuka tautan atau kode QR dan melihat sisa waktu dalam ukuran besar tanpa app.";

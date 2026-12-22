@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "“%1$@” está pausado, faltam %2$@.";
 "intent.remaining.none" = "Nenhum timer em andamento.";
 "intent.remaining.short" = "Tempo restante";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "O tempo no celular dos participantes";
+"timer.share.help" = "Escaneie o QR code para ver o tempo restante em tamanho grande no celular. Se pausar ou mudar o tempo, mostre de novo.";
+"timer.share.copy" = "Copiar link";
+"roadmap.invite.clip.title" = "O tempo no celular dos participantes";
+"roadmap.invite.clip.detail" = "Os participantes abrem um link ou QR code e veem o tempo restante em tamanho grande, sem o app.";

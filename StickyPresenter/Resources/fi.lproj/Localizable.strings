@@ -461,3 +461,10 @@
 "intent.remaining.paused %@ %@" = "”%1$@” on tauolla, jäljellä %2$@.";
 "intent.remaining.none" = "Mikään ajastin ei ole käynnissä.";
 "intent.remaining.short" = "Aikaa jäljellä";
+
+/* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
+"timer.share.title" = "Aika osallistujien puhelimiin";
+"timer.share.help" = "Skannaa QR-koodi, niin jäljellä oleva aika näkyy isolla puhelimessa. Jos pysäytät tai muutat aikaa, näytä koodi uudelleen.";
+"timer.share.copy" = "Kopioi linkki";
+"roadmap.invite.clip.title" = "Aika osallistujien puhelimiin";
+"roadmap.invite.clip.detail" = "Osallistujat avaavat linkin tai QR-koodin ja näkevät jäljellä olevan ajan isolla ilman sovellusta.";
