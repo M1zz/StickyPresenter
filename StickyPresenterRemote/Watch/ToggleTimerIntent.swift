@@ -6,7 +6,8 @@ import AppIntents
 
 struct ToggleTimerIntent: AppIntent {
     static var title: LocalizedStringResource = "발표 타이머 시작·일시정지"
-    // ⚠️ 설명에 iPhone 같은 기기 이름을 적으면 업로드가 막힌다(ITMS-90626, 1.1.1 빌드 10). Mac 은 통과했다.
+    // ⚠️ 설명에 iPhone 같은 기기 이름을 적으면 업로드가 막힌다(ITMS-90626, 1.1.1 빌드 10).
+    // 따로 떨어진 "Mac" 도 막힌다(2026.52.1 빌드 18) — "Mac의" 처럼 붙여 쓴 것만 통과했다. 새 설명에는 기기 이름을 쓰지 않는다.
     static var description = IntentDescription("리모컨을 거쳐 Mac의 타이머를 시작하거나 일시정지합니다.")
 
     @MainActor
@@ -27,7 +28,7 @@ struct ToggleTimerIntent: AppIntent {
 /// 주머니 속 전화기가 잠겨 있어도 맞다. 초로 돌려준다(다음 동작에 숫자로 넘어간다).
 struct TimeLeftIntent: AppIntent {
     static var title: LocalizedStringResource = "남은 시간"
-    static var description = IntentDescription("Mac 발표 타이머의 남은 시간을 알려 주고 초로 돌려줍니다.")
+    static var description = IntentDescription("발표 타이머의 남은 시간을 알려 주고 초로 돌려줍니다.")
 
     @MainActor
     func perform() async throws -> some IntentResult & ReturnsValue<Int> & ProvidesDialog {
