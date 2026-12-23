@@ -468,7 +468,7 @@
 "timer.share.copy" = "링크 복사";
 "roadmap.invite.clip.title" = "참가자 휴대폰에 남은 시간 띄우기";
 "roadmap.invite.clip.detail" = "링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요.";
-"plan.table.hideScript" = "화면 공유에서 대본 숨기기";
-"plan.reason.hideScript.title" = "화면 공유에서 대본 숨기기는 Pro에서 열려요";
+"plan.table.hideScript" = "화면 공유에서 노트와 대본 숨기기";
+"plan.reason.hideScript.title" = "화면 공유에서 노트와 대본 숨기기는 Pro에서 열려요";
 "plan.reason.hideScript.note" = "내 화면에는 그대로 보이고, 공유받는 사람에게는 보이지 않아요.";
-"teleprompter.hide" = "화면을 공유하거나 녹화할 때 대본을 숨겨요. 회의 앱마다 다를 수 있으니 시작 전에 한 번 확인하세요.";
+"teleprompter.hide" = "화면을 공유하거나 녹화할 때 노트와 대본을 숨겨요. 회의 앱마다 다를 수 있으니 시작 전에 한 번 확인하세요.";

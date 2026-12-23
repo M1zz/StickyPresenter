@@ -468,7 +468,7 @@
 "timer.share.copy" = "Bağlantıyı Kopyala";
 "roadmap.invite.clip.title" = "Süreyi katılımcıların telefonunda göster";
 "roadmap.invite.clip.detail" = "Katılımcılar bağlantıyı ya da QR kodunu açar, kalan süreyi uygulama olmadan büyük görür.";
-"plan.table.hideScript" = "Ekran paylaşırken metni gizle";
-"plan.reason.hideScript.title" = "Metni gizleme Pro ile gelir";
+"plan.table.hideScript" = "Ekran paylaşırken notları ve metni gizle";
+"plan.reason.hideScript.title" = "Notları ve metni gizleme Pro ile gelir";
 "plan.reason.hideScript.note" = "Sen kendi ekranında görmeye devam edersin, diğerleri görmez.";
-"teleprompter.hide" = "Ekranını paylaşırken veya kaydederken metni gizler. Toplantı uygulamaları farklı olabilir, başlamadan önce bir kez kontrol et.";
+"teleprompter.hide" = "Ekranını paylaşırken veya kaydederken notları ve metni gizler. Toplantı uygulamaları farklı olabilir, başlamadan önce bir kez kontrol et.";

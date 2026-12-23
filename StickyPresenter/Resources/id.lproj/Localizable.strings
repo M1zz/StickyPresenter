@@ -468,7 +468,7 @@
 "timer.share.copy" = "Salin Tautan";
 "roadmap.invite.clip.title" = "Tampilkan waktu di ponsel peserta";
 "roadmap.invite.clip.detail" = "Peserta membuka tautan atau kode QR dan melihat sisa waktu dalam ukuran besar tanpa app.";
-"plan.table.hideScript" = "Sembunyikan naskah saat berbagi layar";
-"plan.reason.hideScript.title" = "Menyembunyikan naskah tersedia di Pro";
+"plan.table.hideScript" = "Sembunyikan catatan dan naskah saat berbagi layar";
+"plan.reason.hideScript.title" = "Menyembunyikan catatan dan naskah tersedia di Pro";
 "plan.reason.hideScript.note" = "Kamu tetap melihatnya di layarmu, orang lain tidak.";
-"teleprompter.hide" = "Menyembunyikan naskah saat berbagi atau merekam layar. Tiap aplikasi rapat bisa berbeda, jadi cek dulu sebelum mulai.";
+"teleprompter.hide" = "Menyembunyikan catatan dan naskah saat berbagi atau merekam layar. Tiap aplikasi rapat bisa berbeda, jadi cek dulu sebelum mulai.";

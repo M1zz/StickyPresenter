@@ -468,7 +468,7 @@
 "timer.share.copy" = "リンクをコピー";
 "roadmap.invite.clip.title" = "参加者のスマホに残り時間を表示";
 "roadmap.invite.clip.detail" = "リンクやQRコードを開くと、アプリなしで参加者のスマホに残り時間が大きく表示されます。";
-"plan.table.hideScript" = "画面共有で原稿を隠す";
-"plan.reason.hideScript.title" = "原稿を隠す機能はProで使えます";
+"plan.table.hideScript" = "画面共有で付箋と原稿を隠す";
+"plan.reason.hideScript.title" = "付箋と原稿を隠す機能はProで使えます";
 "plan.reason.hideScript.note" = "自分の画面にはそのまま表示され、共有相手には見えません。";
-"teleprompter.hide" = "画面の共有や収録のときに原稿を隠します。会議アプリによって異なることがあるので、始める前に一度確認してください。";
+"teleprompter.hide" = "画面の共有や収録のときに付箋と原稿を隠します。会議アプリによって異なることがあるので、始める前に一度確認してください。";

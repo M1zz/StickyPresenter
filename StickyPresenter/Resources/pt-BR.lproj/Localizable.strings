@@ -468,7 +468,7 @@
 "timer.share.copy" = "Copiar link";
 "roadmap.invite.clip.title" = "O tempo no celular dos participantes";
 "roadmap.invite.clip.detail" = "Os participantes abrem um link ou QR code e veem o tempo restante em tamanho grande, sem o app.";
-"plan.table.hideScript" = "Ocultar o roteiro ao compartilhar a tela";
-"plan.reason.hideScript.title" = "Ocultar o roteiro vem com o Pro";
-"plan.reason.hideScript.note" = "Você continua vendo na sua tela; os outros, não.";
-"teleprompter.hide" = "Oculta o roteiro ao compartilhar ou gravar a tela. Pode variar conforme o app de reunião, então confira antes de começar.";
+"plan.table.hideScript" = "Ocultar notas e roteiro ao compartilhar a tela";
+"plan.reason.hideScript.title" = "Ocultar notas e roteiro vem com o Pro";
+"plan.reason.hideScript.note" = "Você continua vendo tudo na sua tela; os outros, não.";
+"teleprompter.hide" = "Oculta as notas e o roteiro ao compartilhar ou gravar a tela. Pode variar conforme o app de reunião, então confira antes de começar.";

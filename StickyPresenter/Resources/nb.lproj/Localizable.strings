@@ -468,7 +468,7 @@
 "timer.share.copy" = "Kopier lenke";
 "roadmap.invite.clip.title" = "Tiden på deltakernes telefoner";
 "roadmap.invite.clip.detail" = "Deltakerne åpner en lenke eller QR-kode og ser gjenstående tid i stort format uten appen.";
-"plan.table.hideScript" = "Skjul manuset ved skjermdeling";
-"plan.reason.hideScript.title" = "Skjult manus følger med Pro";
-"plan.reason.hideScript.note" = "Du ser det fortsatt på skjermen din. Det gjør ikke de andre.";
-"teleprompter.hide" = "Skjuler manuset når du deler eller tar opp skjermen. Møteapper kan være ulike, så sjekk én gang før du starter.";
+"plan.table.hideScript" = "Skjul notater og manus ved skjermdeling";
+"plan.reason.hideScript.title" = "Skjulte notater og manus følger med Pro";
+"plan.reason.hideScript.note" = "Du ser dem fortsatt på skjermen din. Det gjør ikke de andre.";
+"teleprompter.hide" = "Skjuler notater og manus når du deler eller tar opp skjermen. Møteapper kan være ulike, så sjekk én gang før du starter.";

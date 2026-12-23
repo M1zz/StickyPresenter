@@ -211,6 +211,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         hideItem.keyEquivalentModifierMask = [.command, .control]
         menu.addItem(hideItem)
 
+        // 노트와 대본 창을 화면 공유 · 녹화에서 빼기 — 켜져 있으면 체크 (validateMenuItem).
+        let sharingItem = NSMenuItem(title: "🕶 " + L("plan.table.hideScript"), action: #selector(toggleHidesFromSharing), keyEquivalent: "")
+        sharingItem.toolTip = L("teleprompter.hide")
+        menu.addItem(sharingItem)
+
         // 닫은 노트 되살리기 — 되살릴 것이 없으면 흐리게 (validateMenuItem).
         menu.addItem(NSMenuItem(title: L("menu.reopenClosed"), action: #selector(reopenClosedNote), keyEquivalent: ""))
         menu.addItem(NSMenuItem.separator())
@@ -400,6 +405,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         noteManager.addNoteAtRandomPosition(text: NSPasteboard.general.string(forType: .string) ?? "")
     }
 
+    @objc func toggleHidesFromSharing() {
+        noteManager.toggleHidesFromSharing()
+    }
+
     @objc func reopenClosedNote() {
         noteManager.reopenLastClosedNote()
     }
@@ -552,6 +561,9 @@ extension AppDelegate: NSMenuItemValidation {
         switch menuItem.action {
         case #selector(reopenClosedNote):
             return noteManager.canReopenClosedNote
+        case #selector(toggleHidesFromSharing):
+            menuItem.state = noteManager.hidesFromSharing ? .on : .off
+            return true
         case #selector(setNextNoteColor(_:)):
             // 지금 기본 색에 체크 표시 — 무엇이 골라져 있는지 메뉴만 봐도 알 수 있게.
             let color = menuItem.representedObject as? NoteColor

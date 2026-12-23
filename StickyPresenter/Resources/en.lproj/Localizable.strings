@@ -468,7 +468,7 @@
 "timer.share.copy" = "Copy Link";
 "roadmap.invite.clip.title" = "Show the time on participants' phones";
 "roadmap.invite.clip.detail" = "Participants open a link or QR code and see the time remaining, big, without the app.";
-"plan.table.hideScript" = "Hide the script from screen sharing";
-"plan.reason.hideScript.title" = "Hiding the script comes with Pro";
-"plan.reason.hideScript.note" = "You still see it on your screen. The people you share with don’t.";
-"teleprompter.hide" = "Hides the script when you share or record your screen. Meeting apps can differ, so check once before you start.";
+"plan.table.hideScript" = "Hide notes and script from screen sharing";
+"plan.reason.hideScript.title" = "Hiding notes and script comes with Pro";
+"plan.reason.hideScript.note" = "You still see them on your screen. The people you share with don’t.";
+"teleprompter.hide" = "Hides your notes and script when you share or record your screen. Meeting apps can differ, so check once before you start.";

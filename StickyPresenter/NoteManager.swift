@@ -93,6 +93,47 @@ class NoteManager: ObservableObject {
         didSet { UserDefaults.standard.set(defaultColor.rawValue, forKey: "note.defaultColor") }
     }
 
+    // MARK: 화면 공유에서 숨기기 (Pro)
+    // 스위치는 하나다 — 메뉴와 대본 창의 눈 버튼이 같은 값을 바꾸고, 노트와 대본 창이 함께 따른다.
+    // 타이머 창은 청중에게 보여 주는 창이라 따르지 않는다.
+
+    /// 지금 실제로 숨기고 있는가 (켜 두었고 Pro 가 열려 있다).
+    @Published private(set) var hidesFromSharing = false
+    /// 사용자가 켜 둔 값. 다음 실행에도 기억한다.
+    @Published private var wantsHiddenFromSharing = UserDefaults.standard.bool(forKey: "hiddenFromSharing") {
+        didSet { UserDefaults.standard.set(wantsHiddenFromSharing, forKey: "hiddenFromSharing") }
+    }
+
+    func toggleHidesFromSharing() {
+        if hidesFromSharing {
+            wantsHiddenFromSharing = false
+        } else if Gate.open(.hideScript) {
+            wantsHiddenFromSharing = true
+        }
+    }
+
+    /// 스위치나 요금제가 바뀌면 떠 있는 창에 바로 반영한다.
+    private func followSharingSwitch() {
+        MainActor.assumeIsolated {
+            let purchases = Purchases.shared
+            $wantsHiddenFromSharing
+                .combineLatest(purchases.$tier, purchases.$gatesActive)
+                .map { wants, tier, gatesActive in
+                    wants && PlanEntitlement.allows(.hideScript, tier: tier, gatesActive: gatesActive)
+                }
+                .removeDuplicates()
+                .sink { [weak self] hidden in
+                    guard let self else { return }
+                    hidesFromSharing = hidden
+                    for panel in notes.compactMap(\.panel) + [teleprompterPanel].compactMap({ $0 }) {
+                        FloatingPanel.setHiddenFromSharing(hidden, on: panel)
+                    }
+                }
+                .store(in: &sharingSwitch)
+        }
+    }
+    private var sharingSwitch: Set<AnyCancellable> = []
+
     // MARK: 저장
     private let store = NoteFileStore.default
     /// 닫은 노트 — 메뉴의 "닫은 노트 다시 열기"가 꺼내 쓴다. 노트와 같은 파일에 저장된다.
@@ -111,6 +152,7 @@ class NoteManager: ObservableObject {
     let timerListManager = TimerListManager()
 
     init() {
+        followSharingSwitch()
         timerListManager.onAdd = { [weak self] entry in
             self?.showTimerWidget(for: entry)
         }
@@ -385,6 +427,7 @@ class NoteManager: ObservableObject {
         if note.panel != nil { note.panel?.orderFront(nil); return }
         let frame = NSRect(x: note.position.x, y: note.position.y, width: note.size.width, height: note.size.height)
         let panel = FloatingPanel.make(frame: frame)
+        FloatingPanel.setHiddenFromSharing(hidesFromSharing, on: panel)
         panel.alphaValue = note.opacity
         panel.minSize = NSSize(width: 200, height: 150)
         panel.contentView = NSHostingView(rootView:
@@ -681,14 +724,13 @@ class NoteManager: ObservableObject {
         let w: CGFloat = 600, h: CGFloat = 400
         let frame = NSRect(x: (sf.width - w) / 2, y: sf.height - h - 80, width: w, height: h)
         let panel = FloatingPanel.make(frame: frame)
+        FloatingPanel.setHiddenFromSharing(hidesFromSharing, on: panel)
         panel.alphaValue = 0.88
         panel.minSize = NSSize(width: 400, height: 250)
         panel.contentView = NSHostingView(rootView:
             TeleprompterView(initialText: text, onClose: { [weak self] in
                 // SwiftUI 버튼 액션 → 동기 close 시 NSPanel 즉시 해제 → CRASH
                 DispatchQueue.main.async { self?.closeTeleprompter() }
-            }, onHideFromSharing: { [weak panel] hidden in
-                if let panel { FloatingPanel.setHiddenFromSharing(hidden, on: panel) }
             })
         )
         panel.orderFront(nil)

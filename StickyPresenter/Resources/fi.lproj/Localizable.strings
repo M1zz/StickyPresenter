@@ -468,7 +468,7 @@
 "timer.share.copy" = "Kopioi linkki";
 "roadmap.invite.clip.title" = "Aika osallistujien puhelimiin";
 "roadmap.invite.clip.detail" = "Osallistujat avaavat linkin tai QR-koodin ja näkevät jäljellä olevan ajan isolla ilman sovellusta.";
-"plan.table.hideScript" = "Piilota käsikirjoitus näytönjaossa";
-"plan.reason.hideScript.title" = "Käsikirjoituksen piilotus kuuluu Prohon";
-"plan.reason.hideScript.note" = "Näet sen yhä omalla näytölläsi, muut eivät.";
-"teleprompter.hide" = "Piilottaa käsikirjoituksen, kun jaat tai tallennat näyttöä. Kokoussovelluksissa voi olla eroja, joten tarkista ennen aloitusta.";
+"plan.table.hideScript" = "Piilota muistilaput ja käsikirjoitus näytönjaossa";
+"plan.reason.hideScript.title" = "Muistilappujen ja käsikirjoituksen piilotus kuuluu Prohon";
+"plan.reason.hideScript.note" = "Näet ne yhä omalla näytölläsi, muut eivät.";
+"teleprompter.hide" = "Piilottaa muistilaput ja käsikirjoituksen, kun jaat tai tallennat näyttöä. Kokoussovelluksissa voi olla eroja, joten tarkista ennen aloitusta.";

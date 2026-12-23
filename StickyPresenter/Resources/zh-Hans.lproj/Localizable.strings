@@ -468,7 +468,7 @@
 "timer.share.copy" = "复制链接";
 "roadmap.invite.clip.title" = "在参与者手机上显示剩余时间";
 "roadmap.invite.clip.detail" = "参与者打开链接或扫描二维码，无需 App 就能大大地看到剩余时间。";
-"plan.table.hideScript" = "屏幕共享时隐藏讲稿";
-"plan.reason.hideScript.title" = "隐藏讲稿需要 Pro";
+"plan.table.hideScript" = "屏幕共享时隐藏便签和讲稿";
+"plan.reason.hideScript.title" = "隐藏便签和讲稿需要 Pro";
 "plan.reason.hideScript.note" = "你自己的屏幕上照常显示，对方看不到。";
-"teleprompter.hide" = "共享或录制屏幕时隐藏讲稿。不同会议软件可能有差异，开始前请先确认一次。";
+"teleprompter.hide" = "共享或录制屏幕时隐藏便签和讲稿。不同会议软件可能有差异，开始前请先确认一次。";

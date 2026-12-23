@@ -10,7 +10,8 @@ struct TeleprompterView: View {
     @AppStorage("teleprompter.speed") private var scrollSpeed: Double = 30.0 // pixels per second
     @AppStorage("teleprompter.fontSize") private var fontSize: Double = 24
     @AppStorage("teleprompter.mirrored") private var isMirrored = false
-    @AppStorage("teleprompter.hiddenFromSharing") private var isHidden = false
+    /// 화면 공유에서 숨기기는 노트와 함께 쓰는 스위치라 NoteManager 가 가진다.
+    @ObservedObject private var manager = NoteManager.shared
     @State private var scrollOffset: CGFloat = 0
     @State private var isEditing = false
     /// 대본 전체 높이와 보이는 영역 높이 — 끝에 닿았는지 판단하는 데 쓴다.
@@ -20,11 +21,7 @@ struct TeleprompterView: View {
     @State private var ticker: Timer?
 
     let onClose: () -> Void
-    /// 화면 공유에서 이 창을 숨길지 창에 알린다.
-    let onHideFromSharing: (Bool) -> Void
-
-    /// 화면 공유에서 숨기기는 Pro. 켜 둔 채 칸이 내려가면 다시 보인다.
-    private var hidden: Bool { isHidden && Gate.isOpen(.hideScript) }
+    private var hidden: Bool { manager.hidesFromSharing }
 
     /// 좌우 반전은 Plus 에서 열린다. 켜 둔 채 칸이 내려가면 바로 읽히게 되돌려 보인다.
     private var mirrored: Bool { isMirrored && Gate.isOpen(.mirror) }
@@ -34,10 +31,9 @@ struct TeleprompterView: View {
         TeleprompterScroll.maxOffset(content: contentHeight, viewport: viewportHeight)
     }
     
-    init(initialText: String, onClose: @escaping () -> Void, onHideFromSharing: @escaping (Bool) -> Void) {
+    init(initialText: String, onClose: @escaping () -> Void) {
         _text = State(initialValue: initialText)
         self.onClose = onClose
-        self.onHideFromSharing = onHideFromSharing
     }
     
     var body: some View {
@@ -59,7 +55,6 @@ struct TeleprompterView: View {
         )
         // 텔레프롬프터는 늘 검은 판이다. 라이트 모드를 따르면 편집 중 입력 커서가 검게 그려져 보이지 않는다.
         .environment(\.colorScheme, .dark)
-        .onChange(of: hidden, initial: true) { _, hidden in onHideFromSharing(hidden) }
     }
     
     // MARK: - Header
@@ -202,7 +197,7 @@ struct TeleprompterView: View {
                 .accessibilityAddTraits(mirrored ? .isSelected : [])
                 .accessibilityInputLabels([L("a11y.input.mirror"), L("Mirror text (for teleprompter glass)")])
 
-                Button(action: { if isHidden || Gate.open(.hideScript) { isHidden.toggle() } }) {
+                Button(action: { manager.toggleHidesFromSharing() }) {
                     Image(systemName: hidden ? "eye.slash.fill" : "eye.slash")
                         .font(.system(size: 14))
                         .foregroundColor(hidden ? .yellow : .white.opacity(0.7))

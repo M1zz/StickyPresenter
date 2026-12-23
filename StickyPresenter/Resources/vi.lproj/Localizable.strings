@@ -468,7 +468,7 @@
 "timer.share.copy" = "Sao chép liên kết";
 "roadmap.invite.clip.title" = "Hiện thời gian trên điện thoại người tham gia";
 "roadmap.invite.clip.detail" = "Người tham gia mở liên kết hoặc mã QR là thấy thời gian còn lại thật to, không cần ứng dụng.";
-"plan.table.hideScript" = "Ẩn kịch bản khi chia sẻ màn hình";
-"plan.reason.hideScript.title" = "Ẩn kịch bản có trong Pro";
+"plan.table.hideScript" = "Ẩn ghi chú và kịch bản khi chia sẻ màn hình";
+"plan.reason.hideScript.title" = "Ẩn ghi chú và kịch bản có trong Pro";
 "plan.reason.hideScript.note" = "Bạn vẫn thấy trên màn hình của mình, người xem thì không.";
-"teleprompter.hide" = "Ẩn kịch bản khi chia sẻ hoặc quay màn hình. Mỗi ứng dụng họp có thể khác nhau, hãy kiểm tra trước khi bắt đầu.";
+"teleprompter.hide" = "Ẩn ghi chú và kịch bản khi chia sẻ hoặc quay màn hình. Mỗi ứng dụng họp có thể khác nhau, hãy kiểm tra trước khi bắt đầu.";
