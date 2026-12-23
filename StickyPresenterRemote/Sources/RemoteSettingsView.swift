@@ -67,7 +67,10 @@ struct RemoteSettingsView: View {
     private var proSection: some View {
         Section {
             if pro.hasPro {
-                Label("Pro 사용 중", systemImage: "checkmark.seal.fill")
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<RemoteSpec> {
+                    Label("Pro 사용 중", systemImage: "checkmark.seal.fill")
+                }
                 if pro.subscription != nil {
                     Button(LeeoLadderText.manageSubscription) { showsManage = true }
                     // 구독 중이면 언제든 평생으로 옮겨 갈 길을 둔다.
@@ -78,8 +81,6 @@ struct RemoteSettingsView: View {
                     Label("Pro 둘러보기", systemImage: "sparkles")
                 }
             }
-            // 등급(요금제 · 응원)이 있을 때만 선다
-            LeeoMemberCardRow<RemoteSpec>()
             // 판매 중인 팁이 있어야 선다
             LeeoTipJarLink<RemoteSpec>(tipJar: RemoteSpec.tipJar)
             if let first = pro.store.gifts.first, let last = pro.store.gifts.last {

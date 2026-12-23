@@ -156,18 +156,18 @@ private struct RestorePurchasesRow: View {
 
 // MARK: - 내 회원 카드
 
-/// 설정의 '내 회원 카드' 줄. 요금제나 응원으로 등급이 있을 때만 선다.
+/// 설정의 '내 회원 카드' 줄. 요금제를 구독하거나 산 사람에게만 선다.
 /// 설정 창에는 내비게이션이 없어 `LeeoMemberCardRow` 대신 시트로 연다(응원하기와 같다).
 private struct MemberCardRow: View {
     @ObservedObject private var membership = LeeoMembership.shared
     @State private var showCard = false
 
     var body: some View {
-        if let grade = membership.grade {
+        if membership.grade != nil {
             Button {
                 showCard = true
             } label: {
-                LabeledContent(LeeoMemberCardText.entry, value: grade.title)
+                LabeledContent(membership.cardTitle, value: LeeoMemberCardText.entry)
             }
             .buttonStyle(.plain)
             .sheet(isPresented: $showCard) {
