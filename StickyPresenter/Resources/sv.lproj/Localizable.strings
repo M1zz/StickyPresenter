@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Dolda lappar och manus ingår i Pro";
 "plan.reason.hideScript.note" = "Du ser dem fortfarande på din skärm. Det gör inte de andra.";
 "teleprompter.hide" = "Döljer lappar och manus när du delar eller spelar in skärmen. Mötesappar kan skilja sig åt, så kontrollera en gång innan du börjar.";
+"plan.table.autoClose" = "Stäng avslutade timers efter 10 sekunder";
+"plan.reason.autoClose.title" = "Automatisk stängning av timers ingår i Pro";
+"plan.reason.autoClose.note" = "Tio sekunder efter att timern gått ut försvinner den av sig själv från skärmen.";

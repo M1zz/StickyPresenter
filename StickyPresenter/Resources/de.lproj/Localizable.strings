@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Notizen und Skript ausblenden gibt es mit Pro";
 "plan.reason.hideScript.note" = "Du siehst sie weiter auf deinem Bildschirm, die anderen nicht.";
 "teleprompter.hide" = "Blendet Notizen und Skript beim Teilen oder Aufnehmen des Bildschirms aus. Je nach Meeting-App verschieden, also vorher kurz prüfen.";
+"plan.table.autoClose" = "Abgelaufene Timer nach 10 Sekunden schließen";
+"plan.reason.autoClose.title" = "Abgelaufene Timer automatisch schließen gibt es mit Pro";
+"plan.reason.autoClose.note" = "Zehn Sekunden nach dem Ende verschwindet der Timer von selbst vom Bildschirm.";

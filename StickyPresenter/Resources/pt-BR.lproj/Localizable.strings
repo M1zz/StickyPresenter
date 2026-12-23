@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Ocultar notas e roteiro vem com o Pro";
 "plan.reason.hideScript.note" = "Você continua vendo tudo na sua tela; os outros, não.";
 "teleprompter.hide" = "Oculta as notas e o roteiro ao compartilhar ou gravar a tela. Pode variar conforme o app de reunião, então confira antes de começar.";
+"plan.table.autoClose" = "Fechar timers encerrados após 10 segundos";
+"plan.reason.autoClose.title" = "Fechar timers automaticamente vem com o Pro";
+"plan.reason.autoClose.note" = "Dez segundos depois de terminar, o timer some sozinho da tela.";

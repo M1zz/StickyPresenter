@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Menyembunyikan catatan dan naskah tersedia di Pro";
 "plan.reason.hideScript.note" = "Kamu tetap melihatnya di layarmu, orang lain tidak.";
 "teleprompter.hide" = "Menyembunyikan catatan dan naskah saat berbagi atau merekam layar. Tiap aplikasi rapat bisa berbeda, jadi cek dulu sebelum mulai.";
+"plan.table.autoClose" = "Tutup timer yang selesai setelah 10 detik";
+"plan.reason.autoClose.title" = "Menutup timer otomatis tersedia di Pro";
+"plan.reason.autoClose.note" = "Sepuluh detik setelah selesai, timer hilang sendiri dari layar.";

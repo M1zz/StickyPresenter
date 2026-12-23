@@ -14,6 +14,8 @@ struct SettingsView: View {
     @State private var launchAtLogin = SMAppService.mainApp.status == .enabled
     @State private var launchError: String?
     @State private var showRoadmap = false
+    @ObservedObject private var purchases = Purchases.shared
+    @AppStorage(TimerListManager.autoCloseKey) private var closesFinishedTimers = false
     let onShowGuide: () -> Void
 
     var body: some View {
@@ -44,6 +46,11 @@ struct SettingsView: View {
                         Text(color.localizedName).tag(color)
                     }
                 }
+                // Pro. 무료로 켜려 하면 페이월이 뜨고 스위치는 꺼진 채로 남는다.
+                Toggle(L("plan.table.autoClose"), isOn: Binding(
+                    get: { closesFinishedTimers && purchases.allows(.autoClose) },
+                    set: { closesFinishedTimers = $0 && Gate.open(.autoClose) }
+                ))
             }
 
             // 노트를 파일로 — 기본 내보내기라 칸과 상관없이 열려 있다.

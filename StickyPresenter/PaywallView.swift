@@ -162,6 +162,7 @@ struct PaywallView: View {
             case .mirror:      return (L("plan.reason.mirror.title"), L("plan.reason.mirror.note"))
             case .remote:      return (L("plan.reason.remote.title", PlanEntitlement.freeRemoteTalks), L("plan.reason.remote.note"))
             case .hideScript:  return (L("plan.reason.hideScript.title"), L("plan.reason.hideScript.note"))
+            case .autoClose:   return (L("plan.reason.autoClose.title"), L("plan.reason.autoClose.note"))
             case .timerWindow: return (L("plan.reason.timerWindow.title"), L("plan.reason.timerWindow.note"))
             case .shortcuts:   return (L("plan.reason.shortcuts.title"), L("plan.reason.shortcuts.note"))
             case .widget:      return nil
@@ -204,6 +205,7 @@ struct PaywallView: View {
                 row("iphone", L("plan.pro.remote"))
                 row("macwindow.on.rectangle", L("plan.pro.timerWindow"))
                 row("eye.slash", L("plan.table.hideScript"))
+                row("timer", L("plan.table.autoClose"))
                 row("waveform", L("plan.pro.shortcuts"))
                 row("rectangle.grid.1x2", L("plan.pro.widget"))
             }
@@ -568,6 +570,7 @@ struct PlanComparisonTable: View {
             Line(title: L("plan.table.remote"), free: trial, plus: trial, pro: .yes),
             Line(title: L("plan.table.timerWindow"), free: .no, plus: .no, pro: .yes),
             Line(title: L("plan.table.hideScript"), free: .no, plus: .no, pro: .yes),
+            Line(title: L("plan.table.autoClose"), free: .no, plus: .no, pro: .yes),
             Line(title: L("plan.table.shortcuts"), free: .no, plus: .no, pro: .yes),
             Line(title: L("plan.table.widget"), free: .no, plus: .no, pro: .yes),
         ]

@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Hiding notes and script comes with Pro";
 "plan.reason.hideScript.note" = "You still see them on your screen. The people you share with don’t.";
 "teleprompter.hide" = "Hides your notes and script when you share or record your screen. Meeting apps can differ, so check once before you start.";
+"plan.table.autoClose" = "Close finished timers after 10 seconds";
+"plan.reason.autoClose.title" = "Closing finished timers automatically comes with Pro";
+"plan.reason.autoClose.note" = "Ten seconds after a timer ends, it disappears from your screen on its own.";

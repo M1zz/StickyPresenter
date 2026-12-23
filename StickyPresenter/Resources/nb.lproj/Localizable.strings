@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Skjulte notater og manus følger med Pro";
 "plan.reason.hideScript.note" = "Du ser dem fortsatt på skjermen din. Det gjør ikke de andre.";
 "teleprompter.hide" = "Skjuler notater og manus når du deler eller tar opp skjermen. Møteapper kan være ulike, så sjekk én gang før du starter.";
+"plan.table.autoClose" = "Lukk ferdige tidtakere etter 10 sekunder";
+"plan.reason.autoClose.title" = "Automatisk lukking av tidtakere følger med Pro";
+"plan.reason.autoClose.note" = "Ti sekunder etter at tidtakeren er ferdig, forsvinner den av seg selv fra skjermen.";

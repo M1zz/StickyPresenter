@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Nascondere note e testo è incluso in Pro";
 "plan.reason.hideScript.note" = "Tu continui a vederli sul tuo schermo, gli altri no.";
 "teleprompter.hide" = "Nasconde le note e il testo quando condividi o registri lo schermo. Può variare in base all’app di riunione: controlla prima di iniziare.";
+"plan.table.autoClose" = "Chiudi i timer terminati dopo 10 secondi";
+"plan.reason.autoClose.title" = "La chiusura automatica dei timer è inclusa in Pro";
+"plan.reason.autoClose.note" = "Dieci secondi dopo la fine, il timer scompare da solo dallo schermo.";

@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "隱藏便利貼和講稿需要 Pro";
 "plan.reason.hideScript.note" = "你自己的螢幕上照常顯示，對方看不到。";
 "teleprompter.hide" = "共享或錄製螢幕時隱藏便利貼和講稿。不同會議軟體可能有差異，開始前請先確認一次。";
+"plan.table.autoClose" = "計時器結束 10 秒後自動關閉";
+"plan.reason.autoClose.title" = "自動關閉已結束的計時器需要 Pro";
+"plan.reason.autoClose.note" = "計時器結束 10 秒後，會自動從螢幕上消失。";

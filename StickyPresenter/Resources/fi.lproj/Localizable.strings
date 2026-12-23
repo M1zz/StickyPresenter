@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Muistilappujen ja käsikirjoituksen piilotus kuuluu Prohon";
 "plan.reason.hideScript.note" = "Näet ne yhä omalla näytölläsi, muut eivät.";
 "teleprompter.hide" = "Piilottaa muistilaput ja käsikirjoituksen, kun jaat tai tallennat näyttöä. Kokoussovelluksissa voi olla eroja, joten tarkista ennen aloitusta.";
+"plan.table.autoClose" = "Sulje päättyneet ajastimet 10 sekunnin kuluttua";
+"plan.reason.autoClose.title" = "Ajastimien automaattinen sulkeminen kuuluu Prohon";
+"plan.reason.autoClose.note" = "Kymmenen sekuntia päättymisen jälkeen ajastin katoaa näytöltä itsestään.";

@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "화면 공유에서 노트와 대본 숨기기는 Pro에서 열려요";
 "plan.reason.hideScript.note" = "내 화면에는 그대로 보이고, 공유받는 사람에게는 보이지 않아요.";
 "teleprompter.hide" = "화면을 공유하거나 녹화할 때 노트와 대본을 숨겨요. 회의 앱마다 다를 수 있으니 시작 전에 한 번 확인하세요.";
+"plan.table.autoClose" = "끝난 타이머 10초 뒤 자동으로 닫기";
+"plan.reason.autoClose.title" = "끝난 타이머 자동으로 닫기는 Pro에서 열려요";
+"plan.reason.autoClose.note" = "타이머가 끝나고 10초가 지나면 화면에서 저절로 사라져요.";

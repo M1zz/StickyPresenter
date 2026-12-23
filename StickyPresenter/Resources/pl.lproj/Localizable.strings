@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Ukrywanie notatek i tekstu jest w Pro";
 "plan.reason.hideScript.note" = "Ty nadal widzisz je na ekranie, inni nie.";
 "teleprompter.hide" = "Ukrywa notatki i tekst podczas udostępniania lub nagrywania ekranu. Aplikacje do spotkań mogą się różnić, sprawdź przed startem.";
+"plan.table.autoClose" = "Zamykaj zakończone minutniki po 10 sekundach";
+"plan.reason.autoClose.title" = "Automatyczne zamykanie minutników jest w Pro";
+"plan.reason.autoClose.note" = "Dziesięć sekund po zakończeniu minutnik sam znika z ekranu.";

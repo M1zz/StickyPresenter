@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "隐藏便签和讲稿需要 Pro";
 "plan.reason.hideScript.note" = "你自己的屏幕上照常显示，对方看不到。";
 "teleprompter.hide" = "共享或录制屏幕时隐藏便签和讲稿。不同会议软件可能有差异，开始前请先确认一次。";
+"plan.table.autoClose" = "计时器结束 10 秒后自动关闭";
+"plan.reason.autoClose.title" = "自动关闭已结束的计时器需要 Pro";
+"plan.reason.autoClose.note" = "计时器结束 10 秒后，会自动从屏幕上消失。";

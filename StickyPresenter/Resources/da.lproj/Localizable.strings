@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Skjulte sedler og manuskript følger med Pro";
 "plan.reason.hideScript.note" = "Du ser dem stadig på din skærm. Det gør de andre ikke.";
 "teleprompter.hide" = "Skjuler sedler og manuskript, når du deler eller optager skærmen. Mødeapps kan være forskellige, så tjek det én gang, før du starter.";
+"plan.table.autoClose" = "Luk færdige timere efter 10 sekunder";
+"plan.reason.autoClose.title" = "Automatisk lukning af timere følger med Pro";
+"plan.reason.autoClose.note" = "Ti sekunder efter at timeren er færdig, forsvinder den af sig selv fra skærmen.";

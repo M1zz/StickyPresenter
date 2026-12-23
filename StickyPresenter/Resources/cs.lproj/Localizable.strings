@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Skrytí poznámek a textu je součástí Pro";
 "plan.reason.hideScript.note" = "Na své obrazovce je vidíte dál, ostatní ne.";
 "teleprompter.hide" = "Skryje poznámky a text při sdílení nebo nahrávání obrazovky. Aplikace na schůzky se mohou lišit, před začátkem to jednou ověřte.";
+"plan.table.autoClose" = "Zavřít doběhlé časovače po 10 sekundách";
+"plan.reason.autoClose.title" = "Automatické zavírání časovačů je součástí Pro";
+"plan.reason.autoClose.note" = "Deset sekund po doběhnutí časovač sám zmizí z obrazovky.";

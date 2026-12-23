@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Notities en script verbergen zit in Pro";
 "plan.reason.hideScript.note" = "Jij ziet ze nog op je scherm, de anderen niet.";
 "teleprompter.hide" = "Verbergt je notities en script als je je scherm deelt of opneemt. Vergaderapps kunnen verschillen, dus controleer het vooraf even.";
+"plan.table.autoClose" = "Afgelopen timers na 10 seconden sluiten";
+"plan.reason.autoClose.title" = "Timers automatisch sluiten zit in Pro";
+"plan.reason.autoClose.note" = "Tien seconden na afloop verdwijnt de timer vanzelf van je scherm.";

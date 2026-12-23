@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "付箋と原稿を隠す機能はProで使えます";
 "plan.reason.hideScript.note" = "自分の画面にはそのまま表示され、共有相手には見えません。";
 "teleprompter.hide" = "画面の共有や収録のときに付箋と原稿を隠します。会議アプリによって異なることがあるので、始める前に一度確認してください。";
+"plan.table.autoClose" = "終了したタイマーを10秒後に自動で閉じる";
+"plan.reason.autoClose.title" = "終了したタイマーを自動で閉じる機能はProで使えます";
+"plan.reason.autoClose.note" = "タイマーが終わって10秒たつと、画面から自動で消えます。";

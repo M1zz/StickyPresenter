@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Ocultar notas y guion viene con Pro";
 "plan.reason.hideScript.note" = "Tú los sigues viendo en tu pantalla. Los demás, no.";
 "teleprompter.hide" = "Oculta las notas y el guion al compartir o grabar la pantalla. Puede variar según la app de reuniones: compruébalo antes de empezar.";
+"plan.table.autoClose" = "Cerrar los temporizadores terminados a los 10 segundos";
+"plan.reason.autoClose.title" = "El cierre automático de temporizadores viene con Pro";
+"plan.reason.autoClose.note" = "Diez segundos después de terminar, el temporizador desaparece solo de la pantalla.";

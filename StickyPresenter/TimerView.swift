@@ -196,6 +196,9 @@ class TimerEntry: ObservableObject, Identifiable {
     }
 
     private(set) var isInvalidated = false
+    /// 다 돌아 끝난 때. 자동으로 닫기가 "그때 끝난 그대로인가" 를 가리는 데 쓴다.
+    private(set) var finishedAt: Date?
+    var onFinish: (() -> Void)?
 
     // Foundation Timer 사용 — Combine Timer는 cancel() 이후에도 이미 RunLoop 콜백 큐에
     // 들어간 이벤트가 Combine subscriber 목록을 순회할 수 있어,
@@ -323,6 +326,8 @@ class TimerEntry: ObservableObject, Identifiable {
             // invalidate()는 현재 콜백 내부에서 호출해도 안전 (Apple 문서 보장).
             self.stopTicker()
             self.isRunning = false
+            self.finishedAt = Date()
+            self.onFinish?()
             self.playFinishSound()   // 완료 청각 피드백 (위젯이 숨겨져 있어도 울림)
             LeeoEngagement.shared.registerSignificantEvent()   // 발표를 시간 안에 마쳤다 — 만족도 질문의 근거
             Purchases.recordFinishedTalk()   // '지금까지 5번 발표 시간을 지켰어요' 의 근거
@@ -397,11 +402,31 @@ class TimerListManager: ObservableObject {
             return
         }
         entries.append(entry)
+        entry.onFinish = { [weak self, weak entry] in
+            if let entry { self?.closeAfterFinish(entry) }
+        }
         onAdd?(entry)
         WidgetSync.refresh()
     }
 
-    func remove(_ entry: TimerEntry) {
+    // MARK: 끝난 타이머 자동으로 닫기 (Pro, 설정에서 켠다)
+
+    static let autoCloseKey = "timer.closesWhenFinished"
+    static let autoCloseDelay: TimeInterval = 10
+
+    /// 끝나고 10초 뒤에 닫는다. 그 사이 다시 시작했거나 시간을 더했으면 그대로 둔다.
+    private func closeAfterFinish(_ entry: TimerEntry) {
+        let finishedAt = entry.finishedAt
+        DispatchQueue.main.asyncAfter(deadline: .now() + Self.autoCloseDelay) { [weak self, weak entry] in
+            guard let self, let entry, !entry.isInvalidated,
+                  entry.isFinished, entry.finishedAt == finishedAt,
+                  UserDefaults.standard.bool(forKey: Self.autoCloseKey), Gate.isOpen(.autoClose) else { return }
+            remove(entry, byUser: false)
+        }
+    }
+
+    /// `byUser` 가 false 면(자동으로 닫힘) 만족도 질문을 부르지 않는다 — 발표 직후라 청중이 화면을 보고 있을 수 있다.
+    func remove(_ entry: TimerEntry, byUser: Bool = true) {
         // 타이머를 지금 즉시 중단 — async 대기 시간(최대 ~수 ms) 사이에
         // Foundation ticker가 발화해 objectWillChange 를 전송하면
         // SwiftUI 가 이미 해제 중인 @ObservedObject 구독자를 순회하다 crash.
@@ -414,7 +439,7 @@ class TimerListManager: ObservableObject {
         DispatchQueue.main.async {
             self.onRemove?(entry)
             self.entries.removeAll { $0.id == entry.id }
-            if wasFinished { self.finishedTimersClosed += 1 }
+            if wasFinished, byUser { self.finishedTimersClosed += 1 }
             WidgetSync.refresh()
             MusicPlayer.shared.syncWithTimers()
         }

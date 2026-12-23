@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Notları ve metni gizleme Pro ile gelir";
 "plan.reason.hideScript.note" = "Sen kendi ekranında görmeye devam edersin, diğerleri görmez.";
 "teleprompter.hide" = "Ekranını paylaşırken veya kaydederken notları ve metni gizler. Toplantı uygulamaları farklı olabilir, başlamadan önce bir kez kontrol et.";
+"plan.table.autoClose" = "Biten zamanlayıcıları 10 saniye sonra kapat";
+"plan.reason.autoClose.title" = "Biten zamanlayıcıları otomatik kapatma Pro ile gelir";
+"plan.reason.autoClose.note" = "Zamanlayıcı bittikten on saniye sonra ekrandan kendiliğinden kaybolur.";

@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Ẩn ghi chú và kịch bản có trong Pro";
 "plan.reason.hideScript.note" = "Bạn vẫn thấy trên màn hình của mình, người xem thì không.";
 "teleprompter.hide" = "Ẩn ghi chú và kịch bản khi chia sẻ hoặc quay màn hình. Mỗi ứng dụng họp có thể khác nhau, hãy kiểm tra trước khi bắt đầu.";
+"plan.table.autoClose" = "Đóng bộ hẹn giờ sau khi kết thúc 10 giây";
+"plan.reason.autoClose.title" = "Tự động đóng bộ hẹn giờ có trong Pro";
+"plan.reason.autoClose.note" = "Mười giây sau khi kết thúc, bộ hẹn giờ tự biến mất khỏi màn hình.";

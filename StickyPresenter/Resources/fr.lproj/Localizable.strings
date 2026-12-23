@@ -472,3 +472,6 @@
 "plan.reason.hideScript.title" = "Masquer les notes et le texte est inclus dans Pro";
 "plan.reason.hideScript.note" = "Vous les voyez toujours sur votre écran, pas les autres.";
 "teleprompter.hide" = "Masque les notes et le texte quand vous partagez ou enregistrez l’écran. Cela peut varier selon l’app de réunion : vérifiez avant de commencer.";
+"plan.table.autoClose" = "Fermer les minuteurs terminés après 10 secondes";
+"plan.reason.autoClose.title" = "La fermeture automatique des minuteurs est incluse dans Pro";
+"plan.reason.autoClose.note" = "Dix secondes après la fin, le minuteur disparaît tout seul de l’écran.";

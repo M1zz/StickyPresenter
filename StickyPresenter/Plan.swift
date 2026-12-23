@@ -7,7 +7,7 @@ import StoreKit
 //           텔레프롬프터, 단축키, 노트 내보내기 · 불러오기, iPhone 리모컨 3번 체험
 //   · Plus: 노트 · 타이머 무제한, 카멜레온 테마, 빠른 시간 프리셋 편집, 배경음악, 텔레프롬프터 좌우 반전
 //   · Pro:  Plus 전부 + iPhone 리모컨, 타이머 별도 창(화면 공유 · AirPlay), 단축어 · Siri, 알림 센터 위젯,
-//           화면 공유에서 노트 · 대본 숨기기
+//           화면 공유에서 노트 · 대본 숨기기, 끝난 타이머 자동으로 닫기
 //
 // ⚠️ 절대 잠그지 않는 것: 이미 띄운 노트 · 타이머(한도를 넘어도 그대로 쓴다), 보기 · 지우기,
 //    내보내기, 접근성, 끝날 때의 알림음 · 깜빡임.
@@ -15,7 +15,7 @@ import StoreKit
 /// 값을 받고 여는 것. 페이월 · 잠금 자리가 모두 이 목록만 읽는다.
 enum PlanFeature: String, Identifiable, CaseIterable {
     case notes, timers, chameleon, presets, music, mirror
-    case remote, timerWindow, hideScript, shortcuts, widget
+    case remote, timerWindow, hideScript, autoClose, shortcuts, widget
 
     var id: String { rawValue }
 
@@ -23,7 +23,7 @@ enum PlanFeature: String, Identifiable, CaseIterable {
     var tier: PlanTier {
         switch self {
         case .notes, .timers, .chameleon, .presets, .music, .mirror: return .plus
-        case .remote, .timerWindow, .hideScript, .shortcuts, .widget: return .pro
+        case .remote, .timerWindow, .hideScript, .autoClose, .shortcuts, .widget: return .pro
         }
     }
 }
