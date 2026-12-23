@@ -11,144 +11,168 @@ App Store Connect 의 '이 버전의 새로운 기능' 칸에 그대로 올린�
 화면을 공유할 때 노트와 대본을 숨길 수 있어요
 회의 앱마다 다를 수 있으니 시작 전에 확인해 주세요
 끝난 타이머가 10초 뒤 저절로 닫히게 할 수 있어요
+작은 화면 그림을 눌러 타이머를 원하는 자리로 옮겨요
 
 ### App Store (en-US)
 
 Hide your notes and script while sharing your screen
 Meeting apps can differ, so check before you start
 Finished timers can close on their own after 10 seconds
+Click a small screen map to move a timer where you want it
 
 ### App Store (en-GB)
 
 Hide your notes and script while sharing your screen
 Meeting apps can differ, so check before you start
 Finished timers can close on their own after 10 seconds
+Click a small screen map to move a timer where you want it
 
 ### App Store (Japanese)
 
 画面共有中に付箋と原稿を隠せるようになりました
 会議アプリによって異なるため、開始前にご確認ください
 終了したタイマーを10秒後に自動で閉じられます
+小さな画面の図をクリックしてタイマーを移動できます
 
 ### App Store (zh-Hans)
 
 共享屏幕时可以隐藏便签和讲稿
 不同会议软件可能有差异，开始前请先确认
 计时器结束 10 秒后可自动关闭
+点按小屏幕图，即可把计时器移到想要的位置
 
 ### App Store (Spanish)
 
 Oculta tus notas y tu guion al compartir pantalla
 Puede variar según la app de reuniones: compruébalo antes
 Los temporizadores terminados pueden cerrarse solos a los 10 segundos
+Haz clic en una pantalla en miniatura para mover el temporizador
 
 ### App Store (German)
 
 Notizen und Skript beim Teilen des Bildschirms ausblenden
 Je nach Meeting-App verschieden, also vorher kurz prüfen
 Abgelaufene Timer schließen sich auf Wunsch nach 10 Sekunden
+Timer per Klick auf ein kleines Bildschirmbild verschieben
 
 ### App Store (French)
 
 Masquez vos notes et votre texte pendant le partage d’écran
 Cela peut varier selon l’app de réunion, vérifiez avant de commencer
 Les minuteurs terminés peuvent se fermer seuls après 10 secondes
+Cliquez sur un petit écran pour placer le minuteur où vous voulez
 
 ### App Store (Italian)
 
 Nascondi note e testo mentre condividi lo schermo
 Può variare in base all’app di riunione, controlla prima di iniziare
 I timer terminati possono chiudersi da soli dopo 10 secondi
+Fai clic su uno schermo in miniatura per spostare il timer
 
 ### App Store (pt-BR)
 
 Oculte suas notas e seu roteiro ao compartilhar a tela
 Pode variar conforme o app de reunião, confira antes de começar
 Timers encerrados podem se fechar sozinhos após 10 segundos
+Clique em uma miniatura da tela para mover o timer
 
 ### App Store (Russian)
 
 Заметки и текст можно скрыть при показе экрана
 В разных приложениях бывает по-разному, проверьте перед началом
 Завершённые таймеры могут закрываться сами через 10 секунд
+Нажмите на маленькую схему экрана, чтобы переместить таймер
 
 ### App Store (zh-Hant)
 
 共享螢幕時可以隱藏便利貼和講稿
 不同會議軟體可能有差異，開始前請先確認
 計時器結束 10 秒後可自動關閉
+點按小螢幕圖，即可把計時器移到想要的位置
 
 ### App Store (Thai)
 
 ซ่อนโน้ตและบทพูดได้ขณะแชร์หน้าจอ
 แอปประชุมแต่ละแอปอาจต่างกัน ลองเช็กก่อนเริ่ม
 ตั้งให้ตัวจับเวลาที่หมดเวลาแล้วปิดเองหลัง 10 วินาทีได้
+คลิกภาพหน้าจอเล็กเพื่อย้ายตัวจับเวลาไปยังตำแหน่งที่ต้องการ
 
 ### App Store (Vietnamese)
 
 Ẩn ghi chú và kịch bản khi chia sẻ màn hình
 Mỗi ứng dụng họp có thể khác nhau, hãy kiểm tra trước khi bắt đầu
 Bộ hẹn giờ có thể tự đóng sau khi kết thúc 10 giây
+Bấm vào hình màn hình thu nhỏ để di chuyển bộ hẹn giờ
 
 ### App Store (Czech)
 
 Při sdílení obrazovky můžete skrýt poznámky a text
 Aplikace na schůzky se mohou lišit, předem to ověřte
 Doběhlé časovače se mohou po 10 sekundách samy zavřít
+Kliknutím na malý náhled obrazovky přesunete časovač
 
 ### App Store (Danish)
 
 Skjul sedler og manuskript, når du deler skærmen
 Mødeapps kan være forskellige, så tjek det, før du starter
 Færdige timere kan lukke af sig selv efter 10 sekunder
+Klik på en lille skærm for at flytte timeren derhen, hvor du vil
 
 ### App Store (Greek)
 
 Κρύψτε τα σημειώματα και το κείμενο όταν μοιράζεστε την οθόνη
 Διαφέρει ανά εφαρμογή συσκέψεων, ελέγξτε το πριν ξεκινήσετε
 Τα χρονόμετρα μπορούν να κλείνουν μόνα τους 10 δευτερόλεπτα μετά τη λήξη
+Κάντε κλικ σε μια μικρή οθόνη για να μετακινήσετε το χρονόμετρο
 
 ### App Store (Finnish)
 
 Piilota muistilaput ja käsikirjoitus, kun jaat näyttöä
 Kokoussovelluksissa voi olla eroja, joten tarkista ennen aloitusta
 Päättyneet ajastimet voivat sulkeutua itsestään 10 sekunnin kuluttua
+Siirrä ajastin napsauttamalla pientä näyttökuvaa
 
 ### App Store (Indonesian)
 
 Sembunyikan catatan dan naskah saat berbagi layar
 Tiap aplikasi rapat bisa berbeda, jadi cek dulu sebelum mulai
 Timer yang selesai bisa tertutup sendiri setelah 10 detik
+Klik gambar layar kecil untuk memindahkan timer
 
 ### App Store (Norwegian Bokmål)
 
 Skjul notater og manus når du deler skjermen
 Møteapper kan være ulike, så sjekk før du starter
 Ferdige tidtakere kan lukke seg selv etter 10 sekunder
+Klikk på et lite skjermbilde for å flytte tidtakeren
 
 ### App Store (Dutch)
 
 Verberg je notities en script als je je scherm deelt
 Vergaderapps kunnen verschillen, dus controleer het vooraf
 Afgelopen timers kunnen na 10 seconden vanzelf sluiten
+Klik op een klein schermvoorbeeld om de timer te verplaatsen
 
 ### App Store (Polish)
 
 Ukryj notatki i tekst podczas udostępniania ekranu
 Aplikacje do spotkań mogą się różnić, sprawdź przed startem
 Zakończone minutniki mogą same zamykać się po 10 sekundach
+Kliknij mały podgląd ekranu, aby przenieść minutnik
 
 ### App Store (Swedish)
 
 Dölj lappar och manus när du delar skärmen
 Mötesappar kan skilja sig åt, så kontrollera innan du börjar
 Avslutade timers kan stängas av sig själva efter 10 sekunder
+Klicka på en liten skärmbild för att flytta timern
 
 ### App Store (Turkish)
 
 Ekranını paylaşırken notlarını ve metnini gizle
 Toplantı uygulamaları farklı olabilir, başlamadan önce kontrol et
 Biten zamanlayıcılar 10 saniye sonra kendiliğinden kapanabilir
+Küçük ekran görseline tıklayarak zamanlayıcıyı taşı
 
 ## 2026.52.1
 
