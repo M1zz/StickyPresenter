@@ -4,6 +4,152 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` ▸ `### 앱스토어 (.
 App Store Connect 의 '이 버전의 새로운 기능' 칸에 그대로 올린다.
 개발자용 상세 기록은 CHANGELOG.md 에 둔다.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+화면을 공유할 때 노트와 대본을 숨길 수 있어요
+회의 앱마다 다를 수 있으니 시작 전에 확인해 주세요
+끝난 타이머가 10초 뒤 저절로 닫히게 할 수 있어요
+
+### App Store (en-US)
+
+Hide your notes and script while sharing your screen
+Meeting apps can differ, so check before you start
+Finished timers can close on their own after 10 seconds
+
+### App Store (en-GB)
+
+Hide your notes and script while sharing your screen
+Meeting apps can differ, so check before you start
+Finished timers can close on their own after 10 seconds
+
+### App Store (Japanese)
+
+画面共有中に付箋と原稿を隠せるようになりました
+会議アプリによって異なるため、開始前にご確認ください
+終了したタイマーを10秒後に自動で閉じられます
+
+### App Store (zh-Hans)
+
+共享屏幕时可以隐藏便签和讲稿
+不同会议软件可能有差异，开始前请先确认
+计时器结束 10 秒后可自动关闭
+
+### App Store (Spanish)
+
+Oculta tus notas y tu guion al compartir pantalla
+Puede variar según la app de reuniones: compruébalo antes
+Los temporizadores terminados pueden cerrarse solos a los 10 segundos
+
+### App Store (German)
+
+Notizen und Skript beim Teilen des Bildschirms ausblenden
+Je nach Meeting-App verschieden, also vorher kurz prüfen
+Abgelaufene Timer schließen sich auf Wunsch nach 10 Sekunden
+
+### App Store (French)
+
+Masquez vos notes et votre texte pendant le partage d’écran
+Cela peut varier selon l’app de réunion, vérifiez avant de commencer
+Les minuteurs terminés peuvent se fermer seuls après 10 secondes
+
+### App Store (Italian)
+
+Nascondi note e testo mentre condividi lo schermo
+Può variare in base all’app di riunione, controlla prima di iniziare
+I timer terminati possono chiudersi da soli dopo 10 secondi
+
+### App Store (pt-BR)
+
+Oculte suas notas e seu roteiro ao compartilhar a tela
+Pode variar conforme o app de reunião, confira antes de começar
+Timers encerrados podem se fechar sozinhos após 10 segundos
+
+### App Store (Russian)
+
+Заметки и текст можно скрыть при показе экрана
+В разных приложениях бывает по-разному, проверьте перед началом
+Завершённые таймеры могут закрываться сами через 10 секунд
+
+### App Store (zh-Hant)
+
+共享螢幕時可以隱藏便利貼和講稿
+不同會議軟體可能有差異，開始前請先確認
+計時器結束 10 秒後可自動關閉
+
+### App Store (Thai)
+
+ซ่อนโน้ตและบทพูดได้ขณะแชร์หน้าจอ
+แอปประชุมแต่ละแอปอาจต่างกัน ลองเช็กก่อนเริ่ม
+ตั้งให้ตัวจับเวลาที่หมดเวลาแล้วปิดเองหลัง 10 วินาทีได้
+
+### App Store (Vietnamese)
+
+Ẩn ghi chú và kịch bản khi chia sẻ màn hình
+Mỗi ứng dụng họp có thể khác nhau, hãy kiểm tra trước khi bắt đầu
+Bộ hẹn giờ có thể tự đóng sau khi kết thúc 10 giây
+
+### App Store (Czech)
+
+Při sdílení obrazovky můžete skrýt poznámky a text
+Aplikace na schůzky se mohou lišit, předem to ověřte
+Doběhlé časovače se mohou po 10 sekundách samy zavřít
+
+### App Store (Danish)
+
+Skjul sedler og manuskript, når du deler skærmen
+Mødeapps kan være forskellige, så tjek det, før du starter
+Færdige timere kan lukke af sig selv efter 10 sekunder
+
+### App Store (Greek)
+
+Κρύψτε τα σημειώματα και το κείμενο όταν μοιράζεστε την οθόνη
+Διαφέρει ανά εφαρμογή συσκέψεων, ελέγξτε το πριν ξεκινήσετε
+Τα χρονόμετρα μπορούν να κλείνουν μόνα τους 10 δευτερόλεπτα μετά τη λήξη
+
+### App Store (Finnish)
+
+Piilota muistilaput ja käsikirjoitus, kun jaat näyttöä
+Kokoussovelluksissa voi olla eroja, joten tarkista ennen aloitusta
+Päättyneet ajastimet voivat sulkeutua itsestään 10 sekunnin kuluttua
+
+### App Store (Indonesian)
+
+Sembunyikan catatan dan naskah saat berbagi layar
+Tiap aplikasi rapat bisa berbeda, jadi cek dulu sebelum mulai
+Timer yang selesai bisa tertutup sendiri setelah 10 detik
+
+### App Store (Norwegian Bokmål)
+
+Skjul notater og manus når du deler skjermen
+Møteapper kan være ulike, så sjekk før du starter
+Ferdige tidtakere kan lukke seg selv etter 10 sekunder
+
+### App Store (Dutch)
+
+Verberg je notities en script als je je scherm deelt
+Vergaderapps kunnen verschillen, dus controleer het vooraf
+Afgelopen timers kunnen na 10 seconden vanzelf sluiten
+
+### App Store (Polish)
+
+Ukryj notatki i tekst podczas udostępniania ekranu
+Aplikacje do spotkań mogą się różnić, sprawdź przed startem
+Zakończone minutniki mogą same zamykać się po 10 sekundach
+
+### App Store (Swedish)
+
+Dölj lappar och manus när du delar skärmen
+Mötesappar kan skilja sig åt, så kontrollera innan du börjar
+Avslutade timers kan stängas av sig själva efter 10 sekunder
+
+### App Store (Turkish)
+
+Ekranını paylaşırken notlarını ve metnini gizle
+Toplantı uygulamaları farklı olabilir, başlamadan önce kontrol et
+Biten zamanlayıcılar 10 saniye sonra kendiliğinden kapanabilir
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
