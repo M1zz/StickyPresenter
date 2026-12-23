@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Закрывать завершённые таймеры через 10 секунд";
 "plan.reason.autoClose.title" = "Автоматическое закрытие таймеров доступно в Pro";
 "plan.reason.autoClose.note" = "Через десять секунд после завершения таймер сам исчезает с экрана.";
+"timer.position" = "Положение окна таймера";
+"timer.position.topLeft" = "Переместить в левый верхний угол";
+"timer.position.topRight" = "Переместить в правый верхний угол";
+"timer.position.center" = "Переместить в центр";
+"timer.position.bottomLeft" = "Переместить в левый нижний угол";
+"timer.position.bottomRight" = "Переместить в правый нижний угол";
+"timer.position.hint" = "Нажмите на место на маленькой схеме экрана, и таймер переместится туда.";
+"plan.table.positionPad" = "Перемещение таймеров с панели";
+"plan.reason.positionPad.title" = "Перемещение таймеров с панели доступно в Pro";

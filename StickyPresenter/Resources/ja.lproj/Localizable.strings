@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "終了したタイマーを10秒後に自動で閉じる";
 "plan.reason.autoClose.title" = "終了したタイマーを自動で閉じる機能はProで使えます";
 "plan.reason.autoClose.note" = "タイマーが終わって10秒たつと、画面から自動で消えます。";
+"timer.position" = "タイマーウインドウの位置";
+"timer.position.topLeft" = "左上に移動";
+"timer.position.topRight" = "右上に移動";
+"timer.position.center" = "中央に移動";
+"timer.position.bottomLeft" = "左下に移動";
+"timer.position.bottomRight" = "右下に移動";
+"timer.position.hint" = "小さな画面の図をクリックすると、その位置へタイマーが移動します。";
+"plan.table.positionPad" = "パネルからタイマーを移動";
+"plan.reason.positionPad.title" = "パネルからタイマーを移動する機能はProで使えます";

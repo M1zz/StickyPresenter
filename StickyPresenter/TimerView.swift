@@ -652,6 +652,13 @@ struct TimerListView: View {
                     .padding(.bottom, 10)
             }
 
+            // 누른 자리로 타이머 창을 보내는 작은 화면 그림
+            if !manager.entries.isEmpty {
+                TimerPositionPad(manager: manager)
+                    .padding(.horizontal, 16)
+                    .padding(.bottom, 10)
+            }
+
             // 배경음악 바 — 분위기 선택 · 재생 · 볼륨
             MusicBar()
         }

@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Stäng avslutade timers efter 10 sekunder";
 "plan.reason.autoClose.title" = "Automatisk stängning av timers ingår i Pro";
 "plan.reason.autoClose.note" = "Tio sekunder efter att timern gått ut försvinner den av sig själv från skärmen.";
+"timer.position" = "Timerfönstrets position";
+"timer.position.topLeft" = "Flytta till övre vänstra hörnet";
+"timer.position.topRight" = "Flytta till övre högra hörnet";
+"timer.position.center" = "Flytta till mitten";
+"timer.position.bottomLeft" = "Flytta till nedre vänstra hörnet";
+"timer.position.bottomRight" = "Flytta till nedre högra hörnet";
+"timer.position.hint" = "Klicka på en plats i den lilla skärmbilden så flyttas timern dit.";
+"plan.table.positionPad" = "Flytta timers från panelen";
+"plan.reason.positionPad.title" = "Att flytta timers från panelen ingår i Pro";

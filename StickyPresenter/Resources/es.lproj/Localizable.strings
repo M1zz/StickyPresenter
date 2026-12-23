@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Cerrar los temporizadores terminados a los 10 segundos";
 "plan.reason.autoClose.title" = "El cierre automático de temporizadores viene con Pro";
 "plan.reason.autoClose.note" = "Diez segundos después de terminar, el temporizador desaparece solo de la pantalla.";
+"timer.position" = "Posición de la ventana del temporizador";
+"timer.position.topLeft" = "Mover arriba a la izquierda";
+"timer.position.topRight" = "Mover arriba a la derecha";
+"timer.position.center" = "Mover al centro";
+"timer.position.bottomLeft" = "Mover abajo a la izquierda";
+"timer.position.bottomRight" = "Mover abajo a la derecha";
+"timer.position.hint" = "Haz clic en un punto de la pantalla en miniatura y el temporizador irá allí.";
+"plan.table.positionPad" = "Mover temporizadores desde el panel";
+"plan.reason.positionPad.title" = "Mover temporizadores desde el panel viene con Pro";

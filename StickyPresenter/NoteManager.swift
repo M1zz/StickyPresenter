@@ -58,6 +58,28 @@ enum ScreenMap {
         return RemoteDesktop(aspect: Double(bounds.width / bounds.height), screens: screens)
     }
 
+    /// 창이 놓인 자리를 정규화 값으로 옮긴다. 리모컨과 타이머 패널의 위치 판이 함께 쓴다.
+    static func placement(of panel: NSWindow?) -> RemotePlacement? {
+        guard let panel else { return nil }
+        let bounds = desktopBounds()
+        guard bounds.width > 0, bounds.height > 0 else { return nil }
+
+        let frame = panel.frame
+        let x = (frame.midX - bounds.minX) / bounds.width
+        // AppKit 은 y 가 위로 자란다. 규약대로 위에서 아래로 뒤집는다.
+        let y = (bounds.maxY - frame.midY) / bounds.height
+        let screenID = NSScreen.screens.firstIndex(where: { $0 == panel.screen }) ?? 0
+
+        // 창이 데스크탑 밖으로 나가 있어도 판 안에는 그려져야 한다 (되찾을 수 있게).
+        return RemotePlacement(
+            x: Double(max(0, min(1, x))),
+            y: Double(max(0, min(1, y))),
+            widthRatio: Double(min(1, frame.width / bounds.width)),
+            heightRatio: Double(min(1, frame.height / bounds.height)),
+            screenID: screenID
+        )
+    }
+
     /// 정규화 좌표 → AppKit 전역 좌표.
     static func point(x: CGFloat, y: CGFloat) -> CGPoint {
         let bounds = desktopBounds()
@@ -503,7 +525,7 @@ class NoteManager: ObservableObject {
             return
         }
         let sf = ScreenMap.mainFrame()
-        let w: CGFloat = 360, h: CGFloat = 380
+        let w: CGFloat = 360, h: CGFloat = 500   // 행 하나와 위치 판이 함께 보이는 높이
         let frame = NSRect(x: sf.maxX - w - 40, y: sf.maxY - h - 80, width: w, height: h)
         let panel = createTimerListPanel(frame: frame)
         panel.minSize = NSSize(width: 320, height: 220)
@@ -618,8 +640,8 @@ class NoteManager: ObservableObject {
         }
     }
 
-    // MARK: - Move widget from the remote
-    /// 리모컨의 미니 화면에서 넘어온 정규화 좌표로 위젯 창을 옮긴다.
+    // MARK: - Move widget from the position pad
+    /// 리모컨이나 타이머 패널의 위치 판에서 넘어온 정규화 좌표로 위젯 창을 옮긴다.
     /// 좌표는 창의 **중심**을 가리키고, 기준은 데스크탑 전체다 (`ScreenMap`).
     /// 다른 화면 영역을 가리키면 그 화면으로 넘어간다 — 확장 디스플레이에서
     /// 노트북 화면과 빔프로젝터 사이를 오가는 게 이 기능의 주 용도다.

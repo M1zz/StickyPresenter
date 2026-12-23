@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Zavřít doběhlé časovače po 10 sekundách";
 "plan.reason.autoClose.title" = "Automatické zavírání časovačů je součástí Pro";
 "plan.reason.autoClose.note" = "Deset sekund po doběhnutí časovač sám zmizí z obrazovky.";
+"timer.position" = "Poloha okna časovače";
+"timer.position.topLeft" = "Přesunout vlevo nahoru";
+"timer.position.topRight" = "Přesunout vpravo nahoru";
+"timer.position.center" = "Přesunout na střed";
+"timer.position.bottomLeft" = "Přesunout vlevo dolů";
+"timer.position.bottomRight" = "Přesunout vpravo dolů";
+"timer.position.hint" = "Klikněte na místo v malém náhledu obrazovky a časovač se tam přesune.";
+"plan.table.positionPad" = "Přesouvání časovačů z panelu";
+"plan.reason.positionPad.title" = "Přesouvání časovačů z panelu je součástí Pro";

@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Tutup timer yang selesai setelah 10 detik";
 "plan.reason.autoClose.title" = "Menutup timer otomatis tersedia di Pro";
 "plan.reason.autoClose.note" = "Sepuluh detik setelah selesai, timer hilang sendiri dari layar.";
+"timer.position" = "Posisi jendela timer";
+"timer.position.topLeft" = "Pindah ke kiri atas";
+"timer.position.topRight" = "Pindah ke kanan atas";
+"timer.position.center" = "Pindah ke tengah";
+"timer.position.bottomLeft" = "Pindah ke kiri bawah";
+"timer.position.bottomRight" = "Pindah ke kanan bawah";
+"timer.position.hint" = "Klik satu titik di gambar layar kecil dan timer akan pindah ke sana.";
+"plan.table.positionPad" = "Pindahkan timer dari panel";
+"plan.reason.positionPad.title" = "Memindahkan timer dari panel tersedia di Pro";

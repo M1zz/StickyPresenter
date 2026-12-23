@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "计时器结束 10 秒后自动关闭";
 "plan.reason.autoClose.title" = "自动关闭已结束的计时器需要 Pro";
 "plan.reason.autoClose.note" = "计时器结束 10 秒后，会自动从屏幕上消失。";
+"timer.position" = "计时器窗口位置";
+"timer.position.topLeft" = "移到左上角";
+"timer.position.topRight" = "移到右上角";
+"timer.position.center" = "移到中间";
+"timer.position.bottomLeft" = "移到左下角";
+"timer.position.bottomRight" = "移到右下角";
+"timer.position.hint" = "点按小屏幕图上的位置，计时器就会移到那里。";
+"plan.table.positionPad" = "在面板中移动计时器";
+"plan.reason.positionPad.title" = "在面板中移动计时器需要 Pro";

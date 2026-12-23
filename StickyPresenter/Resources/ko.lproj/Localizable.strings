@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "끝난 타이머 10초 뒤 자동으로 닫기";
 "plan.reason.autoClose.title" = "끝난 타이머 자동으로 닫기는 Pro에서 열려요";
 "plan.reason.autoClose.note" = "타이머가 끝나고 10초가 지나면 화면에서 저절로 사라져요.";
+"timer.position" = "타이머 창 위치";
+"timer.position.topLeft" = "왼쪽 위로 옮기기";
+"timer.position.topRight" = "오른쪽 위로 옮기기";
+"timer.position.center" = "가운데로 옮기기";
+"timer.position.bottomLeft" = "왼쪽 아래로 옮기기";
+"timer.position.bottomRight" = "오른쪽 아래로 옮기기";
+"timer.position.hint" = "작은 화면 그림에서 누른 자리로 타이머가 옮겨 가요.";
+"plan.table.positionPad" = "패널에서 눌러 타이머 옮기기";
+"plan.reason.positionPad.title" = "패널에서 타이머 옮기기는 Pro에서 열려요";

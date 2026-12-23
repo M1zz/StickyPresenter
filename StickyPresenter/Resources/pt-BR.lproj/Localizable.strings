@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Fechar timers encerrados após 10 segundos";
 "plan.reason.autoClose.title" = "Fechar timers automaticamente vem com o Pro";
 "plan.reason.autoClose.note" = "Dez segundos depois de terminar, o timer some sozinho da tela.";
+"timer.position" = "Posição da janela do timer";
+"timer.position.topLeft" = "Mover para o canto superior esquerdo";
+"timer.position.topRight" = "Mover para o canto superior direito";
+"timer.position.center" = "Mover para o centro";
+"timer.position.bottomLeft" = "Mover para o canto inferior esquerdo";
+"timer.position.bottomRight" = "Mover para o canto inferior direito";
+"timer.position.hint" = "Clique em um ponto da miniatura da tela e o timer vai para lá.";
+"plan.table.positionPad" = "Mover timers pelo painel";
+"plan.reason.positionPad.title" = "Mover timers pelo painel vem com o Pro";

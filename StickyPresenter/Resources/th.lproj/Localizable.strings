@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "ปิดตัวจับเวลาที่หมดเวลาแล้วหลังจาก 10 วินาที";
 "plan.reason.autoClose.title" = "การปิดตัวจับเวลาอัตโนมัติมีใน Pro";
 "plan.reason.autoClose.note" = "เมื่อหมดเวลาครบ 10 วินาที ตัวจับเวลาจะหายไปจากหน้าจอเอง";
+"timer.position" = "ตำแหน่งหน้าต่างตัวจับเวลา";
+"timer.position.topLeft" = "ย้ายไปมุมซ้ายบน";
+"timer.position.topRight" = "ย้ายไปมุมขวาบน";
+"timer.position.center" = "ย้ายไปกลางหน้าจอ";
+"timer.position.bottomLeft" = "ย้ายไปมุมซ้ายล่าง";
+"timer.position.bottomRight" = "ย้ายไปมุมขวาล่าง";
+"timer.position.hint" = "คลิกตำแหน่งบนภาพหน้าจอเล็ก แล้วตัวจับเวลาจะย้ายไปที่นั่น";
+"plan.table.positionPad" = "ย้ายตัวจับเวลาจากแผงควบคุม";
+"plan.reason.positionPad.title" = "การย้ายตัวจับเวลาจากแผงควบคุมมีใน Pro";

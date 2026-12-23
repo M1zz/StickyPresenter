@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Κλείσιμο χρονομέτρων 10 δευτερόλεπτα μετά τη λήξη";
 "plan.reason.autoClose.title" = "Το αυτόματο κλείσιμο χρονομέτρων περιλαμβάνεται στο Pro";
 "plan.reason.autoClose.note" = "Δέκα δευτερόλεπτα μετά τη λήξη, το χρονόμετρο εξαφανίζεται μόνο του από την οθόνη.";
+"timer.position" = "Θέση παραθύρου χρονομέτρου";
+"timer.position.topLeft" = "Μετακίνηση πάνω αριστερά";
+"timer.position.topRight" = "Μετακίνηση πάνω δεξιά";
+"timer.position.center" = "Μετακίνηση στο κέντρο";
+"timer.position.bottomLeft" = "Μετακίνηση κάτω αριστερά";
+"timer.position.bottomRight" = "Μετακίνηση κάτω δεξιά";
+"timer.position.hint" = "Κάντε κλικ σε ένα σημείο της μικρής οθόνης και το χρονόμετρο πηγαίνει εκεί.";
+"plan.table.positionPad" = "Μετακίνηση χρονομέτρων από τον πίνακα";
+"plan.reason.positionPad.title" = "Η μετακίνηση χρονομέτρων από τον πίνακα περιλαμβάνεται στο Pro";

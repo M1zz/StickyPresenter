@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Đóng bộ hẹn giờ sau khi kết thúc 10 giây";
 "plan.reason.autoClose.title" = "Tự động đóng bộ hẹn giờ có trong Pro";
 "plan.reason.autoClose.note" = "Mười giây sau khi kết thúc, bộ hẹn giờ tự biến mất khỏi màn hình.";
+"timer.position" = "Vị trí cửa sổ bộ hẹn giờ";
+"timer.position.topLeft" = "Chuyển lên góc trên bên trái";
+"timer.position.topRight" = "Chuyển lên góc trên bên phải";
+"timer.position.center" = "Chuyển vào giữa";
+"timer.position.bottomLeft" = "Chuyển xuống góc dưới bên trái";
+"timer.position.bottomRight" = "Chuyển xuống góc dưới bên phải";
+"timer.position.hint" = "Bấm vào một vị trí trên hình màn hình thu nhỏ, bộ hẹn giờ sẽ chuyển đến đó.";
+"plan.table.positionPad" = "Di chuyển bộ hẹn giờ từ bảng điều khiển";
+"plan.reason.positionPad.title" = "Di chuyển bộ hẹn giờ từ bảng điều khiển có trong Pro";

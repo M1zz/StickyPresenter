@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Chiudi i timer terminati dopo 10 secondi";
 "plan.reason.autoClose.title" = "La chiusura automatica dei timer è inclusa in Pro";
 "plan.reason.autoClose.note" = "Dieci secondi dopo la fine, il timer scompare da solo dallo schermo.";
+"timer.position" = "Posizione della finestra del timer";
+"timer.position.topLeft" = "Sposta in alto a sinistra";
+"timer.position.topRight" = "Sposta in alto a destra";
+"timer.position.center" = "Sposta al centro";
+"timer.position.bottomLeft" = "Sposta in basso a sinistra";
+"timer.position.bottomRight" = "Sposta in basso a destra";
+"timer.position.hint" = "Fai clic su un punto dello schermo in miniatura e il timer si sposta lì.";
+"plan.table.positionPad" = "Sposta i timer dal pannello";
+"plan.reason.positionPad.title" = "Spostare i timer dal pannello è incluso in Pro";

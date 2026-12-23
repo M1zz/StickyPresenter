@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Zamykaj zakończone minutniki po 10 sekundach";
 "plan.reason.autoClose.title" = "Automatyczne zamykanie minutników jest w Pro";
 "plan.reason.autoClose.note" = "Dziesięć sekund po zakończeniu minutnik sam znika z ekranu.";
+"timer.position" = "Położenie okna minutnika";
+"timer.position.topLeft" = "Przenieś w lewy górny róg";
+"timer.position.topRight" = "Przenieś w prawy górny róg";
+"timer.position.center" = "Przenieś na środek";
+"timer.position.bottomLeft" = "Przenieś w lewy dolny róg";
+"timer.position.bottomRight" = "Przenieś w prawy dolny róg";
+"timer.position.hint" = "Kliknij miejsce na małym podglądzie ekranu, a minutnik tam się przeniesie.";
+"plan.table.positionPad" = "Przenoszenie minutników z panelu";
+"plan.reason.positionPad.title" = "Przenoszenie minutników z panelu jest w Pro";

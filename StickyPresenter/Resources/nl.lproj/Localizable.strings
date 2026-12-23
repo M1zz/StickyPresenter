@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Afgelopen timers na 10 seconden sluiten";
 "plan.reason.autoClose.title" = "Timers automatisch sluiten zit in Pro";
 "plan.reason.autoClose.note" = "Tien seconden na afloop verdwijnt de timer vanzelf van je scherm.";
+"timer.position" = "Positie van het timervenster";
+"timer.position.topLeft" = "Verplaats naar linksboven";
+"timer.position.topRight" = "Verplaats naar rechtsboven";
+"timer.position.center" = "Verplaats naar het midden";
+"timer.position.bottomLeft" = "Verplaats naar linksonder";
+"timer.position.bottomRight" = "Verplaats naar rechtsonder";
+"timer.position.hint" = "Klik op een plek in het kleine schermvoorbeeld en de timer gaat daarheen.";
+"plan.table.positionPad" = "Timers verplaatsen vanuit het paneel";
+"plan.reason.positionPad.title" = "Timers verplaatsen vanuit het paneel zit in Pro";

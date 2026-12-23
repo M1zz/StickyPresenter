@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Lukk ferdige tidtakere etter 10 sekunder";
 "plan.reason.autoClose.title" = "Automatisk lukking av tidtakere følger med Pro";
 "plan.reason.autoClose.note" = "Ti sekunder etter at tidtakeren er ferdig, forsvinner den av seg selv fra skjermen.";
+"timer.position" = "Plassering av tidtakervinduet";
+"timer.position.topLeft" = "Flytt øverst til venstre";
+"timer.position.topRight" = "Flytt øverst til høyre";
+"timer.position.center" = "Flytt til midten";
+"timer.position.bottomLeft" = "Flytt nederst til venstre";
+"timer.position.bottomRight" = "Flytt nederst til høyre";
+"timer.position.hint" = "Klikk på et sted i det lille skjermbildet, så flytter tidtakeren seg dit.";
+"plan.table.positionPad" = "Flytt tidtakere fra panelet";
+"plan.reason.positionPad.title" = "Flytting av tidtakere fra panelet følger med Pro";

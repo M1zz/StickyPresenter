@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Luk færdige timere efter 10 sekunder";
 "plan.reason.autoClose.title" = "Automatisk lukning af timere følger med Pro";
 "plan.reason.autoClose.note" = "Ti sekunder efter at timeren er færdig, forsvinder den af sig selv fra skærmen.";
+"timer.position" = "Timervinduets placering";
+"timer.position.topLeft" = "Flyt til øverste venstre hjørne";
+"timer.position.topRight" = "Flyt til øverste højre hjørne";
+"timer.position.center" = "Flyt til midten";
+"timer.position.bottomLeft" = "Flyt til nederste venstre hjørne";
+"timer.position.bottomRight" = "Flyt til nederste højre hjørne";
+"timer.position.hint" = "Klik på et sted på den lille skærm, så flytter timeren sig derhen.";
+"plan.table.positionPad" = "Flyt timere fra panelet";
+"plan.reason.positionPad.title" = "At flytte timere fra panelet følger med Pro";

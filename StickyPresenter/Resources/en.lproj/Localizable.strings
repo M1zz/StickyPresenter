@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Close finished timers after 10 seconds";
 "plan.reason.autoClose.title" = "Closing finished timers automatically comes with Pro";
 "plan.reason.autoClose.note" = "Ten seconds after a timer ends, it disappears from your screen on its own.";
+"timer.position" = "Timer window position";
+"timer.position.topLeft" = "Move to top left";
+"timer.position.topRight" = "Move to top right";
+"timer.position.center" = "Move to center";
+"timer.position.bottomLeft" = "Move to bottom left";
+"timer.position.bottomRight" = "Move to bottom right";
+"timer.position.hint" = "Click a spot on the small screen map and the timer moves there.";
+"plan.table.positionPad" = "Move timers from the panel";
+"plan.reason.positionPad.title" = "Moving timers from the panel comes with Pro";

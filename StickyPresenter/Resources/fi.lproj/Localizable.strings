@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Sulje päättyneet ajastimet 10 sekunnin kuluttua";
 "plan.reason.autoClose.title" = "Ajastimien automaattinen sulkeminen kuuluu Prohon";
 "plan.reason.autoClose.note" = "Kymmenen sekuntia päättymisen jälkeen ajastin katoaa näytöltä itsestään.";
+"timer.position" = "Ajastinikkunan sijainti";
+"timer.position.topLeft" = "Siirrä vasempaan yläkulmaan";
+"timer.position.topRight" = "Siirrä oikeaan yläkulmaan";
+"timer.position.center" = "Siirrä keskelle";
+"timer.position.bottomLeft" = "Siirrä vasempaan alakulmaan";
+"timer.position.bottomRight" = "Siirrä oikeaan alakulmaan";
+"timer.position.hint" = "Napsauta kohtaa pienessä näyttökuvassa, niin ajastin siirtyy sinne.";
+"plan.table.positionPad" = "Siirrä ajastimia paneelista";
+"plan.reason.positionPad.title" = "Ajastimien siirtäminen paneelista kuuluu Prohon";

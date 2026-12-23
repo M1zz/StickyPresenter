@@ -18,6 +18,7 @@
 		10490E49D9FD3DC6069F101F /* TimerMusic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64BE47C9171723666D4987B6 /* TimerMusic.swift */; };
 		1614630BF54533B2340D17A9 /* MusicCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CF4ED90F3A3C8FE1DBCA8D4 /* MusicCore.swift */; };
 		1E58EBD355CD262905414C5B /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF99E57239D4D71B87840235 /* TimerView.swift */; };
+		C6EA0B4FD028A408F7D1E45E /* TimerPositionPad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D7F2D52A7BB9785D517646 /* TimerPositionPad.swift */; };
 		2D83C5FAA9288959394C1C25 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 046557680922D4C0EA38EB5D /* OnboardingView.swift */; };
 		2E61AA6885F159A58591C278 /* StickyNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D93BDEA48650FA7A04F708DB /* StickyNoteView.swift */; };
 		330C5C76BDE60AE7568CD2DB /* MusicCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CF4ED90F3A3C8FE1DBCA8D4 /* MusicCore.swift */; };
@@ -244,6 +245,7 @@
 		DE399B498CBCA502822BEAC0 /* StickyPresenterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StickyPresenterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		DED0364E5B86854134D49306 /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = th.lproj/Localizable.strings; sourceTree = "<group>"; };
 		DF99E57239D4D71B87840235 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		07D7F2D52A7BB9785D517646 /* TimerPositionPad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerPositionPad.swift; sourceTree = "<group>"; };
 		E023D5F5D7681508462FE66A /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/Localizable.strings; sourceTree = "<group>"; };
 		E0312032B6257D18E78AA3BA /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/Localizable.strings; sourceTree = "<group>"; };
 		E0396886D22F3568A430C129 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -321,6 +323,7 @@
 				862BBC3F743F7EB985DBECE9 /* TimerCore.swift */,
 				64BE47C9171723666D4987B6 /* TimerMusic.swift */,
 				DF99E57239D4D71B87840235 /* TimerView.swift */,
+				07D7F2D52A7BB9785D517646 /* TimerPositionPad.swift */,
 				52DA15621F87984BF287F7FA /* WidgetSync.swift */,
 				9A3CC110BE65138F17DF3924 /* Resources */,
 				C8E19DABA50022D598E846DA /* ParticipantQRView.swift */,
@@ -598,6 +601,7 @@
 				10490E49D9FD3DC6069F101F /* TimerMusic.swift in Sources */,
 				C98F6A75B3B17F66D056B410 /* TimerSnapshot.swift in Sources */,
 				1E58EBD355CD262905414C5B /* TimerView.swift in Sources */,
+				C6EA0B4FD028A408F7D1E45E /* TimerPositionPad.swift in Sources */,
 				9247BED7BC2C17F8896286B4 /* WidgetSync.swift in Sources */,
 				5110A34B5588A6F461DE11E0 /* ParticipantQRView.swift in Sources */,
 				DE0F1A4D58F758E1B850F1EA /* ClipInvite.swift in Sources */,

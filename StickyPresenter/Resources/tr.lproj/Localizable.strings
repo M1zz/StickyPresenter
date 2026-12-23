@@ -475,3 +475,12 @@
 "plan.table.autoClose" = "Biten zamanlayıcıları 10 saniye sonra kapat";
 "plan.reason.autoClose.title" = "Biten zamanlayıcıları otomatik kapatma Pro ile gelir";
 "plan.reason.autoClose.note" = "Zamanlayıcı bittikten on saniye sonra ekrandan kendiliğinden kaybolur.";
+"timer.position" = "Zamanlayıcı penceresinin konumu";
+"timer.position.topLeft" = "Sol üste taşı";
+"timer.position.topRight" = "Sağ üste taşı";
+"timer.position.center" = "Ortaya taşı";
+"timer.position.bottomLeft" = "Sol alta taşı";
+"timer.position.bottomRight" = "Sağ alta taşı";
+"timer.position.hint" = "Küçük ekran görselinde bir yere tıkla, zamanlayıcı oraya gitsin.";
+"plan.table.positionPad" = "Zamanlayıcıları panelden taşı";
+"plan.reason.positionPad.title" = "Zamanlayıcıları panelden taşıma Pro ile gelir";
