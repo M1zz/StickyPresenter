@@ -656,7 +656,7 @@ struct TimerListView: View {
             if !manager.entries.isEmpty {
                 TimerPositionPad(manager: manager)
                     .padding(.horizontal, 16)
-                    .padding(.bottom, 10)
+                    .padding(.vertical, 10)
             }
 
             // 배경음악 바 — 분위기 선택 · 재생 · 볼륨
