@@ -468,3 +468,7 @@
 "timer.share.copy" = "Kopiér link";
 "roadmap.invite.clip.title" = "Tiden på deltagernes telefoner";
 "roadmap.invite.clip.detail" = "Deltagerne åbner et link eller en QR-kode og ser den resterende tid i stort format uden appen.";
+"plan.table.hideScript" = "Skjul manuskriptet ved skærmdeling";
+"plan.reason.hideScript.title" = "Skjult manuskript følger med Pro";
+"plan.reason.hideScript.note" = "Du ser det stadig på din skærm. Det gør de andre ikke.";
+"teleprompter.hide" = "Skjuler manuskriptet, når du deler eller optager skærmen. Mødeapps kan være forskellige, så tjek det én gang, før du starter.";

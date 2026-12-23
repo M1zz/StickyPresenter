@@ -468,3 +468,7 @@
 "timer.share.copy" = "Copier le lien";
 "roadmap.invite.clip.title" = "Le temps sur les téléphones des participants";
 "roadmap.invite.clip.detail" = "Les participants ouvrent un lien ou un QR code et voient le temps restant en grand, sans l'app.";
+"plan.table.hideScript" = "Masquer le texte lors du partage d’écran";
+"plan.reason.hideScript.title" = "Masquer le texte est inclus dans Pro";
+"plan.reason.hideScript.note" = "Vous le voyez toujours sur votre écran, pas les autres.";
+"teleprompter.hide" = "Masque le texte quand vous partagez ou enregistrez l’écran. Cela peut varier selon l’app de réunion : vérifiez avant de commencer.";

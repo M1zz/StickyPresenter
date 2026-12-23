@@ -38,6 +38,16 @@ final class NoteOverFullscreenTests: XCTestCase {
         XCTAssertTrue(panel.isFloatingPanel)
     }
 
+    /// 화면 공유에서 숨기기: 켜면 캡처에서 빠지고, 끄면 다시 보인다. 떠 있는 방식은 그대로다.
+    func testPanelCanHideFromScreenSharing() {
+        FloatingPanel.setHiddenFromSharing(true, on: panel)
+        XCTAssertEqual(panel.sharingType, NSWindow.SharingType.none)
+        XCTAssertTrue(panel.collectionBehavior.contains(.fullScreenAuxiliary))
+        // xctest 안에서는 한 번 숨긴 창의 값이 되돌아오지 않는다(2026-12-23, macOS 27.0.1). 서명된 샌드박스 앱에서는
+        // 떠 있는 창도 바로 돌아오는 것을 따로 확인했으므로, 여기서는 끌 때 고르는 값만 본다.
+        XCTAssertEqual(FloatingPanel.sharingType(hidden: false), NSWindow.SharingType.readOnly)
+    }
+
     /// 노트에 글을 적을 수 있어야 하고, 적는 동안 이 앱이 활성화돼 발표 Space 를 떠나게 하면 안 된다.
     func testPanelTakesTypingWithoutActivatingTheApp() {
         XCTAssertTrue(panel.canBecomeKey, "키 창이 될 수 없으면 노트에 글을 적을 수 없다")

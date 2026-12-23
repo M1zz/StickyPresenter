@@ -468,3 +468,7 @@
 "timer.share.copy" = "Kopírovat odkaz";
 "roadmap.invite.clip.title" = "Čas na telefonech účastníků";
 "roadmap.invite.clip.detail" = "Účastníci otevřou odkaz nebo QR kód a uvidí zbývající čas velkým písmem, bez aplikace.";
+"plan.table.hideScript" = "Skrýt text při sdílení obrazovky";
+"plan.reason.hideScript.title" = "Skrytí textu je součástí Pro";
+"plan.reason.hideScript.note" = "Na své obrazovce ho vidíte dál, ostatní ne.";
+"teleprompter.hide" = "Skryje text při sdílení nebo nahrávání obrazovky. Aplikace na schůzky se mohou lišit, před začátkem to jednou ověřte.";

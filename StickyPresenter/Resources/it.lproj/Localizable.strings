@@ -468,3 +468,7 @@
 "timer.share.copy" = "Copia link";
 "roadmap.invite.clip.title" = "Il tempo sui telefoni dei partecipanti";
 "roadmap.invite.clip.detail" = "I partecipanti aprono un link o un QR e vedono in grande il tempo rimanente, senza app.";
+"plan.table.hideScript" = "Nascondi il testo nella condivisione schermo";
+"plan.reason.hideScript.title" = "Nascondere il testo è incluso in Pro";
+"plan.reason.hideScript.note" = "Tu continui a vederlo sul tuo schermo, gli altri no.";
+"teleprompter.hide" = "Nasconde il testo quando condividi o registri lo schermo. Può variare in base all’app di riunione: controlla prima di iniziare.";

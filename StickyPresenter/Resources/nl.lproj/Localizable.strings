@@ -468,3 +468,7 @@
 "timer.share.copy" = "Link kopiëren";
 "roadmap.invite.clip.title" = "De tijd op de telefoons van deelnemers";
 "roadmap.invite.clip.detail" = "Deelnemers openen een link of QR-code en zien de resterende tijd groot, zonder app.";
+"plan.table.hideScript" = "Script verbergen bij schermdeling";
+"plan.reason.hideScript.title" = "Script verbergen zit in Pro";
+"plan.reason.hideScript.note" = "Jij ziet het nog op je scherm, de anderen niet.";
+"teleprompter.hide" = "Verbergt het script als je je scherm deelt of opneemt. Vergaderapps kunnen verschillen, dus controleer het vooraf even.";

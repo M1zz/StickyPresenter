@@ -468,3 +468,7 @@
 "timer.share.copy" = "拷貝連結";
 "roadmap.invite.clip.title" = "在參與者手機上顯示剩餘時間";
 "roadmap.invite.clip.detail" = "參與者打開連結或掃描 QR 碼，不用 App 就能大大地看到剩餘時間。";
+"plan.table.hideScript" = "螢幕共享時隱藏講稿";
+"plan.reason.hideScript.title" = "隱藏講稿需要 Pro";
+"plan.reason.hideScript.note" = "你自己的螢幕上照常顯示，對方看不到。";
+"teleprompter.hide" = "共享或錄製螢幕時隱藏講稿。不同會議軟體可能有差異，開始前請先確認一次。";

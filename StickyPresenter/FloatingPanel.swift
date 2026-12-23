@@ -33,4 +33,13 @@ enum FloatingPanel {
         panel.isReleasedWhenClosed = false  // Swift ARC와 충돌 방지 (이중 해제 크래시)
         return panel
     }
+
+    /// 화면 공유 · 녹화 · 캡처에서 이 창만 빼 준다. 이 맥 화면에는 그대로 보인다.
+    /// 2026-12-23 macOS 27.0.1 에서 ScreenCaptureKit 실시간 스트림 · 한 장 캡처 · screencapture 셋 다 빠지는 것을 확인했다.
+    /// ⚠️ macOS 15.4 ~ 26 에서는 그대로 찍힌다는 보고가 있어, 버튼 설명에 미리 확인하라고 적는다(teleprompter.hide).
+    static func setHiddenFromSharing(_ hidden: Bool, on panel: NSPanel) {
+        panel.sharingType = sharingType(hidden: hidden)
+    }
+
+    static func sharingType(hidden: Bool) -> NSWindow.SharingType { hidden ? .none : .readOnly }
 }

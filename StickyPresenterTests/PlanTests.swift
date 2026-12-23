@@ -52,7 +52,7 @@ final class PlanTests: XCTestCase {
         XCTAssertEqual(Set(PlanFeature.allCases.filter { $0.tier == .plus }),
                        [.notes, .timers, .chameleon, .presets, .music, .mirror])
         XCTAssertEqual(Set(PlanFeature.allCases.filter { $0.tier == .pro }),
-                       [.remote, .timerWindow, .shortcuts, .widget])
+                       [.remote, .timerWindow, .hideScript, .shortcuts, .widget])
         XCTAssertEqual(E.freeNotes, 5)
         XCTAssertEqual(E.freeTimers, 2)
         XCTAssertEqual(E.freeRemoteTalks, 3)

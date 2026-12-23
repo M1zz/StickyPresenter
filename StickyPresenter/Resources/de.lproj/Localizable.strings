@@ -468,3 +468,7 @@
 "timer.share.copy" = "Link kopieren";
 "roadmap.invite.clip.title" = "Restzeit auf den Handys der Teilnehmenden";
 "roadmap.invite.clip.detail" = "Teilnehmende öffnen Link oder QR-Code und sehen die Restzeit groß, ohne App.";
+"plan.table.hideScript" = "Skript bei Bildschirmfreigabe ausblenden";
+"plan.reason.hideScript.title" = "Skript ausblenden gibt es mit Pro";
+"plan.reason.hideScript.note" = "Du siehst es weiter auf deinem Bildschirm, die anderen nicht.";
+"teleprompter.hide" = "Blendet das Skript beim Teilen oder Aufnehmen des Bildschirms aus. Je nach Meeting-App verschieden, also vorher kurz prüfen.";

@@ -687,6 +687,8 @@ class NoteManager: ObservableObject {
             TeleprompterView(initialText: text, onClose: { [weak self] in
                 // SwiftUI 버튼 액션 → 동기 close 시 NSPanel 즉시 해제 → CRASH
                 DispatchQueue.main.async { self?.closeTeleprompter() }
+            }, onHideFromSharing: { [weak panel] hidden in
+                if let panel { FloatingPanel.setHiddenFromSharing(hidden, on: panel) }
             })
         )
         panel.orderFront(nil)
