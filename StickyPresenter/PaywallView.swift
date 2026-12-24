@@ -195,21 +195,11 @@ struct PaywallView: View {
             cardTitle(tier, current: purchases.tier == tier)
             if tier == .plus {
                 tagline(L("plan.plus.tagline"))
-                row("infinity", L("plan.plus.unlimited"))
-                row("eyedropper.halffull", L("plan.plus.chameleon"))
-                row("slider.horizontal.3", L("plan.plus.presets"))
-                row("music.note", L("plan.plus.music"))
-                row("arrow.left.arrow.right", L("plan.plus.mirror"))
+                ForEach(PlanTier.plus.opened, id: \.icon) { row($0.icon, $0.title) }
             } else {
                 tagline(L("plan.pro.tagline"))
                 row("square.stack.3d.up", L("plan.pro.everythingInPlus"))
-                row("iphone", L("plan.pro.remote"))
-                row("macwindow.on.rectangle", L("plan.pro.timerWindow"))
-                row("eye.slash", L("plan.table.hideScript"))
-                row("timer", L("plan.table.autoClose"))
-                row("rectangle.inset.topright.filled", L("plan.table.positionPad"))
-                row("waveform", L("plan.pro.shortcuts"))
-                row("rectangle.grid.1x2", L("plan.pro.widget"))
+                ForEach(PlanTier.pro.opened, id: \.icon) { row($0.icon, $0.title) }
             }
             // 이미 이 칸 이상이면 살 것이 없다. 구독을 평생으로 바꾸는 길은 설정에 있다.
             if purchases.tier < tier, hasAnyProduct(tier) {
@@ -628,5 +618,49 @@ struct PlanComparisonTable: View {
                 .multilineTextAlignment(.center)
                 .accessibilityLabel(Text(verbatim: "\(tier.shortTitle): \(text)"))
         }
+    }
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension PlanTier {
+    /// 이 칸에서 새로 열리는 것. 페이월과 회원 카드가 함께 읽는다.
+    var opened: [LeeoPlan.Feature] {
+        switch self {
+        case .free: []
+        case .plus: [
+            .init(icon: "infinity", title: L("plan.plus.unlimited")),
+            .init(icon: "eyedropper.halffull", title: L("plan.plus.chameleon")),
+            .init(icon: "slider.horizontal.3", title: L("plan.plus.presets")),
+            .init(icon: "music.note", title: L("plan.plus.music")),
+            .init(icon: "arrow.left.arrow.right", title: L("plan.plus.mirror")),
+        ]
+        case .pro: [
+            .init(icon: "iphone", title: L("plan.pro.remote")),
+            .init(icon: "macwindow.on.rectangle", title: L("plan.pro.timerWindow")),
+            .init(icon: "eye.slash", title: L("plan.table.hideScript")),
+            .init(icon: "timer", title: L("plan.table.autoClose")),
+            .init(icon: "rectangle.inset.topright.filled", title: L("plan.table.positionPad")),
+            .init(icon: "waveform", title: L("plan.pro.shortcuts")),
+            .init(icon: "rectangle.grid.1x2", title: L("plan.pro.widget")),
+        ]
+        }
+    }
+
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: shortTitle,
+                        features: Self.allCases.reversed().filter { $0 <= self }.flatMap(\.opened))
+    }
+}
+
+/// 회원 카드의 '요금제 보기'. 페이월은 닫기를 주인에게 맡기므로, 시트로 띄울 때는 여기서 닫는다.
+struct PlansSheet: View {
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        PaywallView(cause: nil) { dismiss() }
+            .frame(minWidth: 560, minHeight: 640)
     }
 }

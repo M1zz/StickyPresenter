@@ -159,20 +159,20 @@ private struct RestorePurchasesRow: View {
 /// 설정의 '내 회원 카드' 줄. 요금제를 구독하거나 산 사람에게만 선다.
 /// 설정 창에는 내비게이션이 없어 `LeeoMemberCardRow` 대신 시트로 연다(응원하기와 같다).
 private struct MemberCardRow: View {
-    @ObservedObject private var membership = LeeoMembership.shared
+    @ObservedObject private var purchases = Purchases.shared
     @State private var showCard = false
 
     var body: some View {
-        if membership.grade != nil {
+        if let plan = purchases.tier.plan {
             Button {
                 showCard = true
             } label: {
-                LabeledContent(membership.cardTitle, value: LeeoMemberCardText.entry)
+                LabeledContent(plan.name, value: LeeoMemberCardText.entry)
             }
             .buttonStyle(.plain)
             .sheet(isPresented: $showCard) {
                 NavigationStack {
-                    LeeoMemberCardView<StickyPresenterSpec>()
+                    LeeoMemberCardView<StickyPresenterSpec>(plan) { PlansSheet() }
                         .toolbar {
                             ToolbarItem(placement: .cancellationAction) {
                                 Button(L("Close")) { showCard = false }

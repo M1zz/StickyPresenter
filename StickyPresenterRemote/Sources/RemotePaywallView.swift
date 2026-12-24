@@ -28,7 +28,7 @@ struct RemotePaywallView: View {
                 VStack(spacing: 24) {
                     header
                     comparison
-                    plans
+                    if !pro.hasPro { plans }   // 회원 카드에서 다시 열었으면 더 팔 것이 없다
                     footer
                 }
                 .padding(20)
@@ -296,5 +296,15 @@ struct RemotePaywallView: View {
             }
             .font(.body)
         }
+    }
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension LeeoPlan {
+    static var remotePro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features: RemoteProFeature.allCases.map {
+            .init(icon: $0.systemImage, title: $0.title)
+        })
     }
 }

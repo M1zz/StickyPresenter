@@ -68,8 +68,10 @@ struct RemoteSettingsView: View {
         Section {
             if pro.hasPro {
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<RemoteSpec> {
+                LeeoPlanLink<RemoteSpec>(.remotePro) {
                     Label("Pro 사용 중", systemImage: "checkmark.seal.fill")
+                } plans: {
+                    RemotePaywallView()
                 }
                 if pro.subscription != nil {
                     Button(LeeoLadderText.manageSubscription) { showsManage = true }
