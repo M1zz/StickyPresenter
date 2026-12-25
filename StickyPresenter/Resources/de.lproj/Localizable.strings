@@ -41,7 +41,7 @@
 "alert.removeAll.confirm" = "Alle entfernen";
 
 /* ===== First-launch guide note ===== */
-"guide.note" = "👋 StickyPresenter – Kurzanleitung\n\n📌 Zum Verschieben ziehen\n🖱 Mauszeiger darüber: Bedienelemente\n🎨 Farbe · Deckkraft · Schriftgröße\n🔒 Sperre verhindert Änderungen\n\n⌘⌃N  Neue Haftnotiz\n⌘⌃T  Timer öffnen\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Alle Notizen einblenden\n⌘⌃H  Alle Notizen ausblenden\n\n💡 Eine Haftnotiz lässt sich auch direkt\n   in den Timer-Steuerelementen anlegen!";
+"guide.note" = "👋 StickyPresenter – Kurzanleitung\n\n📌 Zum Verschieben ziehen\n🖱 Mauszeiger darüber: Bedienelemente\n🎨 Farbe · Deckkraft · Schriftgröße\n🔒 Sperre verhindert Änderungen\n\n⌘⌃N  Neue Haftnotiz\n⌘⌃T  Timer öffnen\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Alle Notizen einblenden\n⌘⌃H  Alle Notizen ausblenden\n\n💡 Eine Haftnotiz lässt sich auch direkt\n   im Timer-Fenster anlegen!";
 
 /* ===== Teleprompter ===== */
 "teleprompter.placeholder" = "Füge hier dein Skript ein ...\n\nDer Teleprompter scrollt den Text automatisch durch.\n\nMit den Reglern stellst du Tempo und Schriftgröße ein.";
@@ -81,7 +81,7 @@
 "Close" = "Schließen";
 "timer.theme" = "Design: %@";
 "timer.widgetSize" = "Widget-Größe: %@ (%dpt)";
-"timer.restartAs" = "Diesen Timer als %@ neu starten";
+"timer.restartAs" = "Diesen Timer mit %@ neu starten";
 "timer.next.title" = "Nächster Timer";
 "timer.again" = "%@ erneut starten";
 "timer.next.dismiss" = "Auswahl schließen";
@@ -212,7 +212,7 @@
 "guide.welcome.3" = "Notizen werden beim Tippen auf diesem Mac gespeichert und erscheinen beim nächsten Mal an derselben Stelle.";
 "guide.welcome.4" = "Dieses Handbuch öffnest du jederzeit wieder über Menüleiste ▸ Hilfe ▸ Benutzerhandbuch.";
 "guide.notes.title" = "Haftnotizen";
-"guide.notes.summary" = "Hefte dein Skript oder deine Erinnerungen über deine Folien.";
+"guide.notes.summary" = "Hefte dein Skript oder deine Notizen über deine Folien.";
 "guide.notes.1" = "Ziehe an einer beliebigen Stelle der Notiz, um sie zu verschieben. Ziehe am Rand, um die Größe zu ändern.";
 "guide.notes.2" = "Fahre mit dem Zeiger über eine Notiz, um die Tasten für Farbe, Deckkraft und Schriftgröße einzublenden.";
 "guide.notes.3" = "Sperre eine Notiz, damit während der Präsentation nichts versehentlich geändert wird.";
@@ -243,7 +243,7 @@
 "guide.remote.2" = "Wähle in der App diesen Mac aus und gib den vierstelligen Code aus Menüleiste ▸ Fernbedienung ein.";
 "guide.remote.3" = "iPhone und Mac müssen im selben WLAN sein. Nach dem ersten Mal verbinden sie sich ohne Code.";
 "guide.remote.4" = "Mehrere Fernbedienungen können einen Mac steuern, sodass Vortragende und Bühnentechnik beide mitmachen können.";
-"guide.shortcuts.title" = "Tastenkurzbefehle";
+"guide.shortcuts.title" = "Tastaturkurzbefehle";
 "guide.shortcuts.summary" = "Sie funktionieren überall, auch wenn eine andere App im Vordergrund ist oder du präsentierst.";
 "guide.shortcuts.taken" = "Von anderer App belegt";
 "guide.shortcuts.note" = "Halte Befehl (⌘) und Control (⌃) gleichzeitig gedrückt. Ein als „Von anderer App belegt“ markierter Kurzbefehl funktioniert wieder, sobald diese App beendet ist.";
@@ -310,11 +310,11 @@
 "roadmap.feedback.reply.title" = "Antworten auf dein Feedback";
 "roadmap.feedback.reply.detail" = "Lies unsere Antworten auf dein Feedback direkt in der App.";
 "roadmap.sync.icloud.title" = "Notizen auf allen deinen Macs";
-"roadmap.sync.icloud.detail" = "Mach auf deinen anderen Macs mit iCloud bei denselben Notizen weiter.";
+"roadmap.sync.icloud.detail" = "Mit iCloud arbeitest du künftig auf deinen anderen Macs mit denselben Notizen weiter.";
 "roadmap.backup.title" = "Notizen exportieren und importieren";
-"roadmap.backup.detail" = "Sichere deine Notizen in einer Datei und lade sie auf einem anderen Mac wieder.";
+"roadmap.backup.detail" = "Deine Notizen sicherst du künftig in einer Datei und lädst sie auf einem anderen Mac wieder.";
 "roadmap.notifications.title" = "Timer-Hinweise";
-"roadmap.notifications.detail" = "Erhalte eine Mitteilung, wenn ein Timer abläuft – auch wenn du in einer anderen App bist.";
+"roadmap.notifications.detail" = "Künftig bekommst du eine Mitteilung, wenn ein Timer abläuft – auch wenn du in einer anderen App bist.";
 "roadmap.siri-ai.title" = "Einfach Siri fragen";
 "roadmap.siri-ai.detail" = "Siri findet deine Notizen und startet Timer sofort, auch wenn du den App-Namen nicht sagst.";
 
@@ -361,21 +361,21 @@
 "notes.import.failed.detail" = "Wähle eine Notizdatei, die aus StickyPresenter exportiert wurde.";
 "notes.import.nothing" = "Nichts Neues zu importieren – die Notizen dieser Datei sind schon auf dem Bildschirm.";
 "plan.buy.lifetime" = "Für immer kaufen";
-"plan.buy.monthly" = "Monatlich starten";
-"plan.buy.upgrade" = "Auf Pro für immer upgraden";
-"plan.buy.weekly" = "Wöchentlich starten";
-"plan.buy.yearly" = "Jährlich starten";
+"plan.buy.monthly" = "Monatsabo starten";
+"plan.buy.upgrade" = "Upgrade auf Pro für immer";
+"plan.buy.weekly" = "Wochenabo starten";
+"plan.buy.yearly" = "Jahresabo starten";
 "plan.current" = "Aktueller Tarif";
 "plan.free.tagline" = "Dein erster Vortrag von Anfang bis Ende mit dieser einen App – kostenlos.";
 "plan.later" = "Später";
-"plan.legal.subscription" = "Abos verlängern sich automatisch zum gleichen Preis, wenn sie nicht spätestens 24 Stunden vor Ablauf gekündigt werden, und werden über deinen Apple Account abgerechnet. Neue Jahresabonnenten erhalten eventuell ein günstigeres erstes Jahr, danach gilt der reguläre Preis. Verwalten oder kündigen kannst du in den Einstellungen deines App Store-Accounts. „Für immer“ ist ein einmaliger Kauf, kein Abo.";
+"plan.legal.subscription" = "Abos verlängern sich automatisch zum gleichen Preis, wenn sie nicht spätestens 24 Stunden vor Ablauf gekündigt werden, und werden über deinen Apple Account abgerechnet. Beim ersten Jahresabo ist das erste Jahr eventuell günstiger, danach gilt der reguläre Preis. Verwalten oder kündigen kannst du in den Einstellungen deines App Store-Accounts. „Für immer“ ist ein einmaliger Kauf, kein Abo.";
 "plan.loadFailed" = "Die Tarife konnten nicht geladen werden. Prüfe deine Internetverbindung und versuche es erneut.";
 "plan.loading" = "Tarife werden geladen …";
 "plan.plus.chameleon" = "Chamäleon-Design, das sich dem Bildschirm dahinter anpasst";
 "plan.plus.mirror" = "Gespiegelter Teleprompter für Prompter-Glas";
 "plan.plus.music" = "Hintergrundmusik in vier Stimmungen";
 "plan.plus.presets" = "Eigene Schnellvorgaben bearbeiten";
-"plan.plus.tagline" = "Notizen und Timer ohne Grenzen, auf deiner eigenen Bühne.";
+"plan.plus.tagline" = "Notizen und Timer ohne Grenzen, passend zu deiner Bühne.";
 "plan.plus.unlimited" = "Unbegrenzt Notizen und Timer";
 "plan.price.perMonth" = "%@ / Monat";
 "plan.price.perWeek" = "%@ / Woche";
@@ -389,7 +389,7 @@
 "plan.reason.chameleon.note" = "Der Timer übernimmt die Farben dahinter und fügt sich in jede Folie ein.";
 "plan.reason.chameleon.title" = "Das Chamäleon-Design gibt es mit Plus";
 "plan.reason.mirror.note" = "Dein Text ist auf dem Teleprompter-Glas richtig herum lesbar.";
-"plan.reason.mirror.title" = "Gespiegelter Teleprompter gibt es mit Plus";
+"plan.reason.mirror.title" = "Den gespiegelten Teleprompter gibt es mit Plus";
 "plan.reason.music.note" = "Wähle eine von vier Stimmungen und lass Musik zu deinem Timer laufen.";
 "plan.reason.music.title" = "Hintergrundmusik gibt es mit Plus";
 "plan.reason.notes.note" = "Mit Plus heftest du so viele Notizen an, wie du willst. Die Notizen auf dem Bildschirm bleiben, wie sie sind.";
@@ -405,14 +405,14 @@
 "plan.reason.timers.note" = "Mit Plus startest du so viele Timer, wie du willst. Laufende Timer laufen weiter.";
 "plan.reason.timers.title" = "Alle %d kostenlosen Timer sind belegt";
 "plan.reason.timerWindow.note" = "Zeig deinem Publikum die Restzeit über Zoom, Bildschirmfreigabe oder AirPlay.";
-"plan.reason.timerWindow.title" = "Timer-Fenster gibt es mit Pro";
+"plan.reason.timerWindow.title" = "Timer im eigenen Fenster gibt es mit Pro";
 "plan.reload" = "Erneut versuchen";
 "plan.restore" = "Käufe wiederherstellen";
 "settings.gift" = "Verschenken";
 "plan.restore.none" = "Für diesen Apple Account wurden keine Käufe gefunden.";
 "plan.settings.earlyUser" = "Du bist dabei, seit alles kostenlos war – Pro bleibt deshalb deins.";
 "plan.settings.seePlans" = "Tarife ansehen";
-"plan.showShortTerms" = "Wöchentlich und monatlich anzeigen";
+"plan.showShortTerms" = "Wochen- und Monatsabo anzeigen";
 "plan.subtitle" = "Gestalte deine Bühne und steuere sie, ohne den Mac zu berühren. Zahle jährlich oder einmal für immer.";
 "plan.table.chameleon" = "Chamäleon-Design";
 "plan.table.hotkeys" = "Tastaturkurzbefehle";
@@ -431,7 +431,7 @@
 "plan.table.themes" = "Designs System, Hell und Dunkel";
 "plan.table.timers" = "Countdown-Timer";
 "plan.table.timersFree" = "%d";
-"plan.table.timerWindow" = "Timer-Fenster (Bildschirmfreigabe, AirPlay)";
+"plan.table.timerWindow" = "Timer im eigenen Fenster (Bildschirmfreigabe, AirPlay)";
 "plan.table.title" = "Tarife im Vergleich";
 "plan.table.unlimited" = "Unbegrenzt";
 "plan.table.widget" = "Widget in der Mitteilungszentrale";
@@ -451,11 +451,11 @@
 "intent.addNote.description" = "Heftet eine Notiz mit deinem Text auf den Bildschirm, ohne die App nach vorn zu holen.";
 "intent.addNote.body" = "Text";
 "intent.addNote.prompt" = "Was soll auf der Notiz stehen?";
-"intent.addNote.done" = "Deine Notiz hängt auf dem Bildschirm.";
+"intent.addNote.done" = "Deine Notiz ist jetzt auf dem Bildschirm.";
 "intent.addNote.summary ${body}" = "Notiz hinzufügen: ${body}";
 "intent.addNote.short" = "Notiz hinzufügen";
-"plan.notes.dialog" = "Du hast die kostenlosen Notizen aufgebraucht. Sieh dir die Pläne auf deinem Mac an.";
-"intent.remaining.title" = "Verbleibende Zeit";
+"plan.notes.dialog" = "Du hast die kostenlosen Notizen aufgebraucht. Sieh dir die Tarife auf deinem Mac an.";
+"intent.remaining.title" = "Restzeit";
 "intent.remaining.description" = "Sagt dir, wie viel Zeit der laufende Timer noch hat, und gibt sie in Sekunden zurück.";
 "intent.remaining.running %@ %@" = "„%1$@“ läuft noch %2$@.";
 "intent.remaining.paused %@ %@" = "„%1$@“ ist pausiert, noch %2$@.";
@@ -482,5 +482,5 @@
 "timer.position.bottomLeft" = "Nach unten links verschieben";
 "timer.position.bottomRight" = "Nach unten rechts verschieben";
 "timer.position.hint" = "Klicke auf eine Stelle im kleinen Bildschirmbild, und der Timer springt dorthin.";
-"plan.table.positionPad" = "Timer über das Fenster verschieben";
-"plan.reason.positionPad.title" = "Timer über das Fenster verschieben gibt es mit Pro";
+"plan.table.positionPad" = "Timer vom Timer-Fenster aus verschieben";
+"plan.reason.positionPad.title" = "Timer vom Timer-Fenster aus verschieben gibt es mit Pro";

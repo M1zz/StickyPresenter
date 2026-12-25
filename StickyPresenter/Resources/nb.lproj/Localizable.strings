@@ -41,7 +41,7 @@
 "alert.removeAll.confirm" = "Fjern alle";
 
 /* ===== First-launch guide note ===== */
-"guide.note" = "👋 Veiledning for StickyPresenter\n\n📌 Dra for å flytte et notat\n🖱 Hold musepekeren over for å vise knappene\n🎨 Juster farge · gjennomsiktighet · skriftstørrelse\n🔒 Låseknappen hindrer redigering\n\n⌘⌃N  Nytt notat\n⌘⌃T  Åpne tidtakere\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Vis alle notater\n⌘⌃H  Skjul alle notater\n\n💡 Du kan også lage et notat\n   rett fra tidtakerens knapper!";
+"guide.note" = "👋 Veiledning for StickyPresenter\n\n📌 Dra for å flytte et notat\n🖱 Hold musepekeren over for å vise knappene\n🎨 Juster farge · opasitet · skriftstørrelse\n🔒 Låseknappen hindrer redigering\n\n⌘⌃N  Nytt notat\n⌘⌃T  Åpne tidtakere\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Vis alle notater\n⌘⌃H  Skjul alle notater\n\n💡 Du kan også lage et notat\n   rett fra tidtakervinduet!";
 
 /* ===== Teleprompter ===== */
 "teleprompter.placeholder" = "Lim inn manuset her ...\n\nTeleprompteren ruller teksten automatisk.\n\nBruk knappene til å justere hastighet og skriftstørrelse.";
@@ -66,11 +66,11 @@
 "New Sticky Note" = "Nytt notat";
 "Quick Start" = "Hurtigstart";
 "No timers" = "Ingen tidtakere";
-"Tap a preset or enter a time" = "Trykk på en forhåndsinnstilling eller skriv inn en tid";
+"Tap a preset or enter a time" = "Trykk på et hurtigvalg eller skriv inn en tid";
 "Show" = "Vis";
 "Hide" = "Skjul";
 "Show / hide widget" = "Vis/skjul widget";
-"Align" = "Juster";
+"Align" = "Still opp";
 "Align widget next to the panel" = "Plasser widgeten ved siden av panelet";
 "Window" = "Vindu";
 "Open in a window (screen share / AirPlay)" = "Åpne i et vindu (skjermdeling / AirPlay)";
@@ -81,15 +81,15 @@
 "Close" = "Lukk";
 "timer.theme" = "Tema: %@";
 "timer.widgetSize" = "Widget-størrelse: %@ (%d pt)";
-"timer.restartAs" = "Start denne tidtakeren på nytt som %@";
+"timer.restartAs" = "Start denne tidtakeren på nytt med %@";
 "timer.next.title" = "Neste tidtaker";
 "timer.again" = "Start %@ igjen";
-"timer.next.dismiss" = "Lukk valg";
+"timer.next.dismiss" = "Lukk valgene";
 
 /* ===== Theme names ===== */
 "theme.system" = "System";
-"theme.light" = "Lys";
-"theme.dark" = "Mørk";
+"theme.light" = "Lyst";
+"theme.dark" = "Mørkt";
 "theme.chameleon" = "Kameleon";
 
 /* ===== Pomodoro ===== */
@@ -120,8 +120,8 @@
 "mood.calm" = "Ro";
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Energi";
-"mood.focus.hint" = "Jevn instrumentalmusikk – til dypt arbeid og øving";
-"mood.calm.hint" = "Ambient og pianosolo – for å roe ned før et innlegg";
+"mood.focus.hint" = "Jevn instrumentalmusikk – til dyp konsentrasjon og øving";
+"mood.calm.hint" = "Ambient og pianosolo – for å roe ned før en presentasjon";
 "mood.jazz.hint" = "Kafé-jazz og bossa nova – for avslappede rom og samtaler";
 "mood.upbeat.hint" = "Lett pop og funk – til oppvarming og pauser";
 "Play music" = "Spill av musikk";
@@ -211,8 +211,8 @@
 "guide.welcome.2" = "Alt ligger i notatikonet i menylinjen. Det er ikke noe ikon i Dock.";
 "guide.welcome.3" = "Notater lagres på denne Macen mens du skriver, og kommer tilbake på samme sted neste gang.";
 "guide.welcome.4" = "Åpne denne veiledningen igjen når som helst fra menylinjen ▸ Hjelp ▸ Brukerveiledning.";
-"guide.notes.title" = "Lapper";
-"guide.notes.summary" = "Fest manuset eller påminnelsene dine oppå lysbildene.";
+"guide.notes.title" = "Notater";
+"guide.notes.summary" = "Fest manuset eller notatene dine oppå lysbildene.";
 "guide.notes.1" = "Dra hvor som helst på et notat for å flytte det. Dra i kanten for å endre størrelse.";
 "guide.notes.2" = "Hold musepekeren over et notat for å vise knappene for farge, opasitet og tekststørrelse.";
 "guide.notes.3" = "Lås et notat slik at ingenting endres ved et uhell mens du presenterer.";
@@ -221,20 +221,20 @@
 "guide.timers.title" = "Tidtakere";
 "guide.timers.summary" = "Hold oversikt over tiden med en liten widget i hjørnet.";
 "guide.timers.1" = "Skriv inn en tid i Tidtakere-vinduet og trykk Retur. Spørsmålstegnet ved siden av feltet viser formatene.";
-"guide.timers.2" = "Når det ikke finnes noen tidtakere, starter ett klikk på en Hurtigstart-knapp en. Bruk blyanten for å endre tidene.";
-"guide.timers.3" = "Vis/Skjul og Juster skjuler en widget eller stiller widgeter opp ved siden av Tidtakere-vinduet.";
+"guide.timers.2" = "Når du ikke har noen tidtakere, starter du en med ett klikk under Hurtigstart. Bruk blyanten for å endre tidene.";
+"guide.timers.3" = "Med Vis/Skjul viser eller skjuler du en widget, og med Still opp samler du widgetene pent ved siden av Tidtakere-vinduet.";
 "guide.timers.4" = "Vindu åpner tidtakeren som et vanlig vindu, slik at du kan dele bare det vinduet via skjermdeling eller AirPlay.";
-"guide.timers.5" = "Temaknappen bytter mellom lys, mørk og Kameleon, som tilpasser seg skjermen bak. Kameleon trenger tillatelse til skjermopptak.";
+"guide.timers.5" = "Temaknappen bytter mellom lyst, mørkt og Kameleon, som tilpasser seg skjermen bak. Kameleon trenger tillatelse til skjermopptak.";
 "guide.timers.6" = "Musikklinjen spiller bakgrunnsmusikk mens du forbereder deg. Du legger inn sporene selv i en mappe.";
 "guide.pomodoro.title" = "Pomodoro";
 "guide.pomodoro.summary" = "Veksle mellom fokus- og pauseøkter helt til du stopper.";
 "guide.pomodoro.1" = "Skriv fokus- og pausetid med skråstrek, som 25/5 eller 50m/10m, for å starte en pomodoro.";
-"guide.pomodoro.2" = "En ny lyd spilles ved hvert bytte, og widgeten blir rød ved fokus og grønn ved pause.";
+"guide.pomodoro.2" = "Fokus og pause har hvert sitt lydsignal når de starter, og widgeten blir rød ved fokus og grønn ved pause.";
 "guide.pomodoro.3" = "Trykk ⌘⌃B hvor som helst for å starte 25 minutters fokus med 5 minutters pauser.";
 "guide.teleprompter.title" = "Teleprompter";
 "guide.teleprompter.summary" = "Manuset ruller i jevnt tempo slik at du kan lese mens du ser inn i kameraet.";
 "guide.teleprompter.1" = "Kopier manuset og trykk ⌘⌃P for å åpne det i teleprompteren. Bruk blyanten for å redigere det der.";
-"guide.teleprompter.2" = "Trykk Spill av for å starte rullingen. Den stopper av seg selv på slutten av manuset.";
+"guide.teleprompter.2" = "Trykk Spill av for å starte rullingen. Teksten stopper av seg selv på slutten av manuset.";
 "guide.teleprompter.3" = "Speilvend snur teksten for teleprompter-utstyr med reflekterende glass.";
 "guide.teleprompter.4" = "Hastighet, tekststørrelse og speilvending huskes til neste gang.";
 "guide.remote.title" = "iPhone-fjernkontroll";
@@ -242,8 +242,8 @@
 "guide.remote.1" = "Hent Remote Controller for Sticky fra App Store på iPhone.";
 "guide.remote.2" = "Velg denne Macen i appen, og skriv inn den firesifrede koden fra menylinjen ▸ Fjernkontroll.";
 "guide.remote.3" = "iPhone og Mac må være på samme Wi‑Fi. Etter første gang kobler de seg til uten kode.";
-"guide.remote.4" = "Flere fjernkontroller kan styre én Mac, slik at både taleren og scenearbeideren kan bruke den.";
-"guide.shortcuts.title" = "Snarveier";
+"guide.remote.4" = "Flere fjernkontroller kan styre én Mac, slik at både den som presenterer og den sceneansvarlige kan bruke den.";
+"guide.shortcuts.title" = "Tastatursnarveier";
 "guide.shortcuts.summary" = "De virker overalt, selv når en annen app er foran eller du presenterer.";
 "guide.shortcuts.taken" = "Brukes av en annen app";
 "guide.shortcuts.note" = "Hold Kommando (⌘) og Control (⌃) inne samtidig. En snarvei merket «Brukes av en annen app» virker igjen når den appen avsluttes.";
@@ -256,10 +256,10 @@
 
 /* Onboarding (first launch) */
 "onboarding.window" = "Velkommen til StickyPresenter";
-"onboarding.menubar.title" = "StickyPresenter bor i menylinjen din";
+"onboarding.menubar.title" = "StickyPresenter ligger i menylinjen";
 "onboarding.menubar.body" = "Det er ikke noe ikon i Dock. Notater, tidtakere, teleprompter og innstillinger ligger i notatikonet øverst til høyre på skjermen.";
 "onboarding.menubar.icon" = "Se etter dette ikonet i menylinjen";
-"onboarding.hotkeys.title" = "Taster som virker under innlegget ditt";
+"onboarding.hotkeys.title" = "Tastatursnarveier under presentasjonen";
 "onboarding.hotkeys.body" = "Disse snarveiene virker selv når Keynote eller PowerPoint er i fullskjerm, uten at du forlater lysbildene.";
 "onboarding.launch.title" = "Klar før du presenterer";
 "onboarding.launch.body" = "Åpne StickyPresenter ved pålogging, så notater og tidtakere venter på deg når du går på scenen.";
@@ -292,20 +292,20 @@
 "intent.timers.short" = "Tidtakere";
 "entity.note.type" = "Notat";
 "intent.openNote.title" = "Åpne notat";
-"intent.openNote.description" = "Henter et av notatene på skjermen frem øverst.";
+"intent.openNote.description" = "Legger et av notatene på skjermen øverst.";
 "intent.openNote.note" = "Notat";
-"intent.openNote.note.description" = "Notatet som skal hentes frem";
+"intent.openNote.note.description" = "Notatet som skal legges øverst";
 
 /* ===== 앞으로 만들 기능 (원본: StickyPresenterRoadmap.swift) ===== */
 "roadmap.a11y.voiceover.title" = "Bedre støtte for VoiceOver";
 "roadmap.a11y.voiceover.detail" = "VoiceOver leser opp hvert notat og hver knapp i en fornuftig rekkefølge.";
 "roadmap.a11y.contrast.title" = "Farger som er lettere å se";
-"roadmap.a11y.contrast.detail" = "Notatfargene er fortsatt lette å skille, også med Øk kontrast eller fargeblindhet.";
+"roadmap.a11y.contrast.detail" = "Notatfargene er lette å skille fra hverandre, også med Øk kontrast på eller ved fargeblindhet.";
 "roadmap.a11y.motion.title" = "Redusert bevegelse";
 "roadmap.a11y.motion.detail" = "Når Reduser bevegelse er på, blir animasjonene roligere.";
 "roadmap.lang.more.title" = "Flere språk";
 "roadmap.lang.more.detail" = "Bruk appen på flere språk, ikke bare engelsk og koreansk.";
-"roadmap.whatsnew.title" = "Hva er nytt";
+"roadmap.whatsnew.title" = "Nyheter";
 "roadmap.whatsnew.detail" = "Etter en oppdatering ser du hva som er nytt første gang du åpner appen.";
 "roadmap.feedback.reply.title" = "Svar på tilbakemeldingen din";
 "roadmap.feedback.reply.detail" = "Les svarene våre på tilbakemeldingen din rett i appen.";
@@ -329,7 +329,7 @@
 "a11y.timer.remaining" = "%@ igjen";
 "a11y.timer.finished" = "Tiden er ute";
 "a11y.timer.almostUp" = "Nesten ferdig";
-"a11y.preset.field" = "Varighet for snarvalg";
+"a11y.preset.field" = "Varighet for hurtigvalg";
 "a11y.music.volume" = "Musikkvolum";
 "a11y.music.more" = "Flere musikkvalg";
 "a11y.input.start" = "Start";
@@ -338,17 +338,17 @@
 "a11y.input.theme" = "Tema";
 "a11y.input.size" = "Størrelse %@";
 "a11y.input.delete" = "Slett";
-"a11y.input.presets" = "Snarvalg";
+"a11y.input.presets" = "Hurtigvalg";
 "a11y.input.music" = "Musikk";
 "a11y.input.more" = "Mer";
 "a11y.input.color" = "Farge";
-"a11y.input.opacity" = "Gjennomsiktighet";
+"a11y.input.opacity" = "Opasitet";
 "a11y.input.smaller" = "Mindre";
 "a11y.input.larger" = "Større";
 "a11y.input.lock" = "Lås";
 "a11y.input.unlock" = "Lås opp";
 "a11y.input.rewind" = "Til start";
-"a11y.input.mirror" = "Speil";
+"a11y.input.mirror" = "Speilvend";
 "a11y.input.edit" = "Rediger";
 "a11y.input.preview" = "Forhåndsvis";
 "a11y.input.speed" = "Hastighet";
@@ -360,62 +360,62 @@
 "notes.import.failed" = "Kunne ikke importere notatene";
 "notes.import.failed.detail" = "Velg en notatfil som er eksportert fra StickyPresenter.";
 "notes.import.nothing" = "Ingenting nytt å importere – notatene i filen er allerede på skjermen.";
-"plan.buy.lifetime" = "Kjøp for alltid";
-"plan.buy.monthly" = "Start månedlig";
-"plan.buy.upgrade" = "Oppgrader til Pro for alltid";
-"plan.buy.weekly" = "Start ukentlig";
-"plan.buy.yearly" = "Start årlig";
+"plan.buy.lifetime" = "Kjøp livstidstilgang";
+"plan.buy.monthly" = "Start månedsabonnement";
+"plan.buy.upgrade" = "Oppgrader til Pro med livstidstilgang";
+"plan.buy.weekly" = "Start ukesabonnement";
+"plan.buy.yearly" = "Start årsabonnement";
 "plan.current" = "Nåværende abonnement";
 "plan.free.tagline" = "Din første presentasjon fra start til slutt med bare denne appen – gratis.";
 "plan.later" = "Ikke nå";
-"plan.legal.subscription" = "Abonnementer fornyes automatisk til samme pris med mindre de sies opp senest 24 timer før perioden er over, og belastes Apple-kontoen din. Nye årsabonnenter kan få et rabattert første år, som deretter fornyes til ordinær pris. Administrer eller si opp i innstillingene for App Store-kontoen din. «For alltid» er et engangskjøp, ikke et abonnement.";
+"plan.legal.subscription" = "Abonnementer fornyes automatisk til samme pris med mindre de sies opp senest 24 timer før perioden er over, og belastes Apple-kontoen din. Nye årsabonnenter kan få et rabattert første år, som deretter fornyes til ordinær pris. Administrer eller si opp i innstillingene for App Store-kontoen din. Livstidstilgang er et engangskjøp, ikke et abonnement.";
 "plan.loadFailed" = "Kunne ikke laste inn abonnementene. Sjekk internettforbindelsen og prøv igjen.";
 "plan.loading" = "Laster inn abonnementer …";
 "plan.plus.chameleon" = "Kameleon-tema som matcher skjermen bak";
 "plan.plus.mirror" = "Speilvendt teleprompter for prompterglass";
 "plan.plus.music" = "Bakgrunnsmusikk i fire stemninger";
 "plan.plus.presets" = "Rediger dine egne hurtigvalg";
-"plan.plus.tagline" = "Notater og tidtakere uten grenser, på en scene som er din.";
+"plan.plus.tagline" = "Notater og tidtakere uten grenser, tilpasset din scene.";
 "plan.plus.unlimited" = "Ubegrenset med notater og tidtakere";
 "plan.price.perMonth" = "%@ / måned";
 "plan.price.perWeek" = "%@ / uke";
 "plan.privacy" = "Personvernerklæring";
 "plan.pro.everythingInPlus" = "Alt i Plus";
 "plan.pro.remote" = "iPhone-fjernkontroll med alle kontroller";
-"plan.pro.shortcuts" = "Start tidtakere, Pomodoro og notater med Snarveier og Siri";
-"plan.pro.tagline" = "Styr presentasjonen uten å legge en hånd på Macen.";
+"plan.pro.shortcuts" = "Start tidtakere, pomodoro og notater med Snarveier og Siri";
+"plan.pro.tagline" = "Styr presentasjonen uten å røre Macen.";
 "plan.pro.timerWindow" = "Tidtaker i eget vindu for skjermdeling og AirPlay";
-"plan.pro.widget" = "Widget i varslingssenteret";
-"plan.reason.chameleon.note" = "Tidtakeren tar fargene bak seg og glir inn i hvert lysbilde.";
+"plan.pro.widget" = "Widget i Varslingssenter";
+"plan.reason.chameleon.note" = "Tidtakeren tilpasser seg fargene bak, så den ikke skiller seg ut på noe lysbilde.";
 "plan.reason.chameleon.title" = "Kameleon-temaet følger med Plus";
 "plan.reason.mirror.note" = "Manuset leses riktig vei på teleprompterglasset.";
 "plan.reason.mirror.title" = "Speilvendt teleprompter følger med Plus";
 "plan.reason.music.note" = "Velg én av fire stemninger, og la musikken spille sammen med tidtakeren.";
 "plan.reason.music.title" = "Bakgrunnsmusikk følger med Plus";
 "plan.reason.notes.note" = "Med Plus legger du til så mange notater du vil. Notatene på skjermen blir værende som de er.";
-"plan.reason.notes.title" = "Du bruker alle %d gratis notater";
+"plan.reason.notes.title" = "Du bruker alle de %d gratis notatene";
 "plan.reason.presets.note" = "Gjør presentasjonslengdene du bruker mest, til knapper som starter med ett klikk.";
 "plan.reason.presets.title" = "Redigering av hurtigvalg følger med Plus";
-"plan.reason.remote.note" = "Med Pro uten grense: styr tidtakeren fra talerstolen uten å gå tilbake til Macen.";
+"plan.reason.remote.note" = "Pro har ingen grense – styr tidtakeren fra talerstolen uten å gå tilbake til Macen.";
 "plan.reason.remote.title" = "Du har styrt %d presentasjoner fra iPhone";
-"plan.reason.shortcuts.note" = "Start en tidtaker, en Pomodoro eller et notat med én setning eller én snarvei.";
+"plan.reason.shortcuts.note" = "Start en tidtaker, en pomodoro eller et notat med én setning eller én snarvei.";
 "plan.reason.shortcuts.title" = "Snarveier og Siri følger med Pro";
 "plan.reason.talks.note" = "Med Plus viser du så mange notater og tidtakere du vil, og tilpasser scenen til presentasjonen din.";
 "plan.reason.talks.title" = "Du har holdt tiden i %d presentasjoner";
 "plan.reason.timers.note" = "Med Plus starter du så mange tidtakere du vil. Tidtakere som går, fortsetter.";
-"plan.reason.timers.title" = "Du bruker alle %d gratis tidtakere";
+"plan.reason.timers.title" = "Du bruker alle de %d gratis tidtakerne";
 "plan.reason.timerWindow.note" = "Vis publikum gjenstående tid via Zoom, skjermdeling eller AirPlay.";
-"plan.reason.timerWindow.title" = "Tidtakervindu følger med Pro";
+"plan.reason.timerWindow.title" = "Tidtaker i eget vindu følger med Pro";
 "plan.reload" = "Prøv igjen";
 "plan.restore" = "Gjenopprett kjøp";
 "settings.gift" = "Send en gave";
 "plan.restore.none" = "Fant ingen kjøp for denne Apple-kontoen.";
 "plan.settings.earlyUser" = "Du har vært med siden alt var gratis, så Pro får du beholde.";
 "plan.settings.seePlans" = "Se abonnementer";
-"plan.showShortTerms" = "Vis ukentlig og månedlig";
+"plan.showShortTerms" = "Vis også uke- og månedsabonnement";
 "plan.subtitle" = "Gjør scenen til din, og styr den uten å røre Macen. Betal årlig eller én gang for alltid.";
 "plan.table.chameleon" = "Kameleon-tema";
-"plan.table.hotkeys" = "Hurtigtaster";
+"plan.table.hotkeys" = "Tastatursnarveier";
 "plan.table.included" = "Inkludert";
 "plan.table.mirror" = "Speilvendt teleprompter";
 "plan.table.music" = "Bakgrunnsmusikk";
@@ -431,20 +431,20 @@
 "plan.table.themes" = "Temaene System, Lyst og Mørkt";
 "plan.table.timers" = "Nedtellingstidtakere";
 "plan.table.timersFree" = "%d";
-"plan.table.timerWindow" = "Tidtakervindu (skjermdeling, AirPlay)";
+"plan.table.timerWindow" = "Tidtaker i eget vindu (skjermdeling, AirPlay)";
 "plan.table.title" = "Sammenlign";
 "plan.table.unlimited" = "Ubegrenset";
-"plan.table.widget" = "Widget i varslingssenteret";
+"plan.table.widget" = "Widget i Varslingssenter";
 "plan.term.monthly" = "Månedlig";
 "plan.term.weekly" = "Ukentlig";
 "plan.terms" = "Bruksvilkår";
 "plan.tier.free" = "Gratis";
-"remote.problem.trialEnded" = "Alle %d gratis presentasjoner med iPhone-fjernkontrollen er brukt – Fortsett med Pro …";
+"remote.problem.trialEnded" = "Alle de %d gratis presentasjonene med iPhone-fjernkontrollen er brukt – Fortsett med Pro …";
 "remote.trial.left" = "Gratis presentasjoner med iPhone-fjernkontrollen igjen: %d – Se Pro …";
 "settings.exportNotes" = "Eksporter notater …";
 "settings.importNotes" = "Importer notater …";
 "settings.notes" = "Notater";
-"plan.shortcuts.dialog" = "Start fra Snarveier og Siri følger med StickyPresenter Pro. Ta en titt på Macen.";
+"plan.shortcuts.dialog" = "Å starte fra Snarveier og Siri følger med StickyPresenter Pro. Ta en titt på Macen.";
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
 "intent.addNote.title" = "Legg til notat";
@@ -455,7 +455,7 @@
 "intent.addNote.summary ${body}" = "Legg til notat: ${body}";
 "intent.addNote.short" = "Legg til notat";
 "plan.notes.dialog" = "Du har nådd grensen for gratis notater. Se abonnementene på Macen.";
-"intent.remaining.title" = "Gjenværende tid";
+"intent.remaining.title" = "Gjenstående tid";
 "intent.remaining.description" = "Forteller hvor mye tid den aktive tidtakeren har igjen, og returnerer det i sekunder.";
 "intent.remaining.running %@ %@" = "Det er %2$@ igjen på «%1$@».";
 "intent.remaining.paused %@ %@" = "«%1$@» er satt på pause med %2$@ igjen.";
@@ -463,14 +463,14 @@
 "intent.remaining.short" = "Tid igjen";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "Tiden på deltakernes telefoner";
-"timer.share.help" = "Skann QR-koden for å se gjenstående tid i stort format på en telefon. Hvis du pauser eller endrer tiden, vis den igjen.";
+"timer.share.title" = "Vis tiden på deltakernes telefoner";
+"timer.share.help" = "Skann QR-koden for å se gjenstående tid i stort format på en telefon. Hvis du pauser eller endrer tiden, må du vise koden på nytt.";
 "timer.share.copy" = "Kopier lenke";
-"roadmap.invite.clip.title" = "Tiden på deltakernes telefoner";
+"roadmap.invite.clip.title" = "Vis tiden på deltakernes telefoner";
 "roadmap.invite.clip.detail" = "Deltakerne åpner en lenke eller QR-kode og ser gjenstående tid i stort format uten appen.";
 "plan.table.hideScript" = "Skjul notater og manus ved skjermdeling";
-"plan.reason.hideScript.title" = "Skjulte notater og manus følger med Pro";
-"plan.reason.hideScript.note" = "Du ser dem fortsatt på skjermen din. Det gjør ikke de andre.";
+"plan.reason.hideScript.title" = "Skjuling av notater og manus følger med Pro";
+"plan.reason.hideScript.note" = "Du ser dem fortsatt på skjermen din, men de du deler med, ser dem ikke.";
 "teleprompter.hide" = "Skjuler notater og manus når du deler eller tar opp skjermen. Møteapper kan være ulike, så sjekk én gang før du starter.";
 "plan.table.autoClose" = "Lukk ferdige tidtakere etter 10 sekunder";
 "plan.reason.autoClose.title" = "Automatisk lukking av tidtakere følger med Pro";

@@ -47,9 +47,9 @@
 "teleprompter.placeholder" = "ここに原稿を貼り付けてください...\n\nテキストは自動でスクロールします。\n\nスピードや文字サイズはコントロールで調整できます。";
 "📺 TELEPROMPTER" = "📺 プロンプター";
 "Preview mode" = "プレビューモード";
-"Edit text" = "テキストを編集";
-"Mirror text (for teleprompter glass)" = "テキストを反転 (プロンプター用ガラス向け)";
-"Font" = "フォント";
+"Edit text" = "原稿を編集";
+"Mirror text (for teleprompter glass)" = "左右反転 (プロンプター用ガラス向け)";
+"Font" = "文字サイズ";
 
 /* ===== Sticky note ===== */
 "Lock editing" = "編集をロック";
@@ -112,7 +112,7 @@
 "No readable preset — buttons stay hidden" = "読み取れるプリセットがありません — ボタンは表示されません";
 "Remove preset" = "プリセットを削除";
 "Keep at least one preset" = "プリセットは1つ以上残してください";
-"preset.restore" = "%@を元に戻す";
+"preset.restore" = "%@に戻す";
 "preset.max" = "プリセットは最大%d個です";
 
 /* ===== Music ===== */
@@ -126,15 +126,15 @@
 "mood.upbeat.hint" = "軽快なポップとファンク — ウォームアップや休憩に";
 "Play music" = "音楽を再生";
 "Pause music" = "音楽を一時停止";
-"Next Track" = "次のトラック";
+"Next Track" = "次の曲";
 "Play With Timer" = "タイマーと連動して再生";
 "Refresh" = "更新";
-"music.empty" = "トラックがありません — %@フォルダにオーディオを追加してください";
+"music.empty" = "曲がありません — %@フォルダにオーディオを追加してください";
 "music.openFolder" = "%@フォルダを開く";
 "music.credits" = "音楽のクレジット";
 "music.count.one" = "%1$d曲 · %2$@";
 "music.count.other" = "%1$d曲 · %2$@";
-"music.chip.none" = " (トラックなし)";
+"music.chip.none" = " (曲なし)";
 "music.chip.one" = " · %d曲";
 "music.chip.other" = " · %d曲";
 
@@ -212,11 +212,11 @@
 "guide.welcome.3" = "付箋は入力するたびにこのMacへ保存され、次回も同じ場所に表示されます。";
 "guide.welcome.4" = "このガイドは、メニューバー ▸ ヘルプ ▸ ユーザガイドからいつでも開けます。";
 "guide.notes.title" = "付箋";
-"guide.notes.summary" = "原稿やリマインダーをスライドの上に貼っておけます。";
+"guide.notes.summary" = "原稿やメモをスライドの上に貼っておけます。";
 "guide.notes.1" = "付箋の上でドラッグすると移動します。端をドラッグするとサイズを変更できます。";
 "guide.notes.2" = "付箋にカーソルを重ねると、色・不透明度・文字サイズのボタンが表示されます。";
 "guide.notes.3" = "付箋をロックしておけば、発表中に誤って変更してしまう心配がありません。";
-"guide.notes.4" = "うっかり閉じてしまっても、メニューの「閉じた付箋を開く」で直近20件まで元に戻せます。";
+"guide.notes.4" = "うっかり閉じてしまっても、メニューの「閉じた付箋を開く」で直近20枚まで元に戻せます。";
 "guide.notes.5" = "原稿をコピーして⌘⌃Vを押すと、新しい付箋になります。";
 "guide.timers.title" = "タイマー";
 "guide.timers.summary" = "画面の隅の小さなウィジェットで、残り時間をいつでも確認できます。";
@@ -270,7 +270,7 @@
 "onboarding.page" = "%d / %d ページ";
 
 /* Tips */
-"tip.pomodoro.title" = "ポモドーロはひと言で開始";
+"tip.pomodoro.title" = "ポモドーロは1行で始められます";
 "tip.pomodoro.message" = "25/5 と入力すると、25分の集中と5分の休憩が、止めるまで繰り返されます。";
 "tip.pomodoro.try" = "25/5 を試す";
 
@@ -286,7 +286,7 @@
 "intent.pomodoro.short" = "ポモドーロ";
 "intent.note.title" = "新しい付箋";
 "intent.note.description" = "画面に新しい付箋を追加します。";
-"intent.note.short" = "新規付箋";
+"intent.note.short" = "新しい付箋";
 "intent.timers.title" = "タイマーを表示";
 "intent.timers.description" = "タイマーパネルを開きます。";
 "intent.timers.short" = "タイマー";
@@ -348,7 +348,7 @@
 "a11y.input.lock" = "ロック";
 "a11y.input.unlock" = "ロック解除";
 "a11y.input.rewind" = "最初へ";
-"a11y.input.mirror" = "ミラー";
+"a11y.input.mirror" = "反転";
 "a11y.input.edit" = "編集";
 "a11y.input.preview" = "プレビュー";
 "a11y.input.speed" = "速度";
@@ -368,7 +368,7 @@
 "plan.current" = "現在のプラン";
 "plan.free.tagline" = "最初の発表を最初から最後までこのアプリひとつで、無料で。";
 "plan.later" = "あとで";
-"plan.legal.subscription" = "サブスクリプションは、期間終了の24時間前までに解約しない限り同じ料金で自動更新され、Appleアカウントに請求されます。年額プランを初めて始める場合、最初の1年は割引価格になることがあり、その後は通常価格で更新されます。管理と解約はApp Storeのアカウント設定から行えます。買い切りはサブスクリプションではなく、1回限りの支払いです。";
+"plan.legal.subscription" = "サブスクリプションは、期間終了の24時間前までに解約しない限り同じ料金で自動更新され、Apple Accountに請求されます。年額プランを初めて始める場合、最初の1年は割引価格になることがあり、その後は通常価格で更新されます。管理と解約はApp Storeのアカウント設定から行えます。買い切りはサブスクリプションではなく、1回限りの支払いです。";
 "plan.loadFailed" = "プランを読み込めませんでした。インターネット接続を確認して、もう一度お試しください。";
 "plan.loading" = "プランを読み込み中…";
 "plan.plus.chameleon" = "カメレオンテーマ（背後の画面の色に合わせて変化）";
@@ -409,7 +409,7 @@
 "plan.reload" = "再読み込み";
 "plan.restore" = "購入を復元";
 "settings.gift" = "ギフトを贈る";
-"plan.restore.none" = "このAppleアカウントでの購入は見つかりませんでした。";
+"plan.restore.none" = "このApple Accountでの購入は見つかりませんでした。";
 "plan.settings.earlyUser" = "すべて無料だった頃から使ってくださっているので、Proをそのままお使いいただけます。";
 "plan.settings.seePlans" = "プランを見る";
 "plan.showShortTerms" = "週額・月額も見る";
@@ -447,14 +447,14 @@
 "plan.shortcuts.dialog" = "ショートカット・Siriからの開始はStickyPresenter Proで使えます。Macの画面をご確認ください。";
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
-"intent.addNote.title" = "ノートを追加";
+"intent.addNote.title" = "付箋を追加";
 "intent.addNote.description" = "受け取ったテキストで画面に付箋を貼ります。アプリは前面に出ないので発表画面を隠しません。";
 "intent.addNote.body" = "内容";
-"intent.addNote.prompt" = "ノートに何と書きますか？";
-"intent.addNote.done" = "ノートを貼りました。";
-"intent.addNote.summary ${body}" = "ノートを追加：${body}";
-"intent.addNote.short" = "ノートを追加";
-"plan.notes.dialog" = "無料で貼れるノートの上限に達しました。Mac の画面でプランをご確認ください。";
+"intent.addNote.prompt" = "付箋に何と書きますか？";
+"intent.addNote.done" = "付箋を貼りました。";
+"intent.addNote.summary ${body}" = "付箋を追加：${body}";
+"intent.addNote.short" = "付箋を追加";
+"plan.notes.dialog" = "無料で貼れる付箋の上限に達しました。Macの画面でプランをご確認ください。";
 "intent.remaining.title" = "残り時間";
 "intent.remaining.description" = "動いているタイマーの残り時間を伝え、秒数で返します。";
 "intent.remaining.running %@ %@" = "「%1$@」はあと%2$@です。";

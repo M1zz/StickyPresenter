@@ -1,7 +1,7 @@
 /* Apple Watch 화면 문구. 키는 한국어 원문(코드의 문자열 그대로). */
 
 "iPhone에서 리모컨을 열어 두면 손목으로 조종할 수 있어요" = "Abra o controle no iPhone para comandar pelo pulso";
-"Mac에 닿지 않았어요" = "Não deu para chegar ao Mac";
+"Mac에 닿지 않았어요" = "Não foi possível se conectar ao Mac";
 "5분 남았어요" = "Faltam 5 minutos";
 "1분 남았어요" = "Falta 1 minuto";
 "시간이 다 됐어요" = "O tempo acabou";
@@ -21,11 +21,11 @@
 "일시정지했어요" = "Timer pausado";
 "시작했어요" = "Timer iniciado";
 "시작·일시정지" = "Iniciar/Pausar";
-"iPhone 리모컨에서 Pro를 열면 손목에서 남은 시간을 볼 수 있어요" = "Assine o Pro no controle do iPhone para ver o tempo restante no pulso";
+"iPhone 리모컨에서 Pro를 열면 손목에서 남은 시간을 볼 수 있어요" = "Desbloqueie o Pro no controle do iPhone para ver o tempo restante no pulso";
 
 /* Siri · 단축어: 남은 시간 */
 "남은 시간" = "Tempo restante";
 "발표 타이머의 남은 시간을 알려 주고 초로 돌려줍니다." = "Informa quanto falta no timer da apresentação e retorna em segundos.";
 "돌고 있는 타이머가 없어요" = "Nenhum timer em andamento.";
-"%@ 남았어요" = "Faltam %@";
-"멈춰 있어요. %@ 남았어요" = "Pausado, faltam %@";
+"%@ 남았어요" = "Tempo restante: %@";
+"멈춰 있어요. %@ 남았어요" = "Pausado. Tempo restante: %@";

@@ -41,7 +41,7 @@
 "alert.removeAll.confirm" = "Odstranit vše";
 
 /* ===== First-launch guide note ===== */
-"guide.note" = "👋 Průvodce StickyPresenter\n\n📌 Poznámku přesunete tažením\n🖱 Najetím myši zobrazíte ovládací prvky\n🎨 Nastavte barvu · průhlednost · velikost písma\n🔒 Tlačítko zámku brání úpravám\n\n⌘⌃N  Nová poznámka\n⌘⌃T  Otevřít časovače\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Zobrazit všechny poznámky\n⌘⌃H  Skrýt všechny poznámky\n\n💡 Poznámku můžete vytvořit i\n   přímo z ovládání časovače!";
+"guide.note" = "👋 Průvodce StickyPresenter\n\n📌 Poznámku přesunete tažením\n🖱 Najetím myši zobrazíte ovládací prvky\n🎨 Nastavte barvu · krytí · velikost písma\n🔒 Tlačítko zámku brání úpravám\n\n⌘⌃N  Nová poznámka\n⌘⌃T  Otevřít časovače\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Zobrazit všechny poznámky\n⌘⌃H  Skrýt všechny poznámky\n\n💡 Poznámku můžete vytvořit i\n   přímo z ovládání časovače!";
 
 /* ===== Teleprompter ===== */
 "teleprompter.placeholder" = "Vložte sem svůj text...\n\nTeleprompter text posouvá automaticky.\n\nOvládacími prvky nastavíte rychlost a velikost písma.";
@@ -56,7 +56,7 @@
 "Unlock editing" = "Odemknout úpravy";
 "Empty note" = "Prázdná poznámka";
 "note.charCount" = "Znaků: %d";
-"note.opacity" = "Průhlednost: %d %%";
+"note.opacity" = "Krytí: %d %%";
 
 /* ===== Timer window titles ===== */
 "window.timer" = "Časovač";
@@ -66,7 +66,7 @@
 "New Sticky Note" = "Nová poznámka";
 "Quick Start" = "Rychlý start";
 "No timers" = "Žádné časovače";
-"Tap a preset or enter a time" = "Klepněte na předvolbu nebo zadejte čas";
+"Tap a preset or enter a time" = "Klikněte na předvolbu nebo zadejte čas";
 "Show" = "Zobrazit";
 "Hide" = "Skrýt";
 "Show / hide widget" = "Zobrazit nebo skrýt widget";
@@ -81,7 +81,7 @@
 "Close" = "Zavřít";
 "timer.theme" = "Motiv: %@";
 "timer.widgetSize" = "Velikost widgetu: %@ (%d b.)";
-"timer.restartAs" = "Spustit tento časovač znovu jako %@";
+"timer.restartAs" = "Spustit tento časovač znovu na %@";
 "timer.next.title" = "Další časovač";
 "timer.again" = "Znovu spustit %@";
 "timer.next.dismiss" = "Zavřít možnosti";
@@ -133,7 +133,7 @@
 "music.openFolder" = "Otevřít složku %@";
 "music.credits" = "Autoři hudby";
 "music.count.one" = "%1$d skladba · %2$@";
-"music.count.other" = "%1$d skladeb · %2$@";
+"music.count.other" = "Skladby: %1$d · %2$@";
 "music.chip.none" = " (žádné skladby)";
 "music.chip.one" = " · %d skladba";
 "music.chip.other" = " · skladeb: %d";
@@ -159,7 +159,7 @@
 "settings.general" = "Obecné";
 "settings.launchAtLogin" = "Otevřít při přihlášení";
 "settings.launchAtLogin.failed" = "Položku přihlášení se nepodařilo změnit: %@";
-"settings.launchAtLogin.approval" = "Povolte StickyPresenter v Nastavení systému ▸ Obecné ▸ Položky přihlášení.";
+"settings.launchAtLogin.approval" = "Povolte StickyPresenter v Nastavení systému ▸ Obecné ▸ Aktivace položek a rozšíření při přihlášení.";
 "settings.defaultColor" = "Barva nových poznámek";
 "settings.help" = "Nápověda";
 "settings.showGuide" = "Otevřít uživatelskou příručku";
@@ -176,7 +176,7 @@
 "note.close" = "Zavřít poznámku";
 "note.close.help" = "Zavřít poznámku (vrátíte ji příkazem „Znovu otevřít zavřenou poznámku“ v nabídce)";
 "note.color.help" = "Změnit barvu poznámky";
-"note.opacity.help" = "Nastavit průhlednost";
+"note.opacity.help" = "Nastavit krytí";
 "note.fontSmaller" = "Menší text";
 "note.fontLarger" = "Větší text";
 "teleprompter.close" = "Zavřít teleprompter";
@@ -193,7 +193,7 @@
 "timer.inputHelp.seconds" = "Sekundy (45 s)";
 "timer.inputHelp.pomodoro" = "Cyklus pomodoro soustředění/pauzy";
 "timer.inputHelp.footer" = "Kliknutím na příklad ho vyplníte. Časovač může trvat až 99:59:59.";
-"chameleon.permission.title" = "Chameleon potřebuje oprávnění k nahrávání obrazovky";
+"chameleon.permission.title" = "Chameleon potřebuje oprávnění k záznamu obrazovky";
 "chameleon.permission.message" = "Chameleon jednou za sekundu zjistí barvu obrazovky přímo za časovačem a přizpůsobí jí pozadí. Obraz slouží jen k určení barvy, nikam se neukládá ani neodesílá.\n\nPokud budete pokračovat, macOS požádá o oprávnění. Pokud jste ho dříve odmítli, zapněte StickyPresenter v Nastavení systému.";
 "chameleon.permission.continue" = "Pokračovat";
 "chameleon.permission.openSettings" = "Otevřít Nastavení systému";
@@ -206,15 +206,15 @@
 "hotkey.showNotes" = "Zobrazit všechny poznámky";
 "hotkey.hideNotes" = "Skrýt všechny poznámky";
 "guide.welcome.title" = "Začínáme";
-"guide.welcome.summary" = "StickyPresenter nabízí poznámky, časovače a teleprompter, které se vznášejí nad Keynote, i na celou obrazovku.";
-"guide.welcome.1" = "Všechna okna se vznášejí nad snímky na celou obrazovku a neberou fokus vaší prezentační aplikaci.";
+"guide.welcome.summary" = "StickyPresenter nabízí poznámky, časovače a teleprompter, které se vznášejí nad Keynote, i když běží na celou obrazovku.";
+"guide.welcome.1" = "Všechna okna se vznášejí nad snímky na celou obrazovku a vaše prezentační aplikace přitom zůstává aktivní.";
 "guide.welcome.2" = "Vše najdete v ikoně poznámky v řádku nabídek. V Docku žádná ikona není.";
 "guide.welcome.3" = "Poznámky se při psaní ukládají v tomto Macu a příště se objeví na stejném místě.";
 "guide.welcome.4" = "Tuto příručku znovu otevřete kdykoli z řádku nabídek ▸ Nápověda ▸ Uživatelská příručka.";
-"guide.notes.title" = "Lepicí poznámky";
-"guide.notes.summary" = "Připněte si text vystoupení nebo připomínky nad snímky.";
+"guide.notes.title" = "Poznámky";
+"guide.notes.summary" = "Připněte si nad snímky text vystoupení nebo poznámky.";
 "guide.notes.1" = "Poznámku přesunete tažením za libovolné místo. Tažením za okraj změníte její velikost.";
-"guide.notes.2" = "Najetím na poznámku zobrazíte tlačítka pro barvu, průhlednost a velikost textu.";
+"guide.notes.2" = "Najetím na poznámku zobrazíte tlačítka pro barvu, krytí a velikost textu.";
 "guide.notes.3" = "Poznámku zamkněte, aby se při prezentaci nic nezměnilo omylem.";
 "guide.notes.4" = "Zavřeli jste poznámku omylem? Příkaz „Znovu otevřít zavřenou poznámku“ v nabídce vrátí posledních 20.";
 "guide.notes.5" = "Zkopírujte svůj text a stisknutím ⌘⌃V z něj vytvořte novou poznámku.";
@@ -222,9 +222,9 @@
 "guide.timers.summary" = "Hlídejte čas pomocí malého widgetu v rohu obrazovky.";
 "guide.timers.1" = "V okně Časovače zadejte čas a stiskněte Return. Otazník vedle pole vypíše formáty.";
 "guide.timers.2" = "Když žádný časovač není, stačí jedno kliknutí na tlačítko Rychlý start. Tužkou tyto časy změníte.";
-"guide.timers.3" = "„Zobrazit/Skrýt“ a „Zarovnat“ widget schovají nebo seřadí widgety vedle okna Časovače.";
+"guide.timers.3" = "Tlačítky „Zobrazit“, „Skrýt“ a „Zarovnat“ widgety schováte nebo je seřadíte vedle okna Časovače.";
 "guide.timers.4" = "„Okno“ otevře časovač jako běžné okno, takže při sdílení obrazovky nebo přes AirPlay můžete sdílet jen ho.";
-"guide.timers.5" = "Tlačítko motivu přepíná mezi světlým, tmavým a Chameleonem, který se přizpůsobí obrazovce za ním. Chameleon potřebuje oprávnění k nahrávání obrazovky.";
+"guide.timers.5" = "Tlačítko motivu přepíná mezi světlým, tmavým a Chameleonem, který se přizpůsobí obrazovce za ním. Chameleon potřebuje oprávnění k záznamu obrazovky.";
 "guide.timers.6" = "Hudební lišta přehrává hudbu na pozadí, zatímco se připravujete. Skladby si přidáte sami do složky.";
 "guide.pomodoro.title" = "Pomodoro";
 "guide.pomodoro.summary" = "Střídejte fáze soustředění a pauzy, dokud neskončíte.";
@@ -242,8 +242,8 @@
 "guide.remote.1" = "Stáhněte si Remote Controller for Sticky z App Storu v iPhonu.";
 "guide.remote.2" = "V aplikaci vyberte tento Mac a zadejte čtyřmístný kód z řádku nabídek ▸ Dálkové ovládání.";
 "guide.remote.3" = "iPhone a Mac musí být ve stejné Wi‑Fi. Po prvním spárování se připojí bez kódu.";
-"guide.remote.4" = "Jeden Mac může ovládat několik dálkových ovládání, takže ho může používat řečník i technik na pódiu.";
-"guide.shortcuts.title" = "Zkratky";
+"guide.remote.4" = "K jednomu Macu se může připojit několik dálkových ovládání, takže ho může řídit řečník i technik na pódiu.";
+"guide.shortcuts.title" = "Klávesové zkratky";
 "guide.shortcuts.summary" = "Fungují všude, i když je vpředu jiná aplikace nebo právě prezentujete.";
 "guide.shortcuts.taken" = "Používá jiná aplikace";
 "guide.shortcuts.note" = "Podržte zároveň Command (⌘) a Control (⌃). Zkratka s označením „Používá jiná aplikace“ začne znovu fungovat po ukončení této aplikace.";
@@ -255,12 +255,12 @@
 "remote.unavailable" = "Dálkové ovládání z iPhonu je dočasně nedostupné";
 
 /* Onboarding (first launch) */
-"onboarding.window" = "Vítejte v StickyPresenter";
-"onboarding.menubar.title" = "StickyPresenter žije v řádku nabídek";
+"onboarding.window" = "Vítejte ve StickyPresenteru";
+"onboarding.menubar.title" = "StickyPresenter najdete v řádku nabídek";
 "onboarding.menubar.body" = "V Docku žádná ikona není. Poznámky, časovače, teleprompter i nastavení najdete v ikoně poznámky vpravo nahoře na obrazovce.";
 "onboarding.menubar.icon" = "Hledejte tuto ikonu v řádku nabídek";
 "onboarding.hotkeys.title" = "Klávesy, které fungují během vystoupení";
-"onboarding.hotkeys.body" = "Tyto zkratky fungují i při Keynote nebo PowerPointu na celou obrazovku, aniž byste museli opustit snímky.";
+"onboarding.hotkeys.body" = "Tyto zkratky fungují, i když je Keynote nebo PowerPoint na celou obrazovku, aniž byste museli opustit snímky.";
 "onboarding.launch.title" = "Připraveno před vystoupením";
 "onboarding.launch.body" = "Otevírejte StickyPresenter při přihlášení, aby na vás poznámky a časovače čekaly už při příchodu na pódium.";
 "onboarding.launch.later" = "Kdykoli to můžete změnit v Nastavení.";
@@ -298,11 +298,11 @@
 
 /* ===== 앞으로 만들 기능 (원본: StickyPresenterRoadmap.swift) ===== */
 "roadmap.a11y.voiceover.title" = "Lepší podpora VoiceOveru";
-"roadmap.a11y.voiceover.detail" = "VoiceOver čte každou poznámku a tlačítko ve smysluplném pořadí.";
+"roadmap.a11y.voiceover.detail" = "VoiceOver přečte každou poznámku a tlačítko ve smysluplném pořadí.";
 "roadmap.a11y.contrast.title" = "Barvy, které snáze rozlišíte";
-"roadmap.a11y.contrast.detail" = "Barvy poznámek zůstanou dobře rozlišitelné i se zvýšeným kontrastem nebo při barvosleposti.";
+"roadmap.a11y.contrast.detail" = "Barvy poznámek zůstanou dobře rozlišitelné i se zapnutou volbou Zvýšit kontrast nebo při barvosleposti.";
 "roadmap.a11y.motion.title" = "Omezení pohybu";
-"roadmap.a11y.motion.detail" = "Při zapnutém omezení pohybu jsou animace klidnější.";
+"roadmap.a11y.motion.detail" = "Se zapnutou volbou Omezit pohyb budou animace klidnější.";
 "roadmap.lang.more.title" = "Další jazyky";
 "roadmap.lang.more.detail" = "Používejte aplikaci ve více jazycích, nejen v angličtině a korejštině.";
 "roadmap.whatsnew.title" = "Co je nového";
@@ -310,16 +310,16 @@
 "roadmap.feedback.reply.title" = "Odpovědi na vaši zpětnou vazbu";
 "roadmap.feedback.reply.detail" = "Odpovědi na vaši zpětnou vazbu si přečtete přímo v aplikaci.";
 "roadmap.sync.icloud.title" = "Poznámky na všech vašich Macích";
-"roadmap.sync.icloud.detail" = "Pokračujte se stejnými poznámkami na dalších Macích přes iCloud.";
+"roadmap.sync.icloud.detail" = "Díky iCloudu budete na dalších Macích pokračovat se stejnými poznámkami.";
 "roadmap.backup.title" = "Export a import poznámek";
-"roadmap.backup.detail" = "Uložte poznámky do souboru a načtěte je na jiném Macu.";
+"roadmap.backup.detail" = "Poznámky uložíte do souboru a načtete je na jiném Macu.";
 "roadmap.notifications.title" = "Upozornění časovače";
-"roadmap.notifications.detail" = "Dostaňte oznámení, když časovač skončí, i když jste v jiné aplikaci.";
+"roadmap.notifications.detail" = "Když časovač skončí, dostanete oznámení, i když budete v jiné aplikaci.";
 "roadmap.siri-ai.title" = "Stačí říct Siri";
 "roadmap.siri-ai.detail" = "Siri najde vaše poznámky a hned spustí časovač, i když neřeknete název aplikace.";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"tip.talks" = "Prezentace se StickyPresenter: %d";
+"tip.talks" = "Dokončené prezentace se StickyPresenterem: %d";
 
 /* ===== 손쉬운 사용 (VoiceOver 이름 · 음성 명령 단어) ===== */
 "a11y.timer.input" = "Délka časovače";
@@ -361,18 +361,18 @@
 "notes.import.failed.detail" = "Vyberte soubor s poznámkami exportovaný ze StickyPresenteru.";
 "notes.import.nothing" = "Není co nového importovat – poznámky z tohoto souboru už jsou na obrazovce.";
 "plan.buy.lifetime" = "Koupit navždy";
-"plan.buy.monthly" = "Začít měsíčně";
+"plan.buy.monthly" = "Zahájit měsíční předplatné";
 "plan.buy.upgrade" = "Přejít na Pro navždy";
-"plan.buy.weekly" = "Začít týdně";
-"plan.buy.yearly" = "Začít ročně";
+"plan.buy.weekly" = "Zahájit týdenní předplatné";
+"plan.buy.yearly" = "Zahájit roční předplatné";
 "plan.current" = "Aktuální tarif";
 "plan.free.tagline" = "Vaše první prezentace od začátku do konce jen s touto aplikací – zdarma.";
 "plan.later" = "Teď ne";
-"plan.legal.subscription" = "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíte nejméně 24 hodin před koncem období, a účtuje se na váš Apple účet. Noví roční předplatitelé mohou mít první rok se slevou, poté se předplatné obnovuje za běžnou cenu. Spravovat nebo zrušit ho můžete v nastavení účtu App Store. „Navždy“ je jednorázový nákup, ne předplatné.";
+"plan.legal.subscription" = "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíte nejméně 24 hodin před koncem období, a účtuje se na váš účet Apple. Při prvním ročním předplatném může být první rok se slevou, poté se předplatné obnovuje za běžnou cenu. Spravovat nebo zrušit ho můžete v nastavení účtu App Store. „Navždy“ je jednorázový nákup, ne předplatné.";
 "plan.loadFailed" = "Tarify se nepodařilo načíst. Zkontrolujte připojení k internetu a zkuste to znovu.";
 "plan.loading" = "Načítání tarifů…";
 "plan.plus.chameleon" = "Motiv Chameleon, který ladí s obrazovkou za ním";
-"plan.plus.mirror" = "Zrcadlený teleprompter pro sklo prompteru";
+"plan.plus.mirror" = "Zrcadlený teleprompter pro odrazné sklo";
 "plan.plus.music" = "Hudba na pozadí ve čtyřech náladách";
 "plan.plus.presets" = "Vlastní rychlé předvolby";
 "plan.plus.tagline" = "Poznámky a časovače bez omezení, na scéně podle vás.";
@@ -382,7 +382,7 @@
 "plan.privacy" = "Zásady ochrany soukromí";
 "plan.pro.everythingInPlus" = "Vše z Plus";
 "plan.pro.remote" = "Dálkové ovládání na iPhonu se všemi funkcemi";
-"plan.pro.shortcuts" = "Spouštění časovačů, Pomodora a poznámek ze Zkratek a Siri";
+"plan.pro.shortcuts" = "Spouštění časovačů, pomodora a poznámek ze Zkratek a Siri";
 "plan.pro.tagline" = "Řiďte prezentaci, aniž byste sáhli na Mac.";
 "plan.pro.timerWindow" = "Časovač ve vlastním okně pro sdílení obrazovky a AirPlay";
 "plan.pro.widget" = "Widget v Oznamovacím centru";
@@ -398,7 +398,7 @@
 "plan.reason.presets.title" = "Úprava rychlých předvoleb je součástí Plus";
 "plan.reason.remote.note" = "S Pro bez omezení: řiďte časovač od řečnického pultu, aniž byste se vraceli k Macu.";
 "plan.reason.remote.title" = "Prezentace řízené z iPhonu: %d";
-"plan.reason.shortcuts.note" = "Spusťte časovač, Pomodoro nebo poznámku jednou větou či jednou zkratkou.";
+"plan.reason.shortcuts.note" = "Spusťte časovač, pomodoro nebo poznámku jednou větou či jednou zkratkou.";
 "plan.reason.shortcuts.title" = "Zkratky a Siri jsou součástí Pro";
 "plan.reason.talks.note" = "S Plus zobrazíte libovolně mnoho poznámek a časovačů a přizpůsobíte scénu své prezentaci.";
 "plan.reason.talks.title" = "Už %d× jste dodrželi čas prezentace";
@@ -409,10 +409,10 @@
 "plan.reload" = "Zkusit znovu";
 "plan.restore" = "Obnovit nákupy";
 "settings.gift" = "Poslat dárek";
-"plan.restore.none" = "Pro tento Apple účet nebyly nalezeny žádné nákupy.";
+"plan.restore.none" = "Pro tento účet Apple nebyly nalezeny žádné nákupy.";
 "plan.settings.earlyUser" = "Jste s námi od doby, kdy bylo všechno zdarma, takže Pro vám zůstává.";
 "plan.settings.seePlans" = "Zobrazit tarify";
-"plan.showShortTerms" = "Zobrazit týdenní a měsíční";
+"plan.showShortTerms" = "Zobrazit týdenní a měsíční předplatné";
 "plan.subtitle" = "Připravte si scénu po svém a řiďte ji bez dotyku Macu. Plaťte ročně, nebo jednou navždy.";
 "plan.table.chameleon" = "Motiv Chameleon";
 "plan.table.hotkeys" = "Klávesové zkratky";

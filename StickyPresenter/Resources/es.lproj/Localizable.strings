@@ -66,7 +66,7 @@
 "New Sticky Note" = "Nueva nota adhesiva";
 "Quick Start" = "Inicio rápido";
 "No timers" = "Sin temporizadores";
-"Tap a preset or enter a time" = "Elige un ajuste o escribe una hora";
+"Tap a preset or enter a time" = "Elige un preajuste o escribe una duración";
 "Show" = "Mostrar";
 "Hide" = "Ocultar";
 "Show / hide widget" = "Mostrar u ocultar el widget";
@@ -103,17 +103,17 @@
 "unit.zeroSec" = "0 s";
 
 /* ===== Quick preset editor ===== */
-"Edit quick presets" = "Editar ajustes rápidos";
-"Quick Presets" = "Ajustes rápidos";
+"Edit quick presets" = "Editar preajustes rápidos";
+"Quick Presets" = "Preajustes rápidos";
 "Reset" = "Restablecer";
 "Same format as the input field —  5:30 · 1h 20m · 45s · 10" = "Mismo formato que el campo de entrada —  5:30 · 1h 20m · 45s · 10";
-"Add preset" = "Añadir ajuste";
-"Add a preset" = "Añadir un ajuste";
-"No readable preset — buttons stay hidden" = "Ningún ajuste válido: los botones seguirán ocultos";
-"Remove preset" = "Quitar ajuste";
-"Keep at least one preset" = "Deja al menos un ajuste";
+"Add preset" = "Añadir preajuste";
+"Add a preset" = "Añadir un preajuste";
+"No readable preset — buttons stay hidden" = "Ningún preajuste válido: los botones seguirán ocultos";
+"Remove preset" = "Quitar preajuste";
+"Keep at least one preset" = "Deja al menos un preajuste";
 "preset.restore" = "Restaurar %@";
-"preset.max" = "Hasta %d ajustes";
+"preset.max" = "Hasta %d preajustes";
 
 /* ===== Music ===== */
 "mood.focus" = "Concentración";
@@ -220,7 +220,7 @@
 "guide.notes.5" = "Copia tu guion y pulsa ⌘⌃V para convertirlo en una nota nueva.";
 "guide.timers.title" = "Temporizadores";
 "guide.timers.summary" = "Controla tu tiempo con un pequeño widget en la esquina.";
-"guide.timers.1" = "Escribe una hora en la ventana Temporizadores y pulsa Retorno. El signo de interrogación junto al campo muestra los formatos.";
+"guide.timers.1" = "Escribe una duración en la ventana Temporizadores y pulsa Retorno. El signo de interrogación junto al campo muestra los formatos.";
 "guide.timers.2" = "Sin temporizadores, un clic en un botón de Inicio rápido inicia uno. Con el lápiz cambias esos tiempos.";
 "guide.timers.3" = "Mostrar/Ocultar y Alinear ocultan un widget o colocan los widgets junto a la ventana Temporizadores.";
 "guide.timers.4" = "Ventana abre el temporizador como una ventana normal, para compartir solo esa ventana en una videollamada o por AirPlay.";
@@ -236,7 +236,7 @@
 "guide.teleprompter.1" = "Copia tu guion y pulsa ⌘⌃P para abrirlo en el teleprompter. Con el lápiz lo editas ahí mismo.";
 "guide.teleprompter.2" = "Pulsa Reproducir para iniciar el desplazamiento. Se detiene solo al final del guion.";
 "guide.teleprompter.3" = "Invertir voltea el texto para equipos de teleprompter con cristal reflectante.";
-"guide.teleprompter.4" = "La velocidad, el tamaño del texto y la inversión se recuerdan para la próxima vez.";
+"guide.teleprompter.4" = "La velocidad, el tamaño del texto y la opción Invertir se recuerdan para la próxima vez.";
 "guide.remote.title" = "Control remoto en iPhone";
 "guide.remote.summary" = "Inicia y detén temporizadores desde tu iPhone, aunque estés en el escenario.";
 "guide.remote.1" = "Descarga Remote Controller for Sticky desde la App Store en tu iPhone.";
@@ -259,7 +259,7 @@
 "onboarding.menubar.title" = "StickyPresenter vive en tu barra de menús";
 "onboarding.menubar.body" = "No hay icono en el Dock. Las notas, los temporizadores, el teleprompter y los ajustes están en el icono de nota, arriba a la derecha de la pantalla.";
 "onboarding.menubar.icon" = "Busca este icono en la barra de menús";
-"onboarding.hotkeys.title" = "Atajos que funcionan durante tu charla";
+"onboarding.hotkeys.title" = "Atajos que funcionan durante tu presentación";
 "onboarding.hotkeys.body" = "Estos atajos funcionan incluso con Keynote o PowerPoint a pantalla completa, sin salir de tus diapositivas.";
 "onboarding.launch.title" = "Listo antes de presentar";
 "onboarding.launch.body" = "Abre StickyPresenter al iniciar sesión para que tus notas y temporizadores ya estén esperándote cuando subas al escenario.";
@@ -310,11 +310,11 @@
 "roadmap.feedback.reply.title" = "Respuestas a tus comentarios";
 "roadmap.feedback.reply.detail" = "Lee nuestras respuestas a tus comentarios directamente en la app.";
 "roadmap.sync.icloud.title" = "Notas en todos tus Mac";
-"roadmap.sync.icloud.detail" = "Continúa con las mismas notas en tus otros Mac gracias a iCloud.";
+"roadmap.sync.icloud.detail" = "Podrás continuar con las mismas notas en tus otros Mac gracias a iCloud.";
 "roadmap.backup.title" = "Exportar e importar notas";
-"roadmap.backup.detail" = "Guarda tus notas en un archivo y cárgalas de nuevo en otro Mac.";
+"roadmap.backup.detail" = "Podrás guardar tus notas en un archivo y cargarlas de nuevo en otro Mac.";
 "roadmap.notifications.title" = "Avisos del temporizador";
-"roadmap.notifications.detail" = "Recibe una notificación cuando termine un temporizador, aunque estés en otra app.";
+"roadmap.notifications.detail" = "Recibirás una notificación cuando termine un temporizador, aunque estés en otra app.";
 "roadmap.siri-ai.title" = "Solo pídeselo a Siri";
 "roadmap.siri-ai.detail" = "Siri encontrará tus notas e iniciará temporizadores al instante, aunque no digas el nombre de la app.";
 
@@ -326,10 +326,10 @@
 "a11y.timer.start" = "Iniciar temporizador";
 "a11y.timer.minus30" = "Restar 30 segundos";
 "a11y.timer.plus30" = "Sumar 30 segundos";
-"a11y.timer.remaining" = "Quedan %@";
+"a11y.timer.remaining" = "Tiempo restante: %@";
 "a11y.timer.finished" = "Se acabó el tiempo";
-"a11y.timer.almostUp" = "Casi termina";
-"a11y.preset.field" = "Duración del ajuste";
+"a11y.timer.almostUp" = "A punto de terminar";
+"a11y.preset.field" = "Duración del preajuste";
 "a11y.music.volume" = "Volumen de la música";
 "a11y.music.more" = "Más opciones de música";
 "a11y.input.start" = "Iniciar";
@@ -338,7 +338,7 @@
 "a11y.input.theme" = "Tema";
 "a11y.input.size" = "Tamaño %@";
 "a11y.input.delete" = "Eliminar";
-"a11y.input.presets" = "Ajustes rápidos";
+"a11y.input.presets" = "Preajustes";
 "a11y.input.music" = "Música";
 "a11y.input.more" = "Más";
 "a11y.input.color" = "Color";
@@ -348,7 +348,7 @@
 "a11y.input.lock" = "Bloquear";
 "a11y.input.unlock" = "Desbloquear";
 "a11y.input.rewind" = "Al inicio";
-"a11y.input.mirror" = "Espejo";
+"a11y.input.mirror" = "Invertir";
 "a11y.input.edit" = "Editar";
 "a11y.input.preview" = "Vista previa";
 "a11y.input.speed" = "Velocidad";
@@ -361,10 +361,10 @@
 "notes.import.failed.detail" = "Elige un archivo de notas exportado desde StickyPresenter.";
 "notes.import.nothing" = "No hay nada nuevo que importar: las notas de este archivo ya están en pantalla.";
 "plan.buy.lifetime" = "Comprar de por vida";
-"plan.buy.monthly" = "Empezar mensual";
+"plan.buy.monthly" = "Empezar plan mensual";
 "plan.buy.upgrade" = "Pasar a Pro de por vida";
-"plan.buy.weekly" = "Empezar semanal";
-"plan.buy.yearly" = "Empezar anual";
+"plan.buy.weekly" = "Empezar plan semanal";
+"plan.buy.yearly" = "Empezar plan anual";
 "plan.current" = "Plan actual";
 "plan.free.tagline" = "Tu primera presentación, de principio a fin, con esta sola app y gratis.";
 "plan.later" = "Ahora no";
@@ -374,7 +374,7 @@
 "plan.plus.chameleon" = "Tema Camaleón que se adapta a la pantalla de detrás";
 "plan.plus.mirror" = "Teleprompter invertido para el cristal del prompter";
 "plan.plus.music" = "Música de fondo en cuatro ambientes";
-"plan.plus.presets" = "Edita tus propios ajustes rápidos";
+"plan.plus.presets" = "Edita tus propios preajustes rápidos";
 "plan.plus.tagline" = "Notas y temporizadores sin límite, en un escenario a tu medida.";
 "plan.plus.unlimited" = "Notas y temporizadores ilimitados";
 "plan.price.perMonth" = "%@ / mes";
@@ -395,7 +395,7 @@
 "plan.reason.notes.note" = "Con Plus puedes añadir todas las notas que quieras. Las que ya están en pantalla siguen igual.";
 "plan.reason.notes.title" = "Estás usando las %d notas gratis";
 "plan.reason.presets.note" = "Convierte las duraciones que más usas en botones que empiezan con un clic.";
-"plan.reason.presets.title" = "Editar los ajustes rápidos viene con Plus";
+"plan.reason.presets.title" = "Editar los preajustes rápidos viene con Plus";
 "plan.reason.remote.note" = "Con Pro, sin límite: dirige el temporizador desde el atril sin volver al Mac.";
 "plan.reason.remote.title" = "Has dirigido %d presentaciones desde el iPhone";
 "plan.reason.shortcuts.note" = "Inicia un temporizador, un Pomodoro o una nota con una frase o un atajo.";
@@ -423,7 +423,7 @@
 "plan.table.notesFree" = "%d";
 "plan.table.notIncluded" = "No incluido";
 "plan.table.pomodoro" = "Pomodoro";
-"plan.table.presets" = "Editar ajustes rápidos";
+"plan.table.presets" = "Editar preajustes rápidos";
 "plan.table.remote" = "Control remoto del iPhone";
 "plan.table.remoteTrial" = "%d presentaciones gratis";
 "plan.table.shortcuts" = "Atajos y Siri";
@@ -439,8 +439,8 @@
 "plan.term.weekly" = "Semanal";
 "plan.terms" = "Condiciones de uso";
 "plan.tier.free" = "Gratis";
-"remote.problem.trialEnded" = "Has usado las %d presentaciones gratis con el control del iPhone — Seguir con Pro…";
-"remote.trial.left" = "Presentaciones gratis con el control del iPhone: %d — Ver Pro…";
+"remote.problem.trialEnded" = "Has usado las %d presentaciones gratis con el control remoto del iPhone — Seguir con Pro…";
+"remote.trial.left" = "Presentaciones gratis restantes con el control remoto del iPhone: %d — Ver Pro…";
 "settings.exportNotes" = "Exportar notas…";
 "settings.importNotes" = "Importar notas…";
 "settings.notes" = "Notas";
@@ -457,23 +457,23 @@
 "plan.notes.dialog" = "Llegaste al límite de notas gratis. Mira los planes en tu Mac.";
 "intent.remaining.title" = "Tiempo restante";
 "intent.remaining.description" = "Te dice cuánto le queda al temporizador en marcha y lo devuelve en segundos.";
-"intent.remaining.running %@ %@" = "A «%1$@» le quedan %2$@.";
-"intent.remaining.paused %@ %@" = "«%1$@» está en pausa, quedan %2$@.";
+"intent.remaining.running %@ %@" = "Tiempo restante de «%1$@»: %2$@.";
+"intent.remaining.paused %@ %@" = "«%1$@» está en pausa. Tiempo restante: %2$@.";
 "intent.remaining.none" = "No hay ningún temporizador en marcha.";
 "intent.remaining.short" = "Tiempo restante";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "El tiempo en los teléfonos de los participantes";
+"timer.share.title" = "Tiempo restante en los teléfonos de los participantes";
 "timer.share.help" = "Al escanear el código QR, el tiempo restante aparece en grande en el teléfono. Si pausas o cambias el tiempo, vuelve a mostrarlo.";
 "timer.share.copy" = "Copiar enlace";
-"roadmap.invite.clip.title" = "El tiempo en los teléfonos de los participantes";
-"roadmap.invite.clip.detail" = "Los participantes abren un enlace o código QR y ven el tiempo restante en grande, sin la app.";
+"roadmap.invite.clip.title" = "Tiempo restante en los teléfonos de los participantes";
+"roadmap.invite.clip.detail" = "Los participantes abrirán un enlace o código QR y verán el tiempo restante en grande, sin la app.";
 "plan.table.hideScript" = "Ocultar notas y guion al compartir pantalla";
 "plan.reason.hideScript.title" = "Ocultar notas y guion viene con Pro";
 "plan.reason.hideScript.note" = "Tú los sigues viendo en tu pantalla. Los demás, no.";
 "teleprompter.hide" = "Oculta las notas y el guion al compartir o grabar la pantalla. Puede variar según la app de reuniones: compruébalo antes de empezar.";
 "plan.table.autoClose" = "Cerrar los temporizadores terminados a los 10 segundos";
-"plan.reason.autoClose.title" = "El cierre automático de temporizadores viene con Pro";
+"plan.reason.autoClose.title" = "El cierre automático de temporizadores terminados viene con Pro";
 "plan.reason.autoClose.note" = "Diez segundos después de terminar, el temporizador desaparece solo de la pantalla.";
 "timer.position" = "Posición de la ventana del temporizador";
 "timer.position.topLeft" = "Mover arriba a la izquierda";

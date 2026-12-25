@@ -5,7 +5,7 @@
 "실행 중인 타이머 없음" = "Brak uruchomionych minutników";
 "아래에서 시간을 골라 시작하세요" = "Wybierz poniżej czas, aby zacząć";
 "Mac에서 StickyPresenter가 켜져 있나요?" = "Czy StickyPresenter działa na Macu?";
-"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Na pasku menu powinna być widoczna ikona minutnika. Aplikacja zostaje tam nawet po zamknięciu wszystkich okien.";
+"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Na pasku menu powinna być widoczna ikona notatki. Aplikacja zostaje tam nawet po zamknięciu wszystkich okien.";
 "두 기기가 같은 Wi-Fi인가요?" = "Czy oba urządzenia są w tej samej sieci Wi-Fi?";
 "네트워크가 다르거나 게스트 Wi-Fi에 붙어 있으면 서로를 찾지 못합니다." = "W różnych sieciach lub w sieci gościnnej nie znajdą się nawzajem.";
 "iPhone의 로컬 네트워크 접근을 허용했나요?" = "Czy na iPhonie zezwolono na dostęp do sieci lokalnej?";
@@ -18,7 +18,7 @@
 "연결할 Mac 고르기" = "Wybierz Maca";
 "Mac을 찾는 중" = "Szukanie Maca";
 "%@에 연결하는 중입니다" = "Łączenie z urządzeniem %@";
-"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Potrzebny będzie 4-cyfrowy kod z menu ikona minutnika → Pilot na pasku menu Maca";
+"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Potrzebny będzie 4-cyfrowy kod: ikona notatki na pasku menu Maca → Pilot";
 "주변에서 StickyPresenter가 켜진 Mac을 찾고 있습니다" = "Szukam w pobliżu Maca z uruchomionym StickyPresenter";
 "Mac 앱 업데이트가 필요합니다" = "Aplikację na Macu trzeba zaktualizować";
 "연결하는 중…" = "Łączenie…";
@@ -26,7 +26,7 @@
 "연결 코드 %lld자리가 필요합니다" = "Wymagany jest kod parowania o długości %lld cyfr";
 "확인해 보세요" = "Co sprawdzić";
 "iPhone 설정 열기" = "Otwórz Ustawienia iPhone’a";
-"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Kliknij ikonę minutnika na pasku menu Maca i wpisz **kod parowania** widoczny w sekcji **Pilot**.";
+"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Kliknij ikonę notatki na pasku menu Maca i wpisz **kod parowania** widoczny w sekcji **Pilot**.";
 "연결" = "Połącz";
 "연결 코드" = "Kod parowania";
 "취소" = "Anuluj";
@@ -52,12 +52,12 @@
 "화면 %lld/%lld · 끌어서 옮기기" = "Ekran %1$lld/%2$lld · Przeciągnij, aby przenieść";
 "Mac 찾는 중…" = "Szukanie Maca…";
 "%@에 연결 중…" = "Łączenie z urządzeniem %@…";
-"연결 코드 %lld자리를 모두 입력해 주세요." = "Wpisz wszystkie %lld cyfr kodu parowania.";
+"연결 코드 %lld자리를 모두 입력해 주세요." = "Wpisz cały kod parowania (liczba cyfr: %lld).";
 "이 Mac 은 StickyPresenter 업데이트가 필요합니다." = "StickyPresenter na tym Macu wymaga aktualizacji.";
 "%@에 보낸 연결 요청을 아직 기다리는 중입니다. 잠시 후 다시 시도해 주세요." = "Wciąż czekam na odpowiedź od urządzenia %@. Spróbuj ponownie za chwilę.";
 "검색 실패 — 설정 > 개인정보 보호에서 로컬 네트워크 권한을 확인하세요" = "Wyszukiwanie nie powiodło się. Sprawdź dostęp do sieci lokalnej w Ustawieniach > Prywatność i ochrona.";
 "%@에서 응답이 없습니다. Mac이 잠자기 상태가 아닌지, 두 기기가 같은 Wi-Fi인지, VPN이 꺼져 있는지 확인해 주세요." = "%@ nie odpowiada. Sprawdź, czy Mac nie jest uśpiony, czy oba urządzenia są w tej samej sieci Wi-Fi i czy VPN jest wyłączony.";
-"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Zły kod. Wpisz 4 cyfry widoczne teraz w menu ikona minutnika → Pilot na pasku menu Maca. Jeśli utworzono nowy kod, użyj nowego.";
+"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Zły kod. Kliknij ikonę notatki na pasku menu Maca → Pilot i wpisz 4 cyfry, które są tam teraz widoczne. Jeśli utworzono nowy kod, użyj nowego.";
 "%@에서 이 iPhone을 기억하지 못합니다. 목록에서 Mac을 눌러 연결 코드를 다시 넣어 주세요." = "%@ nie pamięta już tego iPhone’a. Stuknij Maca na liście i wpisz kod ponownie.";
 "10초 넘게 Mac이 보이지 않습니다. 아래 항목을 위에서부터 하나씩 확인해 주세요." = "Od ponad 10 sekund nie widać żadnego Maca. Sprawdź po kolei punkty poniżej.";
 
@@ -81,10 +81,10 @@
 "같은 Wi‑Fi에서 찾아요" = "Znajduje Maca w tej samej sieci Wi‑Fi";
 "두 기기가 같은 Wi‑Fi에 있어야 서로를 찾습니다. 곧 로컬 네트워크 접근을 묻는데, 허용해야 Mac을 찾을 수 있습니다." = "Oba urządzenia muszą być w tej samej sieci Wi‑Fi. Za chwilę pojawi się prośba o dostęp do sieci lokalnej – zezwól na niego, aby aplikacja mogła znaleźć Twojego Maca.";
 "코드는 처음 한 번만" = "Kod tylko za pierwszym razem";
-"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Wybierz swojego Maca z listy i wpisz czterocyfrowy kod widoczny w menu ikona minutnika → Pilot na pasku menu. Potem połączy się samo.";
+"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Wybierz swojego Maca z listy i wpisz czterocyfrowy kod: ikona notatki na pasku menu Maca → Pilot. Potem połączy się samo.";
 "Mac 앱 받기" = "Pobierz aplikację na Maca";
 "다음" = "Dalej";
-"Mac 찾기 시작" = "Znajdź mojego Maca";
+"Mac 찾기 시작" = "Szukaj Maca";
 "도움말" = "Pomoc";
 "처음 안내 다시 보기" = "Pokaż wprowadzenie ponownie";
 "지원 페이지" = "Strona wsparcia";
@@ -101,7 +101,7 @@
 "Mac 타이머" = "Minutnik na Macu";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"리모컨을 %lld번 열었어요" = "Pilot otwarty już %lld razy";
+"리모컨을 %lld번 열었어요" = "Otwarcia pilota: %lld";
 
 /* 앞으로 만들 기능(로드맵) */
 "Apple Watch" = "Apple Watch";
@@ -117,7 +117,7 @@
 "끌어서 옮기기 · 다른 화면으로" = "Przeciąganie · Inne ekrany";
 "Apple Watch 남은 시간 · 손목 진동" = "Pozostały czas na Apple Watch · Wibracje na nadgarstku";
 "무료로 쓸 수 있어요" = "Dostępne za darmo";
-"Pro에서 열려요" = "Odblokowane w Pro";
+"Pro에서 열려요" = "Dostępne w Pro";
 "월 구독" = "Miesięcznie";
 "주 구독" = "Tygodniowo";
 "%@ / 월" = "%@ / miesiąc";
@@ -150,6 +150,6 @@
 "끝났어요" = "Czas minął";
 "링크를 받은 때부터 혼자 세요. 진행자가 멈추거나 시간을 바꾸면 새 링크를 받아 주세요." = "Odlicza samodzielnie od chwili utworzenia linku. Jeśli prowadzący wstrzyma lub zmieni czas, poproś o nowy link.";
 "참가자에게 보여 주기" = "Pokaż uczestnikom";
-"남은 시간을 내 폰에서 크게 볼 수 있어요." = "Zobacz duży pozostały czas na własnym telefonie.";
+"남은 시간을 내 폰에서 크게 볼 수 있어요." = "Zobacz pozostały czas dużymi cyframi na własnym telefonie.";
 "참가자 휴대폰에 남은 시간 띄우기" = "Czas na telefonach uczestników";
-"링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요." = "Uczestnicy otwierają link lub kod QR i widzą duży pozostały czas bez aplikacji.";
+"링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요." = "Uczestnicy otwierają link lub kod QR i bez aplikacji widzą pozostały czas dużymi cyframi.";

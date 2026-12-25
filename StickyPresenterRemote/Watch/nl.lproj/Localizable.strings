@@ -1,6 +1,6 @@
 /* Apple Watch 화면 문구. 키는 한국어 원문(코드의 문자열 그대로). */
 
-"iPhone에서 리모컨을 열어 두면 손목으로 조종할 수 있어요" = "Open de afstandsbediening op je iPhone om vanaf je pols te bedienen";
+"iPhone에서 리모컨을 열어 두면 손목으로 조종할 수 있어요" = "Open de afstandsbediening op je iPhone om hem vanaf je pols te bedienen";
 "Mac에 닿지 않았어요" = "Mac niet bereikbaar";
 "5분 남았어요" = "Nog 5 minuten";
 "1분 남았어요" = "Nog 1 minuut";
@@ -24,7 +24,7 @@
 "iPhone 리모컨에서 Pro를 열면 손목에서 남은 시간을 볼 수 있어요" = "Neem Pro in de iPhone-afstandsbediening om de resterende tijd op je pols te zien";
 
 /* Siri · 단축어: 남은 시간 */
-"남은 시간" = "Tijd over";
+"남은 시간" = "Resterende tijd";
 "발표 타이머의 남은 시간을 알려 주고 초로 돌려줍니다." = "Vertelt hoeveel tijd de presentatietimer nog heeft en geeft dat terug in seconden.";
 "돌고 있는 타이머가 없어요" = "Er loopt geen timer.";
 "%@ 남았어요" = "Nog %@";

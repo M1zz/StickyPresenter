@@ -66,7 +66,7 @@
 "New Sticky Note" = "Nova nota";
 "Quick Start" = "Início rápido";
 "No timers" = "Nenhum timer";
-"Tap a preset or enter a time" = "Toque em um atalho ou digite um tempo";
+"Tap a preset or enter a time" = "Clique em uma predefinição ou digite um tempo";
 "Show" = "Mostrar";
 "Hide" = "Ocultar";
 "Show / hide widget" = "Mostrar/ocultar widget";
@@ -103,26 +103,26 @@
 "unit.zeroSec" = "0 s";
 
 /* ===== Quick preset editor ===== */
-"Edit quick presets" = "Editar atalhos rápidos";
-"Quick Presets" = "Atalhos rápidos";
+"Edit quick presets" = "Editar predefinições rápidas";
+"Quick Presets" = "Predefinições rápidas";
 "Reset" = "Redefinir";
 "Same format as the input field —  5:30 · 1h 20m · 45s · 10" = "Mesmo formato do campo de entrada —  5:30 · 1h 20m · 45s · 10";
-"Add preset" = "Adicionar atalho";
-"Add a preset" = "Adicionar um atalho";
-"No readable preset — buttons stay hidden" = "Nenhum atalho válido — os botões ficam ocultos";
-"Remove preset" = "Remover atalho";
-"Keep at least one preset" = "Mantenha pelo menos um atalho";
+"Add preset" = "Adicionar predefinição";
+"Add a preset" = "Adicionar uma predefinição";
+"No readable preset — buttons stay hidden" = "Nenhuma predefinição válida — os botões ficam ocultos";
+"Remove preset" = "Remover predefinição";
+"Keep at least one preset" = "Mantenha pelo menos uma predefinição";
 "preset.restore" = "Restaurar %@";
-"preset.max" = "Até %d atalhos";
+"preset.max" = "Até %d predefinições";
 
 /* ===== Music ===== */
 "mood.focus" = "Foco";
 "mood.calm" = "Calma";
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Animado";
-"mood.focus.hint" = "Instrumentais constantes — trabalho concentrado e ensaio";
-"mood.calm.hint" = "Ambient e piano solo — para desacelerar antes da palestra";
-"mood.jazz.hint" = "Jazz de café e bossa nova — salas descontraídas e conversadas";
+"mood.focus.hint" = "Instrumental tranquilo — concentração e ensaio";
+"mood.calm.hint" = "Música ambiente e piano solo — para se acalmar antes da apresentação";
+"mood.jazz.hint" = "Jazz de café e bossa nova — ambientes descontraídos, bons para conversar";
 "mood.upbeat.hint" = "Pop leve e funk — aquecimento e intervalos";
 "Play music" = "Tocar música";
 "Pause music" = "Pausar música";
@@ -158,8 +158,8 @@
 "window.guide" = "Guia do usuário do StickyPresenter";
 "settings.general" = "Geral";
 "settings.launchAtLogin" = "Abrir ao iniciar sessão";
-"settings.launchAtLogin.failed" = "Não foi possível alterar o item de login: %@";
-"settings.launchAtLogin.approval" = "Permita o StickyPresenter em Ajustes do Sistema ▸ Geral ▸ Itens de Login.";
+"settings.launchAtLogin.failed" = "Não foi possível alterar o item de início de sessão: %@";
+"settings.launchAtLogin.approval" = "Permita o StickyPresenter em Ajustes do Sistema ▸ Geral ▸ Itens de Início de Sessão.";
 "settings.defaultColor" = "Cor das novas notas";
 "settings.help" = "Ajuda";
 "settings.showGuide" = "Abrir o guia do usuário";
@@ -188,7 +188,7 @@
 "timer.inputHelp.title" = "Você pode digitar";
 "timer.inputHelp.minutes" = "Um número significa minutos (10 min)";
 "timer.inputHelp.colon" = "Minutos:segundos (5 min 30 s)";
-"timer.inputHelp.hms" = "Horas:minutos:segundos";
+"timer.inputHelp.hms" = "Horas:minutos:segundos (1 h 15 min)";
 "timer.inputHelp.units" = "Com unidades (1 h 20 min)";
 "timer.inputHelp.seconds" = "Segundos (45 s)";
 "timer.inputHelp.pomodoro" = "Ciclo Pomodoro de foco/pausa";
@@ -210,9 +210,9 @@
 "guide.welcome.1" = "Todas as janelas flutuam sobre os slides em tela cheia sem tirar o foco do seu app de apresentação.";
 "guide.welcome.2" = "Tudo fica no ícone de nota na barra de menus. Não há ícone no Dock.";
 "guide.welcome.3" = "As notas são salvas neste Mac enquanto você digita e voltam ao mesmo lugar na próxima vez.";
-"guide.welcome.4" = "Abra este guia de novo quando quiser em barra de menus ▸ Ajuda ▸ Guia do usuário.";
+"guide.welcome.4" = "Abra este guia de novo quando quiser na barra de menus ▸ Ajuda ▸ Guia do usuário.";
 "guide.notes.title" = "Notas adesivas";
-"guide.notes.summary" = "Fixe seu roteiro ou lembretes sobre os slides.";
+"guide.notes.summary" = "Fixe seu roteiro ou anotações sobre os slides.";
 "guide.notes.1" = "Arraste em qualquer ponto da nota para movê-la. Arraste uma borda para redimensionar.";
 "guide.notes.2" = "Passe o mouse sobre a nota para ver os botões de cor, opacidade e tamanho do texto.";
 "guide.notes.3" = "Bloqueie uma nota para que nada mude sem querer durante a apresentação.";
@@ -223,9 +223,9 @@
 "guide.timers.1" = "Digite um tempo na janela Timers e aperte Return. O ponto de interrogação ao lado do campo lista os formatos.";
 "guide.timers.2" = "Sem nenhum timer, um clique em um botão de Início rápido já inicia um. Use o lápis para mudar esses tempos.";
 "guide.timers.3" = "Mostrar/Ocultar e Alinhar escondem um widget ou alinham os widgets ao lado da janela Timers.";
-"guide.timers.4" = "Janela abre o timer como uma janela comum, para você compartilhar só ela por compartilhamento de tela ou AirPlay.";
+"guide.timers.4" = "O botão Janela abre o timer como uma janela comum, para você compartilhar só ela por compartilhamento de tela ou AirPlay.";
 "guide.timers.5" = "O botão de tema alterna entre claro, escuro e Camaleão, que acompanha a tela atrás dele. O Camaleão precisa da permissão de Gravação de Tela.";
-"guide.timers.6" = "A barra de música toca música de fundo enquanto você se prepara. As faixas você mesmo coloca em uma pasta.";
+"guide.timers.6" = "A barra de música toca música de fundo enquanto você se prepara. É só colocar as faixas em uma pasta.";
 "guide.pomodoro.title" = "Pomodoro";
 "guide.pomodoro.summary" = "Alterne sessões de foco e pausa até você parar.";
 "guide.pomodoro.1" = "Digite os tempos de foco e pausa com uma barra, como 25/5 ou 50m/10m, para iniciar um Pomodoro.";
@@ -234,13 +234,13 @@
 "guide.teleprompter.title" = "Teleprompter";
 "guide.teleprompter.summary" = "Seu roteiro rola em ritmo constante para você ler olhando para a câmera.";
 "guide.teleprompter.1" = "Copie seu roteiro e aperte ⌘⌃P para abri-lo no teleprompter. Use o lápis para editá-lo ali.";
-"guide.teleprompter.2" = "Aperte Reproduzir para começar a rolar. Ele para sozinho no fim do roteiro.";
-"guide.teleprompter.3" = "Espelhar inverte o texto para equipamentos de teleprompter com vidro refletor.";
+"guide.teleprompter.2" = "Aperte Reproduzir para começar a rolar. O texto para sozinho no fim do roteiro.";
+"guide.teleprompter.3" = "O botão Espelhar inverte o texto para equipamentos de teleprompter com vidro refletor.";
 "guide.teleprompter.4" = "Velocidade, tamanho do texto e espelhamento ficam salvos para a próxima vez.";
 "guide.remote.title" = "Controle remoto no iPhone";
 "guide.remote.summary" = "Inicie e pare timers pelo iPhone, direto do palco.";
 "guide.remote.1" = "Baixe o Remote Controller for Sticky na App Store, no seu iPhone.";
-"guide.remote.2" = "Escolha este Mac no app e digite o código de quatro dígitos de barra de menus ▸ Controle remoto.";
+"guide.remote.2" = "Escolha este Mac no app e digite o código de quatro dígitos que aparece na barra de menus ▸ Controle remoto.";
 "guide.remote.3" = "O iPhone e o Mac precisam estar no mesmo Wi‑Fi. Depois da primeira vez, eles se conectam sem código.";
 "guide.remote.4" = "Vários controles remotos podem controlar um mesmo Mac, então o apresentador e quem cuida do palco podem usar ao mesmo tempo.";
 "guide.shortcuts.title" = "Atalhos";
@@ -259,7 +259,7 @@
 "onboarding.menubar.title" = "O StickyPresenter fica na barra de menus";
 "onboarding.menubar.body" = "Não há ícone no Dock. Notas, timers, teleprompter e ajustes ficam todos no ícone de nota no canto superior direito da tela.";
 "onboarding.menubar.icon" = "Procure este ícone na barra de menus";
-"onboarding.hotkeys.title" = "Teclas que funcionam durante a apresentação";
+"onboarding.hotkeys.title" = "Atalhos que funcionam durante a apresentação";
 "onboarding.hotkeys.body" = "Estes atalhos funcionam até com o Keynote ou o PowerPoint em tela cheia, sem sair dos slides.";
 "onboarding.launch.title" = "Pronto antes de apresentar";
 "onboarding.launch.body" = "Abra o StickyPresenter ao iniciar a sessão, para que suas notas e timers já estejam esperando quando você subir ao palco.";
@@ -326,10 +326,10 @@
 "a11y.timer.start" = "Iniciar timer";
 "a11y.timer.minus30" = "Tirar 30 segundos";
 "a11y.timer.plus30" = "Adicionar 30 segundos";
-"a11y.timer.remaining" = "Faltam %@";
+"a11y.timer.remaining" = "Tempo restante: %@";
 "a11y.timer.finished" = "Tempo esgotado";
 "a11y.timer.almostUp" = "Quase acabando";
-"a11y.preset.field" = "Duração do atalho";
+"a11y.preset.field" = "Duração da predefinição";
 "a11y.music.volume" = "Volume da música";
 "a11y.music.more" = "Mais opções de música";
 "a11y.input.start" = "Iniciar";
@@ -337,8 +337,8 @@
 "a11y.input.plus30" = "Mais 30";
 "a11y.input.theme" = "Tema";
 "a11y.input.size" = "Tamanho %@";
-"a11y.input.delete" = "Apagar";
-"a11y.input.presets" = "Atalhos";
+"a11y.input.delete" = "Excluir";
+"a11y.input.presets" = "Predefinições";
 "a11y.input.music" = "Música";
 "a11y.input.more" = "Mais";
 "a11y.input.color" = "Cor";
@@ -360,11 +360,11 @@
 "notes.import.failed" = "Não foi possível importar as notas";
 "notes.import.failed.detail" = "Escolha um arquivo de notas exportado do StickyPresenter.";
 "notes.import.nothing" = "Nada novo para importar: as notas deste arquivo já estão na tela.";
-"plan.buy.lifetime" = "Comprar vitalício";
-"plan.buy.monthly" = "Começar mensal";
+"plan.buy.lifetime" = "Comprar acesso vitalício";
+"plan.buy.monthly" = "Assinar plano mensal";
 "plan.buy.upgrade" = "Passar para o Pro vitalício";
-"plan.buy.weekly" = "Começar semanal";
-"plan.buy.yearly" = "Começar anual";
+"plan.buy.weekly" = "Assinar plano semanal";
+"plan.buy.yearly" = "Assinar plano anual";
 "plan.current" = "Plano atual";
 "plan.free.tagline" = "Sua primeira apresentação, do começo ao fim, só com este app — grátis.";
 "plan.later" = "Agora não";
@@ -374,7 +374,7 @@
 "plan.plus.chameleon" = "Tema Camaleão que combina com a tela de trás";
 "plan.plus.mirror" = "Teleprompter espelhado para o vidro do prompter";
 "plan.plus.music" = "Música de fundo em quatro climas";
-"plan.plus.presets" = "Edite seus próprios atalhos rápidos";
+"plan.plus.presets" = "Edite suas próprias predefinições rápidas";
 "plan.plus.tagline" = "Notas e timers sem limite, num palco do seu jeito.";
 "plan.plus.unlimited" = "Notas e timers ilimitados";
 "plan.price.perMonth" = "%@ / mês";
@@ -395,7 +395,7 @@
 "plan.reason.notes.note" = "Com o Plus você adiciona quantas notas quiser. As que já estão na tela continuam como estão.";
 "plan.reason.notes.title" = "Você está usando as %d notas grátis";
 "plan.reason.presets.note" = "Transforme as durações que você mais usa em botões que começam com um clique.";
-"plan.reason.presets.title" = "Editar atalhos rápidos vem com o Plus";
+"plan.reason.presets.title" = "Editar predefinições rápidas vem com o Plus";
 "plan.reason.remote.note" = "Com o Pro, sem limite: comande o timer do púlpito sem voltar ao Mac.";
 "plan.reason.remote.title" = "Você comandou %d apresentações pelo iPhone";
 "plan.reason.shortcuts.note" = "Inicie um timer, um Pomodoro ou uma nota com uma frase ou um atalho.";
@@ -423,7 +423,7 @@
 "plan.table.notesFree" = "%d";
 "plan.table.notIncluded" = "Não incluído";
 "plan.table.pomodoro" = "Pomodoro";
-"plan.table.presets" = "Editar atalhos rápidos";
+"plan.table.presets" = "Editar predefinições rápidas";
 "plan.table.remote" = "Controle remoto no iPhone";
 "plan.table.remoteTrial" = "%d apresentações grátis";
 "plan.table.shortcuts" = "Atalhos e Siri";
@@ -440,7 +440,7 @@
 "plan.terms" = "Termos de Uso";
 "plan.tier.free" = "Grátis";
 "remote.problem.trialEnded" = "As %d apresentações grátis com o controle do iPhone acabaram — Continuar com o Pro…";
-"remote.trial.left" = "Apresentações grátis com o controle do iPhone: %d — Ver Pro…";
+"remote.trial.left" = "Apresentações grátis restantes com o controle do iPhone: %d — Ver Pro…";
 "settings.exportNotes" = "Exportar notas…";
 "settings.importNotes" = "Importar notas…";
 "settings.notes" = "Notas";
@@ -457,23 +457,23 @@
 "plan.notes.dialog" = "Você chegou ao limite de notas grátis. Veja os planos no seu Mac.";
 "intent.remaining.title" = "Tempo restante";
 "intent.remaining.description" = "Informa quanto falta no timer em andamento e retorna em segundos.";
-"intent.remaining.running %@ %@" = "Faltam %2$@ em “%1$@”.";
-"intent.remaining.paused %@ %@" = "“%1$@” está pausado, faltam %2$@.";
+"intent.remaining.running %@ %@" = "O timer “%1$@” ainda tem %2$@.";
+"intent.remaining.paused %@ %@" = "“%1$@” está pausado. Tempo restante: %2$@.";
 "intent.remaining.none" = "Nenhum timer em andamento.";
 "intent.remaining.short" = "Tempo restante";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "O tempo no celular dos participantes";
+"timer.share.title" = "Mostrar o tempo no celular dos participantes";
 "timer.share.help" = "Escaneie o QR code para ver o tempo restante em tamanho grande no celular. Se pausar ou mudar o tempo, mostre de novo.";
 "timer.share.copy" = "Copiar link";
-"roadmap.invite.clip.title" = "O tempo no celular dos participantes";
+"roadmap.invite.clip.title" = "Mostrar o tempo no celular dos participantes";
 "roadmap.invite.clip.detail" = "Os participantes abrem um link ou QR code e veem o tempo restante em tamanho grande, sem o app.";
 "plan.table.hideScript" = "Ocultar notas e roteiro ao compartilhar a tela";
 "plan.reason.hideScript.title" = "Ocultar notas e roteiro vem com o Pro";
 "plan.reason.hideScript.note" = "Você continua vendo tudo na sua tela; os outros, não.";
 "teleprompter.hide" = "Oculta as notas e o roteiro ao compartilhar ou gravar a tela. Pode variar conforme o app de reunião, então confira antes de começar.";
 "plan.table.autoClose" = "Fechar timers encerrados após 10 segundos";
-"plan.reason.autoClose.title" = "Fechar timers automaticamente vem com o Pro";
+"plan.reason.autoClose.title" = "Fechar timers encerrados automaticamente vem com o Pro";
 "plan.reason.autoClose.note" = "Dez segundos depois de terminar, o timer some sozinho da tela.";
 "timer.position" = "Posição da janela do timer";
 "timer.position.topLeft" = "Mover para o canto superior esquerdo";

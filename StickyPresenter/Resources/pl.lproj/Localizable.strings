@@ -66,7 +66,7 @@
 "New Sticky Note" = "Nowa notatka";
 "Quick Start" = "Szybki start";
 "No timers" = "Brak minutników";
-"Tap a preset or enter a time" = "Dotknij ustawienia wstępnego lub wpisz czas";
+"Tap a preset or enter a time" = "Kliknij ustawienie wstępne lub wpisz czas";
 "Show" = "Pokaż";
 "Hide" = "Ukryj";
 "Show / hide widget" = "Pokaż lub ukryj widżet";
@@ -81,7 +81,7 @@
 "Close" = "Zamknij";
 "timer.theme" = "Motyw: %@";
 "timer.widgetSize" = "Rozmiar widżetu: %@ (%d pt)";
-"timer.restartAs" = "Uruchom ten minutnik ponownie jako %@";
+"timer.restartAs" = "Uruchom ten minutnik ponownie z czasem %@";
 "timer.next.title" = "Następny minutnik";
 "timer.again" = "Uruchom %@ ponownie";
 "timer.next.dismiss" = "Zamknij opcje";
@@ -122,7 +122,7 @@
 "mood.upbeat" = "Energia";
 "mood.focus.hint" = "Spokojna muzyka instrumentalna – do głębokiej pracy i prób";
 "mood.calm.hint" = "Ambient i fortepian solo – na wyciszenie przed wystąpieniem";
-"mood.jazz.hint" = "Jazz kawiarniany i bossa nova – do swobodnych sal i rozmów";
+"mood.jazz.hint" = "Jazz kawiarniany i bossa nova – na swobodne spotkania i rozmowy";
 "mood.upbeat.hint" = "Lekki pop i funk – na rozgrzewkę i przerwy";
 "Play music" = "Odtwórz muzykę";
 "Pause music" = "Wstrzymaj muzykę";
@@ -157,9 +157,9 @@
 "alert.notesCorrupt.reveal" = "Pokaż w Finderze";
 "window.guide" = "Podręcznik użytkownika StickyPresenter";
 "settings.general" = "Ogólne";
-"settings.launchAtLogin" = "Otwieraj po zalogowaniu";
-"settings.launchAtLogin.failed" = "Nie udało się zmienić elementu logowania: %@";
-"settings.launchAtLogin.approval" = "Zezwól na StickyPresenter w Ustawieniach systemowych ▸ Ogólne ▸ Elementy logowania.";
+"settings.launchAtLogin" = "Otwieraj podczas logowania";
+"settings.launchAtLogin.failed" = "Nie udało się zmienić ustawienia otwierania podczas logowania: %@";
+"settings.launchAtLogin.approval" = "Zezwól na StickyPresenter w Ustawieniach systemowych ▸ Ogólne ▸ Rzeczy i rozszerzenia otwierane podczas logowania.";
 "settings.defaultColor" = "Kolor nowych notatek";
 "settings.help" = "Pomoc";
 "settings.showGuide" = "Otwórz podręcznik użytkownika";
@@ -211,7 +211,7 @@
 "guide.welcome.2" = "Wszystko znajdziesz pod ikoną notatki na pasku menu. W Docku nie ma żadnej ikony.";
 "guide.welcome.3" = "Notatki zapisują się na tym Macu w trakcie pisania i następnym razem wracają na to samo miejsce.";
 "guide.welcome.4" = "Otwórz ten przewodnik ponownie w dowolnej chwili: pasek menu ▸ Pomoc ▸ Podręcznik użytkownika.";
-"guide.notes.title" = "Karteczki";
+"guide.notes.title" = "Notatki";
 "guide.notes.summary" = "Przypnij tekst wystąpienia lub przypomnienia nad slajdami.";
 "guide.notes.1" = "Przeciągnij w dowolnym miejscu notatki, aby ją przesunąć. Przeciągnij krawędź, aby zmienić rozmiar.";
 "guide.notes.2" = "Najedź na notatkę, aby zobaczyć przyciski koloru, krycia i rozmiaru tekstu.";
@@ -224,8 +224,8 @@
 "guide.timers.2" = "Gdy nie ma minutników, jedno kliknięcie przycisku Szybki start uruchamia minutnik. Ołówkiem zmienisz te czasy.";
 "guide.timers.3" = "„Pokaż/Ukryj” i „Wyrównaj” ukrywają widżet lub ustawiają widżety obok okna Minutniki.";
 "guide.timers.4" = "„Okno” otwiera minutnik jako zwykłe okno, więc w udostępnianiu ekranu lub przez AirPlay możesz pokazać tylko je.";
-"guide.timers.5" = "Przycisk motywu przełącza jasny, ciemny i Kameleon, który dopasowuje się do ekranu za nim. Kameleon wymaga zgody na nagrywanie ekranu.";
-"guide.timers.6" = "Pasek muzyki odtwarza muzykę w tle, gdy się przygotowujesz. Utwory dodajesz sam do folderu.";
+"guide.timers.5" = "Przycisk motywu przełącza między jasnym, ciemnym i Kameleonem, który dopasowuje się do ekranu za nim. Kameleon wymaga zgody na nagrywanie ekranu.";
+"guide.timers.6" = "Pasek muzyki odtwarza muzykę w tle, gdy się przygotowujesz. Utwory dodajesz do folderu samodzielnie.";
 "guide.pomodoro.title" = "Pomodoro";
 "guide.pomodoro.summary" = "Przeplataj sesje skupienia i przerwy, aż skończysz.";
 "guide.pomodoro.1" = "Wpisz czas skupienia i przerwy z ukośnikiem, np. 25/5 lub 50m/10m, aby uruchomić Pomodoro.";
@@ -240,7 +240,7 @@
 "guide.remote.title" = "Pilot na iPhonie";
 "guide.remote.summary" = "Uruchamiaj i zatrzymuj minutniki z iPhone’a, stojąc na scenie.";
 "guide.remote.1" = "Pobierz Remote Controller for Sticky z App Store na iPhonie.";
-"guide.remote.2" = "Wybierz w aplikacji tego Maca i wpisz czterocyfrowy kod z menu pasek menu ▸ Pilot.";
+"guide.remote.2" = "Wybierz w aplikacji tego Maca i wpisz czterocyfrowy kod z paska menu ▸ Pilot.";
 "guide.remote.3" = "iPhone i Mac muszą być w tej samej sieci Wi‑Fi. Po pierwszym razie łączą się bez kodu.";
 "guide.remote.4" = "Jednym Makiem może sterować kilka pilotów, więc korzystać z niego mogą zarówno prelegent, jak i osoba obsługująca scenę.";
 "guide.shortcuts.title" = "Skróty klawiszowe";
@@ -261,7 +261,7 @@
 "onboarding.menubar.icon" = "Szukaj tej ikony na pasku menu";
 "onboarding.hotkeys.title" = "Klawisze działające podczas wystąpienia";
 "onboarding.hotkeys.body" = "Te skróty działają nawet wtedy, gdy Keynote lub PowerPoint jest na pełnym ekranie, bez opuszczania slajdów.";
-"onboarding.launch.title" = "Gotowy przed prezentacją";
+"onboarding.launch.title" = "Gotowe przed prezentacją";
 "onboarding.launch.body" = "Otwieraj StickyPresenter po zalogowaniu, aby notatki i minutniki czekały na Ciebie, gdy wyjdziesz na scenę.";
 "onboarding.launch.later" = "Możesz to zmienić w dowolnej chwili w Ustawieniach.";
 "onboarding.back" = "Wstecz";
@@ -301,8 +301,8 @@
 "roadmap.a11y.voiceover.detail" = "VoiceOver odczytuje każdą notatkę i każdy przycisk w sensownej kolejności.";
 "roadmap.a11y.contrast.title" = "Kolory łatwiejsze do odróżnienia";
 "roadmap.a11y.contrast.detail" = "Kolory notatek pozostają dobrze odróżnialne, także przy zwiększonym kontraście lub zaburzeniach widzenia barw.";
-"roadmap.a11y.motion.title" = "Ograniczenie ruchu";
-"roadmap.a11y.motion.detail" = "Gdy włączone jest Ogranicz ruch, animacje stają się spokojniejsze.";
+"roadmap.a11y.motion.title" = "Mniej ruchu";
+"roadmap.a11y.motion.detail" = "Gdy włączona jest opcja „Redukuj ruch”, animacje stają się spokojniejsze.";
 "roadmap.lang.more.title" = "Więcej języków";
 "roadmap.lang.more.detail" = "Korzystaj z aplikacji w większej liczbie języków, nie tylko po angielsku i koreańsku.";
 "roadmap.whatsnew.title" = "Co nowego";
@@ -310,13 +310,13 @@
 "roadmap.feedback.reply.title" = "Odpowiedzi na Twoje opinie";
 "roadmap.feedback.reply.detail" = "Czytaj nasze odpowiedzi na Twoje opinie prosto w aplikacji.";
 "roadmap.sync.icloud.title" = "Notatki na wszystkich Twoich Macach";
-"roadmap.sync.icloud.detail" = "Kontynuuj pracę z tymi samymi notatkami na innych Macach przez iCloud.";
+"roadmap.sync.icloud.detail" = "Dzięki iCloud te same notatki otworzysz też na innych Macach.";
 "roadmap.backup.title" = "Eksport i import notatek";
-"roadmap.backup.detail" = "Zapisz notatki do pliku i wczytaj je ponownie na innym Macu.";
-"roadmap.notifications.title" = "Alerty minutnika";
-"roadmap.notifications.detail" = "Otrzymaj powiadomienie, gdy minutnik się skończy, nawet gdy jesteś w innej aplikacji.";
+"roadmap.backup.detail" = "Zapiszesz notatki do pliku i wczytasz je ponownie na innym Macu.";
+"roadmap.notifications.title" = "Powiadomienia minutnika";
+"roadmap.notifications.detail" = "Dostaniesz powiadomienie, gdy minutnik skończy odliczanie, nawet jeśli używasz innej aplikacji.";
 "roadmap.siri-ai.title" = "Po prostu poproś Siri";
-"roadmap.siri-ai.detail" = "Siri znajdzie twoje notatki i od razu uruchomi minutnik, nawet jeśli nie podasz nazwy aplikacji.";
+"roadmap.siri-ai.detail" = "Siri znajdzie Twoje notatki i od razu uruchomi minutnik, nawet jeśli nie podasz nazwy aplikacji.";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
 "tip.talks" = "Wystąpienia ze StickyPresenter: %d";
@@ -329,7 +329,7 @@
 "a11y.timer.remaining" = "Zostało %@";
 "a11y.timer.finished" = "Koniec czasu";
 "a11y.timer.almostUp" = "Prawie koniec";
-"a11y.preset.field" = "Czas szablonu";
+"a11y.preset.field" = "Czas ustawienia wstępnego";
 "a11y.music.volume" = "Głośność muzyki";
 "a11y.music.more" = "Więcej opcji muzyki";
 "a11y.input.start" = "Start";
@@ -338,7 +338,7 @@
 "a11y.input.theme" = "Motyw";
 "a11y.input.size" = "Rozmiar %@";
 "a11y.input.delete" = "Usuń";
-"a11y.input.presets" = "Szablony";
+"a11y.input.presets" = "Ustawienia wstępne";
 "a11y.input.music" = "Muzyka";
 "a11y.input.more" = "Więcej";
 "a11y.input.color" = "Kolor";
@@ -351,7 +351,7 @@
 "a11y.input.mirror" = "Lustro";
 "a11y.input.edit" = "Edytuj";
 "a11y.input.preview" = "Podgląd";
-"a11y.input.speed" = "Prędkość";
+"a11y.input.speed" = "Szybkość";
 
 /* ===== Plus · Pro ===== */
 "notes.export.failed" = "Nie udało się zapisać notatek";
@@ -361,14 +361,14 @@
 "notes.import.failed.detail" = "Wybierz plik z notatkami wyeksportowany ze StickyPresenter.";
 "notes.import.nothing" = "Nie ma nic nowego do zaimportowania – notatki z tego pliku są już na ekranie.";
 "plan.buy.lifetime" = "Kup na zawsze";
-"plan.buy.monthly" = "Zacznij miesięcznie";
+"plan.buy.monthly" = "Rozpocznij plan miesięczny";
 "plan.buy.upgrade" = "Przejdź na Pro na zawsze";
-"plan.buy.weekly" = "Zacznij tygodniowo";
-"plan.buy.yearly" = "Zacznij rocznie";
+"plan.buy.weekly" = "Rozpocznij plan tygodniowy";
+"plan.buy.yearly" = "Rozpocznij plan roczny";
 "plan.current" = "Obecny plan";
 "plan.free.tagline" = "Twoja pierwsza prezentacja od początku do końca w tej jednej aplikacji – za darmo.";
 "plan.later" = "Nie teraz";
-"plan.legal.subscription" = "Subskrypcje odnawiają się automatycznie w tej samej cenie, jeśli nie zostaną anulowane co najmniej 24 godziny przed końcem okresu, a opłata jest pobierana z konta Apple. Nowi subskrybenci roczni mogą otrzymać tańszy pierwszy rok, po którym subskrypcja odnawia się w zwykłej cenie. Zarządzaj nią lub ją anuluj w ustawieniach konta App Store. „Na zawsze” to jednorazowy zakup, a nie subskrypcja.";
+"plan.legal.subscription" = "Subskrypcje odnawiają się automatycznie w tej samej cenie, jeśli nie zostaną anulowane co najmniej 24 godziny przed końcem okresu, a opłata jest pobierana z konta Apple. Przy pierwszej subskrypcji rocznej pierwszy rok może być tańszy, a potem odnawia się ona w zwykłej cenie. Subskrypcją możesz zarządzać i ją anulować w ustawieniach konta App Store. „Na zawsze” to jednorazowy zakup, a nie subskrypcja.";
 "plan.loadFailed" = "Nie udało się wczytać planów. Sprawdź połączenie z internetem i spróbuj ponownie.";
 "plan.loading" = "Wczytywanie planów…";
 "plan.plus.chameleon" = "Motyw Kameleon dopasowany do ekranu w tle";
@@ -401,7 +401,7 @@
 "plan.reason.shortcuts.note" = "Uruchom minutnik, Pomodoro lub notatkę jednym zdaniem albo jednym skrótem.";
 "plan.reason.shortcuts.title" = "Skróty i Siri są w Pro";
 "plan.reason.talks.note" = "Z Plus wyświetlisz tyle notatek i minutników, ile chcesz, i dopasujesz scenę do swojej prezentacji.";
-"plan.reason.talks.title" = "Czas dotrzymany już %d razy";
+"plan.reason.talks.title" = "Wystąpienia w wyznaczonym czasie: %d";
 "plan.reason.timers.note" = "Z Plus uruchomisz tyle minutników, ile chcesz. Działające minutniki odliczają dalej.";
 "plan.reason.timers.title" = "Wszystkie darmowe minutniki są w użyciu (%d)";
 "plan.reason.timerWindow.note" = "Pokaż publiczności pozostały czas przez Zoom, udostępnianie ekranu lub AirPlay.";
@@ -416,16 +416,16 @@
 "plan.subtitle" = "Dopasuj scenę do siebie i prowadź ją bez dotykania Maca. Płać co roku albo raz na zawsze.";
 "plan.table.chameleon" = "Motyw Kameleon";
 "plan.table.hotkeys" = "Skróty klawiszowe";
-"plan.table.included" = "W zestawie";
+"plan.table.included" = "W planie";
 "plan.table.mirror" = "Lustrzany teleprompter";
 "plan.table.music" = "Muzyka w tle";
 "plan.table.notes" = "Notatki";
 "plan.table.notesFree" = "%d";
-"plan.table.notIncluded" = "Poza zestawem";
+"plan.table.notIncluded" = "Brak w planie";
 "plan.table.pomodoro" = "Pomodoro";
 "plan.table.presets" = "Edycja szybkich ustawień wstępnych";
 "plan.table.remote" = "Pilot na iPhonie";
-"plan.table.remoteTrial" = "Próba: %d";
+"plan.table.remoteTrial" = "Próby: %d";
 "plan.table.shortcuts" = "Skróty i Siri";
 "plan.table.teleprompter" = "Teleprompter";
 "plan.table.themes" = "Motywy: systemowy, jasny i ciemny";
@@ -435,8 +435,8 @@
 "plan.table.title" = "Porównanie planów";
 "plan.table.unlimited" = "Bez limitu";
 "plan.table.widget" = "Widżet w Centrum powiadomień";
-"plan.term.monthly" = "Miesiąc";
-"plan.term.weekly" = "Tydzień";
+"plan.term.monthly" = "Miesięcznie";
+"plan.term.weekly" = "Tygodniowo";
 "plan.terms" = "Warunki korzystania";
 "plan.tier.free" = "Za darmo";
 "remote.problem.trialEnded" = "Darmowe prezentacje z pilotem na iPhonie wykorzystane (%d) – Kontynuuj z Pro…";
@@ -448,26 +448,26 @@
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
 "intent.addNote.title" = "Dodaj notatkę";
-"intent.addNote.description" = "Przykleja na ekranie notatkę z twoim tekstem, nie wysuwając aplikacji na wierzch.";
+"intent.addNote.description" = "Przykleja na ekranie notatkę z Twoim tekstem, nie wysuwając aplikacji na wierzch.";
 "intent.addNote.body" = "Treść";
-"intent.addNote.prompt" = "Co napisać na notatce?";
+"intent.addNote.prompt" = "Co napisać w notatce?";
 "intent.addNote.done" = "Notatka jest na ekranie.";
 "intent.addNote.summary ${body}" = "Dodaj notatkę: ${body}";
 "intent.addNote.short" = "Dodaj notatkę";
 "plan.notes.dialog" = "Osiągnięto limit darmowych notatek. Sprawdź plany na Macu.";
 "intent.remaining.title" = "Pozostały czas";
 "intent.remaining.description" = "Mówi, ile czasu zostało na działającym minutniku, i zwraca to w sekundach.";
-"intent.remaining.running %@ %@" = "Na „%1$@” zostało %2$@.";
-"intent.remaining.paused %@ %@" = "„%1$@” jest wstrzymany, zostało %2$@.";
+"intent.remaining.running %@ %@" = "Minutnik „%1$@”: zostało %2$@.";
+"intent.remaining.paused %@ %@" = "Minutnik „%1$@” jest wstrzymany, zostało %2$@.";
 "intent.remaining.none" = "Żaden minutnik nie działa.";
 "intent.remaining.short" = "Ile zostało";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
 "timer.share.title" = "Czas na telefonach uczestników";
-"timer.share.help" = "Zeskanuj kod QR, aby zobaczyć duży pozostały czas na telefonie. Po wstrzymaniu lub zmianie czasu pokaż go ponownie.";
+"timer.share.help" = "Zeskanuj kod QR, aby zobaczyć na telefonie pozostały czas dużymi cyframi. Po wstrzymaniu lub zmianie czasu pokaż kod ponownie.";
 "timer.share.copy" = "Kopiuj link";
 "roadmap.invite.clip.title" = "Czas na telefonach uczestników";
-"roadmap.invite.clip.detail" = "Uczestnicy otwierają link lub kod QR i widzą duży pozostały czas bez aplikacji.";
+"roadmap.invite.clip.detail" = "Uczestnicy otwierają link lub kod QR i bez aplikacji widzą pozostały czas dużymi cyframi.";
 "plan.table.hideScript" = "Ukryj notatki i tekst przy udostępnianiu ekranu";
 "plan.reason.hideScript.title" = "Ukrywanie notatek i tekstu jest w Pro";
 "plan.reason.hideScript.note" = "Ty nadal widzisz je na ekranie, inni nie.";

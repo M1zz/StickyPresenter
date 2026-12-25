@@ -41,7 +41,7 @@
 "alert.removeAll.confirm" = "Tümünü Kaldır";
 
 /* ===== First-launch guide note ===== */
-"guide.note" = "👋 StickyPresenter Rehberi\n\n📌 Notu taşımak için sürükleyin\n🖱 Kontrolleri görmek için üzerine gelin\n🎨 Renk · opaklık · yazı boyutunu ayarlayın\n🔒 Kilit düğmesi düzenlemeyi engeller\n\n⌘⌃N  Yeni not\n⌘⌃T  Zamanlayıcıları aç\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Tüm notları göster\n⌘⌃H  Tüm notları gizle\n\n💡 Not oluşturmayı doğrudan\n   zamanlayıcı kontrollerinden de yapabilirsiniz!";
+"guide.note" = "👋 StickyPresenter Rehberi\n\n📌 Notu taşımak için sürükleyin\n🖱 Kontrolleri görmek için üzerine gelin\n🎨 Renk · opaklık · yazı boyutunu ayarlayın\n🔒 Kilit düğmesi düzenlemeyi engeller\n\n⌘⌃N  Yeni not\n⌘⌃T  Zamanlayıcıları aç\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Tüm notları göster\n⌘⌃H  Tüm notları gizle\n\n💡 Doğrudan zamanlayıcı kontrollerinden de\n   not oluşturabilirsiniz!";
 
 /* ===== Teleprompter ===== */
 "teleprompter.placeholder" = "Konuşma metninizi buraya yapıştırın...\n\nTeleprompter metni otomatik olarak kaydırır.\n\nHızı ve yazı boyutunu kontrollerle ayarlayın.";
@@ -49,7 +49,7 @@
 "Preview mode" = "Önizleme modu";
 "Edit text" = "Metni düzenle";
 "Mirror text (for teleprompter glass)" = "Metni aynala (teleprompter camı için)";
-"Font" = "Yazı Tipi";
+"Font" = "Yazı";
 
 /* ===== Sticky note ===== */
 "Lock editing" = "Düzenlemeyi kilitle";
@@ -66,7 +66,7 @@
 "New Sticky Note" = "Yeni Not";
 "Quick Start" = "Hızlı Başlat";
 "No timers" = "Zamanlayıcı yok";
-"Tap a preset or enter a time" = "Bir hazır ayara dokunun veya süre girin";
+"Tap a preset or enter a time" = "Bir hazır ayara tıklayın veya süre girin";
 "Show" = "Göster";
 "Hide" = "Gizle";
 "Show / hide widget" = "Widget’ı göster / gizle";
@@ -119,8 +119,8 @@
 "mood.focus" = "Odak";
 "mood.calm" = "Sakin";
 "mood.jazz" = "Caz";
-"mood.upbeat" = "Canlı";
-"mood.focus.hint" = "Sürekli enstrümantal müzik — derin çalışma ve prova için";
+"mood.upbeat" = "Hareketli";
+"mood.focus.hint" = "Dingin enstrümantal müzik — derin çalışma ve prova için";
 "mood.calm.hint" = "Ambient ve solo piyano — konuşma öncesi sakinleşmek için";
 "mood.jazz.hint" = "Kafe cazı ve bossa nova — rahat, sohbete açık ortamlar için";
 "mood.upbeat.hint" = "Hafif pop ve funk — ısınma ve molalar için";
@@ -157,7 +157,7 @@
 "alert.notesCorrupt.reveal" = "Finder’da Göster";
 "window.guide" = "StickyPresenter Kullanım Kılavuzu";
 "settings.general" = "Genel";
-"settings.launchAtLogin" = "Oturum açılınca aç";
+"settings.launchAtLogin" = "Oturum açıldığında aç";
 "settings.launchAtLogin.failed" = "Oturum açma öğesi değiştirilemedi: %@";
 "settings.launchAtLogin.approval" = "Sistem Ayarları ▸ Genel ▸ Oturum Açma Öğeleri bölümünde StickyPresenter’a izin verin.";
 "settings.defaultColor" = "Yeni not rengi";
@@ -227,7 +227,7 @@
 "guide.timers.5" = "Tema düğmesi açık, koyu ve arkasındaki ekrana uyum sağlayan Bukalemun arasında geçiş yapar. Bukalemun için Ekran Kaydı izni gerekir.";
 "guide.timers.6" = "Müzik çubuğu, hazırlanırken arka planda müzik çalar. Parçaları bir klasöre kendiniz eklersiniz.";
 "guide.pomodoro.title" = "Pomodoro";
-"guide.pomodoro.summary" = "Siz durana kadar odak ve mola oturumlarını sırayla yürütür.";
+"guide.pomodoro.summary" = "Siz durdurana kadar odak ve mola oturumlarını sırayla yürütür.";
 "guide.pomodoro.1" = "Pomodoro başlatmak için odak ve mola sürelerini eğik çizgiyle yazın; örneğin 25/5 veya 50m/10m.";
 "guide.pomodoro.2" = "Her geçişte farklı bir ses çalar; widget odakta kırmızı, molada yeşil olur.";
 "guide.pomodoro.3" = "25 dakikalık odak ve 5 dakikalık molalarla başlamak için herhangi bir yerde ⌘⌃B’ye basın.";
@@ -242,11 +242,11 @@
 "guide.remote.1" = "iPhone’unuzda App Store’dan Remote Controller for Sticky’yi edinin.";
 "guide.remote.2" = "Uygulamada bu Mac’i seçin, ardından menü çubuğu ▸ Uzaktan Kumanda bölümündeki dört haneli kodu girin.";
 "guide.remote.3" = "iPhone ve Mac’in aynı Wi‑Fi’de olması gerekir. İlk seferden sonra kodsuz bağlanırlar.";
-"guide.remote.4" = "Birden fazla uzaktan kumanda tek bir Mac’i yönetebilir; böylece konuşmacı da sahne görevlisi de kullanabilir.";
-"guide.shortcuts.title" = "Kısayollar";
+"guide.remote.4" = "Birden fazla uzaktan kumanda tek bir Mac’i yönetebilir; böylece sunumu yapan kişi de sahne görevlisi de kullanabilir.";
+"guide.shortcuts.title" = "Klavye kestirmeleri";
 "guide.shortcuts.summary" = "Başka bir uygulama öndeyken veya sunum yaparken bile her yerde çalışırlar.";
 "guide.shortcuts.taken" = "Başka bir uygulama kullanıyor";
-"guide.shortcuts.note" = "Command (⌘) ve Control (⌃) tuşlarına aynı anda basılı tutun. “Başka bir uygulama kullanıyor” işaretli kısayol, o uygulama kapanınca yeniden çalışır.";
+"guide.shortcuts.note" = "Command (⌘) ve Control (⌃) tuşlarına aynı anda basılı tutun. “Başka bir uygulama kullanıyor” işaretli kestirme, o uygulama kapanınca yeniden çalışır.";
 "guide.support" = "Destek Sayfası";
 "guide.next" = "İleri";
 "guide.done" = "Başla";
@@ -256,13 +256,13 @@
 
 /* Onboarding (first launch) */
 "onboarding.window" = "StickyPresenter’a Hoş Geldiniz";
-"onboarding.menubar.title" = "StickyPresenter menü çubuğunuzda yaşar";
+"onboarding.menubar.title" = "StickyPresenter menü çubuğunuzda";
 "onboarding.menubar.body" = "Dock’ta simge yok. Notlar, zamanlayıcılar, teleprompter ve ayarlar ekranınızın sağ üstündeki not simgesinde.";
 "onboarding.menubar.icon" = "Menü çubuğunda bu simgeyi arayın";
-"onboarding.hotkeys.title" = "Konuşmanız sırasında çalışan tuşlar";
-"onboarding.hotkeys.body" = "Bu kısayollar Keynote veya PowerPoint tam ekrandayken bile, slaytlarınızdan ayrılmadan çalışır.";
+"onboarding.hotkeys.title" = "Sunum sırasında çalışan klavye kestirmeleri";
+"onboarding.hotkeys.body" = "Bu klavye kestirmeleri Keynote veya PowerPoint tam ekrandayken bile, slaytlarınızdan ayrılmadan çalışır.";
 "onboarding.launch.title" = "Sunumdan önce hazır";
-"onboarding.launch.body" = "StickyPresenter’ı oturum açılınca açın; sahneye çıktığınızda notlarınız ve zamanlayıcılarınız hazır beklesin.";
+"onboarding.launch.body" = "Oturum açtığınızda StickyPresenter da açılsın; sahneye çıktığınızda notlarınız ve zamanlayıcılarınız hazır beklesin.";
 "onboarding.launch.later" = "Bunu istediğiniz zaman Ayarlar’dan değiştirebilirsiniz.";
 "onboarding.back" = "Geri";
 "onboarding.openGuide" = "Kullanım Kılavuzunu Aç";
@@ -271,7 +271,7 @@
 
 /* Tips */
 "tip.pomodoro.title" = "Tek satırda Pomodoro";
-"tip.pomodoro.message" = "25 dakika odak ve 5 dakika mola için 25/5 yazın; siz durana kadar tekrar eder.";
+"tip.pomodoro.message" = "25 dakika odak ve 5 dakika mola için 25/5 yazın; siz durdurana kadar tekrar eder.";
 "tip.pomodoro.try" = "25/5’i dene";
 
 /* App Shortcuts */
@@ -298,28 +298,28 @@
 
 /* ===== 앞으로 만들 기능 (원본: StickyPresenterRoadmap.swift) ===== */
 "roadmap.a11y.voiceover.title" = "Daha iyi VoiceOver desteği";
-"roadmap.a11y.voiceover.detail" = "VoiceOver her notu ve düğmeyi mantıklı bir sırayla okur.";
+"roadmap.a11y.voiceover.detail" = "VoiceOver her notu ve düğmeyi mantıklı bir sırayla okuyacak.";
 "roadmap.a11y.contrast.title" = "Daha kolay seçilen renkler";
-"roadmap.a11y.contrast.detail" = "Karşıtlığı Artır açıkken veya renk körlüğünde bile not renkleri kolayca ayırt edilir.";
+"roadmap.a11y.contrast.detail" = "Kontrastı Artır açıkken veya renk körlüğünde bile not renkleri kolayca ayırt edilecek.";
 "roadmap.a11y.motion.title" = "Hareketi azaltma";
-"roadmap.a11y.motion.detail" = "Hareketi Azalt açıkken animasyonlar daha sakin olur.";
+"roadmap.a11y.motion.detail" = "Hareketi Azalt açıkken animasyonlar daha sakin olacak.";
 "roadmap.lang.more.title" = "Daha fazla dil";
 "roadmap.lang.more.detail" = "Uygulamayı yalnızca İngilizce ve Korece ile sınırlı kalmadan daha fazla dilde kullanın.";
 "roadmap.whatsnew.title" = "Yenilikler";
-"roadmap.whatsnew.detail" = "Güncellemeden sonra uygulamayı ilk açtığınızda nelerin yeni olduğunu görün.";
+"roadmap.whatsnew.detail" = "Güncellemeden sonra uygulamayı ilk açtığınızda nelerin yeni olduğunu göreceksiniz.";
 "roadmap.feedback.reply.title" = "Geri bildiriminize yanıtlar";
 "roadmap.feedback.reply.detail" = "Geri bildiriminize verdiğimiz yanıtları doğrudan uygulamada okuyun.";
 "roadmap.sync.icloud.title" = "Tüm Mac’lerinizde notlar";
-"roadmap.sync.icloud.detail" = "iCloud ile diğer Mac’lerinizde aynı notlarla devam edin.";
+"roadmap.sync.icloud.detail" = "iCloud ile diğer Mac’lerinizde aynı notlarla devam edebileceksiniz.";
 "roadmap.backup.title" = "Notları dışa ve içe aktarma";
-"roadmap.backup.detail" = "Notlarınızı bir dosyaya kaydedin ve başka bir Mac’te yeniden yükleyin.";
+"roadmap.backup.detail" = "Notlarınızı bir dosyaya kaydedip başka bir Mac’te yeniden yükleyebileceksiniz.";
 "roadmap.notifications.title" = "Zamanlayıcı uyarıları";
-"roadmap.notifications.detail" = "Başka bir uygulamadayken bile zamanlayıcı bittiğinde bildirim alın.";
+"roadmap.notifications.detail" = "Başka bir uygulamadayken bile zamanlayıcı bittiğinde bildirim alacaksınız.";
 "roadmap.siri-ai.title" = "Siri'ye söylemeniz yeterli";
-"roadmap.siri-ai.detail" = "Uygulamanın adını söylemeseniz de Siri notlarınızı bulur ve zamanlayıcıyı hemen başlatır.";
+"roadmap.siri-ai.detail" = "Uygulamanın adını söylemeseniz de Siri notlarınızı bulacak ve zamanlayıcıyı hemen başlatacak.";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"tip.talks" = "StickyPresenter ile %d sunumu tamamladın";
+"tip.talks" = "StickyPresenter ile %d sunumu tamamladınız";
 
 /* ===== 손쉬운 사용 (VoiceOver 이름 · 음성 명령 단어) ===== */
 "a11y.timer.input" = "Zamanlayıcı süresi";
@@ -361,10 +361,10 @@
 "notes.import.failed.detail" = "StickyPresenter’dan dışa aktarılmış bir not dosyası seçin.";
 "notes.import.nothing" = "İçe aktarılacak yeni bir şey yok — bu dosyadaki notlar zaten ekranda.";
 "plan.buy.lifetime" = "Ömür boyu satın al";
-"plan.buy.monthly" = "Aylık başla";
+"plan.buy.monthly" = "Aylık aboneliği başlat";
 "plan.buy.upgrade" = "Ömür boyu Pro’ya yükselt";
-"plan.buy.weekly" = "Haftalık başla";
-"plan.buy.yearly" = "Yıllık başla";
+"plan.buy.weekly" = "Haftalık aboneliği başlat";
+"plan.buy.yearly" = "Yıllık aboneliği başlat";
 "plan.current" = "Mevcut plan";
 "plan.free.tagline" = "İlk sunumunuz baştan sona yalnızca bu uygulamayla — ücretsiz.";
 "plan.later" = "Şimdi değil";
@@ -372,8 +372,8 @@
 "plan.loadFailed" = "Planlar yüklenemedi. İnternet bağlantınızı kontrol edip yeniden deneyin.";
 "plan.loading" = "Planlar yükleniyor…";
 "plan.plus.chameleon" = "Arkadaki ekrana uyan Bukalemun teması";
-"plan.plus.mirror" = "Prompter camı için ayna görünümlü teleprompter";
-"plan.plus.music" = "Dört ruh halinde arka plan müziği";
+"plan.plus.mirror" = "Teleprompter metnini aynalama (teleprompter camı için)";
+"plan.plus.music" = "Dört farklı atmosferde arka plan müziği";
 "plan.plus.presets" = "Kendi hızlı hazır ayarlarınızı düzenleyin";
 "plan.plus.tagline" = "Sınırsız not ve zamanlayıcı, size ait bir sahnede.";
 "plan.plus.unlimited" = "Sınırsız not ve zamanlayıcı";
@@ -381,16 +381,16 @@
 "plan.price.perWeek" = "%@ / hafta";
 "plan.privacy" = "Gizlilik Politikası";
 "plan.pro.everythingInPlus" = "Plus’taki her şey";
-"plan.pro.remote" = "Tüm kontrolleri açık iPhone kumandası";
+"plan.pro.remote" = "Tüm kontrolleri açık iPhone uzaktan kumandası";
 "plan.pro.shortcuts" = "Kestirmeler ve Siri ile zamanlayıcı, Pomodoro ve not başlatma";
 "plan.pro.tagline" = "Mac’e elinizi sürmeden sunumunuzu yönetin.";
 "plan.pro.timerWindow" = "Ekran paylaşımı ve AirPlay için ayrı pencerede zamanlayıcı";
-"plan.pro.widget" = "Bildirim Merkezi widget’ı";
+"plan.pro.widget" = "Bildirim Merkezi araç takımı";
 "plan.reason.chameleon.note" = "Zamanlayıcı arkasındaki renkleri alır ve her slayta uyum sağlar.";
 "plan.reason.chameleon.title" = "Bukalemun teması Plus ile gelir";
 "plan.reason.mirror.note" = "Metniniz teleprompter camında doğru yönde okunur.";
-"plan.reason.mirror.title" = "Ayna görünümlü teleprompter Plus ile gelir";
-"plan.reason.music.note" = "Dört ruh halinden birini seçin, müzik zamanlayıcınızla birlikte çalsın.";
+"plan.reason.mirror.title" = "Teleprompter metnini aynalama Plus ile gelir";
+"plan.reason.music.note" = "Dört atmosferden birini seçin, müzik zamanlayıcınızla birlikte çalsın.";
 "plan.reason.music.title" = "Arka plan müziği Plus ile gelir";
 "plan.reason.notes.note" = "Plus ile istediğiniz kadar not ekleyebilirsiniz. Ekrandaki notlar olduğu gibi kalır.";
 "plan.reason.notes.title" = "Ücretsiz %d notun hepsi kullanımda";
@@ -412,19 +412,19 @@
 "plan.restore.none" = "Bu Apple Hesabı için satın alma bulunamadı.";
 "plan.settings.earlyUser" = "Her şey ücretsizken de bizimleydiniz; bu yüzden Pro sizde kalıyor.";
 "plan.settings.seePlans" = "Planları gör";
-"plan.showShortTerms" = "Haftalık ve aylığı göster";
+"plan.showShortTerms" = "Haftalık ve aylık planları göster";
 "plan.subtitle" = "Sahneyi kendinize göre kurun, Mac’e dokunmadan yönetin. Yıllık ya da bir kez ödeyip ömür boyu kullanın.";
 "plan.table.chameleon" = "Bukalemun teması";
 "plan.table.hotkeys" = "Klavye kestirmeleri";
 "plan.table.included" = "Dahil";
-"plan.table.mirror" = "Ayna görünümlü teleprompter";
+"plan.table.mirror" = "Teleprompter metnini aynalama";
 "plan.table.music" = "Arka plan müziği";
 "plan.table.notes" = "Yapışkan notlar";
 "plan.table.notesFree" = "%d";
 "plan.table.notIncluded" = "Dahil değil";
 "plan.table.pomodoro" = "Pomodoro";
 "plan.table.presets" = "Hızlı hazır ayar düzenleme";
-"plan.table.remote" = "iPhone kumandası";
+"plan.table.remote" = "iPhone uzaktan kumandası";
 "plan.table.remoteTrial" = "%d kez deneme";
 "plan.table.shortcuts" = "Kestirmeler ve Siri";
 "plan.table.teleprompter" = "Teleprompter";
@@ -434,13 +434,13 @@
 "plan.table.timerWindow" = "Zamanlayıcı penceresi (ekran paylaşımı, AirPlay)";
 "plan.table.title" = "Planları karşılaştırın";
 "plan.table.unlimited" = "Sınırsız";
-"plan.table.widget" = "Bildirim Merkezi widget’ı";
+"plan.table.widget" = "Bildirim Merkezi araç takımı";
 "plan.term.monthly" = "Aylık";
 "plan.term.weekly" = "Haftalık";
 "plan.terms" = "Kullanım Koşulları";
 "plan.tier.free" = "Ücretsiz";
-"remote.problem.trialEnded" = "iPhone kumandasıyla %d ücretsiz sunumun hepsi kullanıldı — Pro ile devam et…";
-"remote.trial.left" = "iPhone kumandasıyla kalan ücretsiz sunum: %d — Pro’yu gör…";
+"remote.problem.trialEnded" = "iPhone uzaktan kumandasıyla %d ücretsiz sunumun hepsi kullanıldı — Pro ile devam et…";
+"remote.trial.left" = "iPhone uzaktan kumandasıyla kalan ücretsiz sunum: %d — Pro’yu gör…";
 "settings.exportNotes" = "Notları dışa aktar…";
 "settings.importNotes" = "Notları içe aktar…";
 "settings.notes" = "Notlar";
@@ -448,13 +448,13 @@
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
 "intent.addNote.title" = "Not ekle";
-"intent.addNote.description" = "Metninle ekrana bir not yapıştırır, uygulamayı öne getirmez.";
+"intent.addNote.description" = "Metninizle ekrana bir not yapıştırır, uygulamayı öne getirmez.";
 "intent.addNote.body" = "Metin";
 "intent.addNote.prompt" = "Nota ne yazayım?";
 "intent.addNote.done" = "Not ekranda.";
 "intent.addNote.summary ${body}" = "Not ekle: ${body}";
 "intent.addNote.short" = "Not ekle";
-"plan.notes.dialog" = "Ücretsiz not sınırına ulaştın. Planlara Mac’inden bakabilirsin.";
+"plan.notes.dialog" = "Ücretsiz not sınırına ulaştınız. Planlara Mac’inizden bakabilirsiniz.";
 "intent.remaining.title" = "Kalan süre";
 "intent.remaining.description" = "Çalışan zamanlayıcıda ne kadar süre kaldığını söyler ve saniye olarak verir.";
 "intent.remaining.running %@ %@" = "“%1$@” için %2$@ kaldı.";
@@ -464,14 +464,14 @@
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
 "timer.share.title" = "Süreyi katılımcıların telefonunda göster";
-"timer.share.help" = "QR kodu okutunca kalan süre telefonda büyük görünür. Duraklatır ya da süreyi değiştirirsen yeniden göster.";
+"timer.share.help" = "QR kodu okutunca kalan süre telefonda büyük görünür. Duraklatır ya da süreyi değiştirirseniz yeniden gösterin.";
 "timer.share.copy" = "Bağlantıyı Kopyala";
 "roadmap.invite.clip.title" = "Süreyi katılımcıların telefonunda göster";
 "roadmap.invite.clip.detail" = "Katılımcılar bağlantıyı ya da QR kodunu açar, kalan süreyi uygulama olmadan büyük görür.";
-"plan.table.hideScript" = "Ekran paylaşırken notları ve metni gizle";
-"plan.reason.hideScript.title" = "Notları ve metni gizleme Pro ile gelir";
-"plan.reason.hideScript.note" = "Sen kendi ekranında görmeye devam edersin, diğerleri görmez.";
-"teleprompter.hide" = "Ekranını paylaşırken veya kaydederken notları ve metni gizler. Toplantı uygulamaları farklı olabilir, başlamadan önce bir kez kontrol et.";
+"plan.table.hideScript" = "Ekran paylaşırken notları ve konuşma metnini gizle";
+"plan.reason.hideScript.title" = "Notları ve konuşma metnini gizleme Pro ile gelir";
+"plan.reason.hideScript.note" = "Siz kendi ekranınızda görmeye devam edersiniz, paylaştığınız kişiler görmez.";
+"teleprompter.hide" = "Ekranınızı paylaşırken veya kaydederken notları ve konuşma metnini gizler. Toplantı uygulamaları farklı olabilir, başlamadan önce bir kez kontrol edin.";
 "plan.table.autoClose" = "Biten zamanlayıcıları 10 saniye sonra kapat";
 "plan.reason.autoClose.title" = "Biten zamanlayıcıları otomatik kapatma Pro ile gelir";
 "plan.reason.autoClose.note" = "Zamanlayıcı bittikten on saniye sonra ekrandan kendiliğinden kaybolur.";
@@ -481,6 +481,6 @@
 "timer.position.center" = "Ortaya taşı";
 "timer.position.bottomLeft" = "Sol alta taşı";
 "timer.position.bottomRight" = "Sağ alta taşı";
-"timer.position.hint" = "Küçük ekran görselinde bir yere tıkla, zamanlayıcı oraya gitsin.";
+"timer.position.hint" = "Küçük ekran görselinde bir yere tıklayın, zamanlayıcı oraya gitsin.";
 "plan.table.positionPad" = "Zamanlayıcıları panelden taşı";
 "plan.reason.positionPad.title" = "Zamanlayıcıları panelden taşıma Pro ile gelir";

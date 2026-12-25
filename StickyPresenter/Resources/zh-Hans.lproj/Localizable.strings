@@ -30,7 +30,7 @@
 "remote.forget.title" = "要忘记所有已配对的遥控器吗？";
 "remote.forget.message" = "已连接的遥控器将断开连接，之后需要重新输入配对码。";
 "remote.forget.confirm" = "忘记";
-"remote.problem.wrongCode" = "数字码不正确，已拒绝 %@ 的连接";
+"remote.problem.wrongCode" = "配对码不正确，已拒绝 %@ 的连接";
 "remote.problem.outdated" = "遥控器 App 版本过旧，已拒绝连接——请在 iPhone 上更新";
 "remote.problem.advertising" = "iPhone 无法找到这台 Mac——打开本地网络设置…";
 
@@ -49,7 +49,7 @@
 "Preview mode" = "预览模式";
 "Edit text" = "编辑文字";
 "Mirror text (for teleprompter glass)" = "镜像文字（用于提词器反射玻璃）";
-"Font" = "字体";
+"Font" = "字号";
 
 /* ===== Sticky note ===== */
 "Lock editing" = "锁定编辑";
@@ -73,7 +73,7 @@
 "Align" = "对齐";
 "Align widget next to the panel" = "将小组件对齐到面板旁边";
 "Window" = "窗口";
-"Open in a window (screen share / AirPlay)" = "在窗口中打开（屏幕共享 / AirPlay）";
+"Open in a window (screen share / AirPlay)" = "在窗口中打开（屏幕共享 / 隔空播放）";
 "Delete timer" = "删除计时器";
 "Reuse this timer with another duration" = "用其他时长重新使用此计时器";
 "Add Timer" = "添加计时器";
@@ -186,14 +186,14 @@
 "teleprompter.speed" = "滚动速度";
 "timer.inputHelp.tooltip" = "查看输入格式";
 "timer.inputHelp.title" = "你可以这样输入";
-"timer.inputHelp.minutes" = "单个数字表示分钟（10 分钟）";
+"timer.inputHelp.minutes" = "只输入数字表示分钟（10 分钟）";
 "timer.inputHelp.colon" = "分:秒（5 分 30 秒）";
 "timer.inputHelp.hms" = "时:分:秒";
 "timer.inputHelp.units" = "带单位（1 小时 20 分钟）";
 "timer.inputHelp.seconds" = "秒（45 秒）";
 "timer.inputHelp.pomodoro" = "专注／休息番茄钟循环";
 "timer.inputHelp.footer" = "点按示例即可填入。计时器最长可设为 99:59:59。";
-"chameleon.permission.title" = "“变色龙”需要屏幕录制权限";
+"chameleon.permission.title" = "“变色龙”需要录屏权限";
 "chameleon.permission.message" = "“变色龙”每秒读取一次计时器后方屏幕的颜色，并让背景与之匹配。图像只用于计算颜色，不会被保存或发送到任何地方。\n\n继续后，macOS 会请求权限。如果你之前拒绝过，请在“系统设置”中开启 StickyPresenter。";
 "chameleon.permission.continue" = "继续";
 "chameleon.permission.openSettings" = "打开系统设置";
@@ -216,15 +216,15 @@
 "guide.notes.1" = "在便签任意位置拖动即可移动，拖动边缘可调整大小。";
 "guide.notes.2" = "鼠标悬停在便签上，会显示颜色、不透明度和字号按钮。";
 "guide.notes.3" = "锁定便签后，演讲时就不会误改内容。";
-"guide.notes.4" = "不小心关掉了便签？用菜单中的“重新打开已关闭的便签”可找回最近 20 个。";
-"guide.notes.5" = "复制讲稿后按 ⌘⌃V，即可变成一张新便签。";
+"guide.notes.4" = "不小心关掉了便签？用菜单中的“重新打开已关闭的便签”可找回最近 20 张。";
+"guide.notes.5" = "拷贝讲稿后按 ⌘⌃V，即可变成一张新便签。";
 "guide.timers.title" = "计时器";
 "guide.timers.summary" = "屏幕一角的小组件帮你随时掌握时间。";
 "guide.timers.1" = "在“计时器”窗口中输入时间并按下回车。输入框旁的问号会列出可用格式。";
 "guide.timers.2" = "没有计时器时，点按一下“快速开始”按钮就能开始。用铅笔图标可修改这些时间。";
 "guide.timers.3" = "“显示／隐藏”可以隐藏小组件，“对齐”可以让小组件整齐排在“计时器”窗口旁边。";
-"guide.timers.4" = "“窗口”会把计时器作为普通窗口打开，这样屏幕共享或 AirPlay 时可以只分享这个窗口。";
-"guide.timers.5" = "主题按钮可在浅色、深色和“变色龙”之间切换，“变色龙”会匹配后方屏幕的颜色。“变色龙”需要屏幕录制权限。";
+"guide.timers.4" = "“窗口”会把计时器作为普通窗口打开，这样屏幕共享或隔空播放时可以只分享这个窗口。";
+"guide.timers.5" = "主题按钮可在浅色、深色和“变色龙”之间切换，“变色龙”会匹配后方屏幕的颜色。“变色龙”需要录屏权限。";
 "guide.timers.6" = "音乐栏可在你准备时播放背景音乐，曲目需要你自己添加到文件夹中。";
 "guide.pomodoro.title" = "番茄钟";
 "guide.pomodoro.summary" = "专注与休息交替进行，直到你停止。";
@@ -233,15 +233,15 @@
 "guide.pomodoro.3" = "在任何地方按 ⌘⌃B，即可开始 25 分钟专注加 5 分钟休息。";
 "guide.teleprompter.title" = "提词器";
 "guide.teleprompter.summary" = "讲稿匀速滚动，让你面对镜头也能照着念。";
-"guide.teleprompter.1" = "复制讲稿后按 ⌘⌃P，即可在提词器中打开。点按铅笔图标可在其中编辑。";
+"guide.teleprompter.1" = "拷贝讲稿后按 ⌘⌃P，即可在提词器中打开。点按铅笔图标可在其中编辑。";
 "guide.teleprompter.2" = "点按“播放”开始滚动，到讲稿末尾会自动停止。";
 "guide.teleprompter.3" = "“镜像”会翻转文字，适用于带反射玻璃的提词器设备。";
 "guide.teleprompter.4" = "速度、字号和镜像设置都会记住，下次直接沿用。";
 "guide.remote.title" = "iPhone 遥控器";
 "guide.remote.summary" = "在台上用 iPhone 开始和停止计时器。";
 "guide.remote.1" = "在 iPhone 上从 App Store 下载“Remote Controller for Sticky”。";
-"guide.remote.2" = "在 App 中选择这台 Mac，然后输入菜单栏 ▸ 遥控器中显示的四位数字码。";
-"guide.remote.3" = "iPhone 和 Mac 需要连接同一个 Wi‑Fi。首次配对后，之后无需再输入码即可连接。";
+"guide.remote.2" = "在 App 中选择这台 Mac，然后输入菜单栏 ▸ 遥控器中显示的四位配对码。";
+"guide.remote.3" = "iPhone 和 Mac 需要连接同一个 Wi‑Fi。首次配对后，无需再输入配对码即可连接。";
 "guide.remote.4" = "多个遥控器可以同时控制一台 Mac，演讲者和舞台监督都能使用。";
 "guide.shortcuts.title" = "快捷键";
 "guide.shortcuts.summary" = "无论其他 App 在最前面，还是你正在演示，这些快捷键都能使用。";
@@ -264,7 +264,7 @@
 "onboarding.launch.title" = "演讲前就准备好";
 "onboarding.launch.body" = "登录时自动打开 StickyPresenter，这样你一上台，便签和计时器就已经就位。";
 "onboarding.launch.later" = "你可以随时在“设置”中更改。";
-"onboarding.back" = "返回";
+"onboarding.back" = "上一步";
 "onboarding.openGuide" = "打开使用指南";
 "onboarding.start" = "开始使用";
 "onboarding.page" = "第 %d 页，共 %d 页";
@@ -301,7 +301,7 @@
 "roadmap.a11y.voiceover.detail" = "旁白会按合理的顺序朗读每张便签和每个按钮。";
 "roadmap.a11y.contrast.title" = "更易辨认的颜色";
 "roadmap.a11y.contrast.detail" = "即使开启“增强对比度”或有色觉障碍，便签颜色也依然容易区分。";
-"roadmap.a11y.motion.title" = "减少动态效果";
+"roadmap.a11y.motion.title" = "减弱动态效果";
 "roadmap.a11y.motion.detail" = "开启“减弱动态效果”后，动画会更平缓。";
 "roadmap.lang.more.title" = "更多语言";
 "roadmap.lang.more.detail" = "支持更多语言，不再只有英语和韩语。";
@@ -316,7 +316,7 @@
 "roadmap.notifications.title" = "计时器提醒";
 "roadmap.notifications.detail" = "计时器结束时发送通知，即使你正在使用其他 App。";
 "roadmap.siri-ai.title" = "直接对 Siri 说";
-"roadmap.siri-ai.detail" = "不用说出应用名称，Siri 也能找到你的便签并立即开始计时。";
+"roadmap.siri-ai.detail" = "不用说出 App 名称，Siri 也能找到你的便签并立即开始计时。";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
 "tip.talks" = "你已经用 StickyPresenter 完成了 %d 场演讲";
@@ -336,7 +336,7 @@
 "a11y.input.minus30" = "减30秒";
 "a11y.input.plus30" = "加30秒";
 "a11y.input.theme" = "主题";
-"a11y.input.size" = "尺寸 %@";
+"a11y.input.size" = "大小 %@";
 "a11y.input.delete" = "删除";
 "a11y.input.presets" = "预设";
 "a11y.input.music" = "音乐";
@@ -382,7 +382,7 @@
 "plan.privacy" = "隐私政策";
 "plan.pro.everythingInPlus" = "Plus 的全部功能";
 "plan.pro.remote" = "iPhone 遥控器（遥控器 App 的全部操作）";
-"plan.pro.shortcuts" = "用快捷指令和 Siri 开始计时器、番茄钟和便签";
+"plan.pro.shortcuts" = "用快捷指令和 Siri 启动计时器、番茄钟，新建便签";
 "plan.pro.tagline" = "手不碰 Mac，也能掌控演讲。";
 "plan.pro.timerWindow" = "计时器独立窗口，用于屏幕共享和隔空播放";
 "plan.pro.widget" = "通知中心小组件";
@@ -398,7 +398,7 @@
 "plan.reason.presets.title" = "编辑快速预设需要 Plus";
 "plan.reason.remote.note" = "Pro 不限次数，站在讲台上就能操控计时器，不必走回 Mac。";
 "plan.reason.remote.title" = "你已用 iPhone 掌控了 %d 场演讲";
-"plan.reason.shortcuts.note" = "一句话或一个快捷指令，即可开始计时器、番茄钟或便签。";
+"plan.reason.shortcuts.note" = "一句话或一个快捷指令，即可启动计时器、番茄钟或新建便签。";
 "plan.reason.shortcuts.title" = "快捷指令和 Siri 需要 Pro";
 "plan.reason.talks.note" = "升级 Plus，便签和计时器想开多少就开多少，舞台按你的演讲来布置。";
 "plan.reason.talks.title" = "你已经 %d 次准时讲完";
@@ -412,7 +412,7 @@
 "plan.restore.none" = "未找到此 Apple 账户的购买记录。";
 "plan.settings.earlyUser" = "你从全部免费时就在使用，Pro 将继续为你保留。";
 "plan.settings.seePlans" = "查看方案";
-"plan.showShortTerms" = "查看按周和按月";
+"plan.showShortTerms" = "查看按周和按月方案";
 "plan.subtitle" = "按你的方式布置舞台，无需触碰 Mac 就能掌控全场。可选按年订阅或一次买断。";
 "plan.table.chameleon" = "变色龙主题";
 "plan.table.hotkeys" = "键盘快捷键";
@@ -464,10 +464,10 @@
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
 "timer.share.title" = "在参与者手机上显示剩余时间";
-"timer.share.help" = "扫描二维码，参与者手机上就会大大地显示剩余时间。暂停或调整时间后，请再展示一次。";
-"timer.share.copy" = "复制链接";
+"timer.share.help" = "扫描二维码，参与者手机上就会以大字显示剩余时间。暂停或调整时间后，请再展示一次。";
+"timer.share.copy" = "拷贝链接";
 "roadmap.invite.clip.title" = "在参与者手机上显示剩余时间";
-"roadmap.invite.clip.detail" = "参与者打开链接或扫描二维码，无需 App 就能大大地看到剩余时间。";
+"roadmap.invite.clip.detail" = "参与者打开链接或扫描二维码，无需 App 就能以大字查看剩余时间。";
 "plan.table.hideScript" = "屏幕共享时隐藏便签和讲稿";
 "plan.reason.hideScript.title" = "隐藏便签和讲稿需要 Pro";
 "plan.reason.hideScript.note" = "你自己的屏幕上照常显示，对方看不到。";

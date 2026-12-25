@@ -49,7 +49,7 @@
 "Preview mode" = "Forhåndsvisning";
 "Edit text" = "Rediger tekst";
 "Mirror text (for teleprompter glass)" = "Spejlvend tekst (til teleprompterglas)";
-"Font" = "Skrifttype";
+"Font" = "Tekst";
 
 /* ===== Sticky note ===== */
 "Lock editing" = "Lås redigering";
@@ -120,8 +120,8 @@
 "mood.calm" = "Ro";
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Energi";
-"mood.focus.hint" = "Jævn instrumentalmusik – til dybt arbejde og øvning";
-"mood.calm.hint" = "Ambient og solopiano – til at falde til ro før et oplæg";
+"mood.focus.hint" = "Jævn instrumentalmusik – til fordybelse og øvning";
+"mood.calm.hint" = "Ambient og solopiano – til at falde til ro før en præsentation";
 "mood.jazz.hint" = "Cafejazz og bossa nova – til afslappede lokaler og samtaler";
 "mood.upbeat.hint" = "Let pop og funk – til opvarmning og pauser";
 "Play music" = "Afspil musik";
@@ -153,18 +153,18 @@
 "menu.settings" = "⚙️ Indstillinger…";
 "alert.ok" = "OK";
 "alert.notesCorrupt.title" = "Dine gemte sedler kunne ikke læses";
-"alert.notesCorrupt.message" = "Sedlernes fil er beskadiget, så StickyPresenter starter tomt. Den oprindelige fil er gemt som %@. Hvis du har brug for at få den gendannet, så send den til udvikleren.";
+"alert.notesCorrupt.message" = "Filen med dine sedler er beskadiget, så StickyPresenter starter tomt. Den oprindelige fil er gemt som %@. Hvis du har brug for at få den gendannet, så send den til udvikleren.";
 "alert.notesCorrupt.reveal" = "Vis i Finder";
 "window.guide" = "Brugervejledning til StickyPresenter";
 "settings.general" = "Generelt";
 "settings.launchAtLogin" = "Åbn ved login";
-"settings.launchAtLogin.failed" = "Login-emnet kunne ikke ændres: %@";
+"settings.launchAtLogin.failed" = "Loginemnet kunne ikke ændres: %@";
 "settings.launchAtLogin.approval" = "Tillad StickyPresenter i Systemindstillinger ▸ Generelt ▸ Loginemner.";
 "settings.defaultColor" = "Farve til nye sedler";
 "settings.help" = "Hjælp";
 "settings.showGuide" = "Åbn brugervejledningen";
 "settings.openSupport" = "Åbn supportsiden";
-"settings.revealNotes" = "Vis sedlernes fil";
+"settings.revealNotes" = "Vis fil med sedler";
 "settings.revealNotes.help" = "Sedlerne gemmes kun på denne Mac. Brug filen til at tage backup eller flytte dem til en anden Mac.";
 "settings.version" = "Version";
 "colorName.yellow" = "Gul";
@@ -212,7 +212,7 @@
 "guide.welcome.3" = "Sedler gemmes på denne Mac, mens du skriver, og dukker op samme sted næste gang.";
 "guide.welcome.4" = "Åbn guiden igen når som helst fra menulinjen ▸ Hjælp ▸ Brugervejledning.";
 "guide.notes.title" = "Sedler";
-"guide.notes.summary" = "Fastgør dit manuskript eller dine påmindelser oven på dine slides.";
+"guide.notes.summary" = "Fastgør dit manuskript eller dine noter oven på dine slides.";
 "guide.notes.1" = "Træk hvor som helst på en seddel for at flytte den. Træk i kanten for at ændre størrelsen.";
 "guide.notes.2" = "Hold musen over en seddel for at se knapperne til farve, gennemsigtighed og tekststørrelse.";
 "guide.notes.3" = "Lås en seddel, så intet ændres ved et uheld, mens du præsenterer.";
@@ -222,20 +222,20 @@
 "guide.timers.summary" = "Hold øje med tiden med en lille widget i hjørnet.";
 "guide.timers.1" = "Skriv en tid i vinduet Timere, og tryk på Retur. Spørgsmålstegnet ved siden af feltet viser formaterne.";
 "guide.timers.2" = "Når der ikke er nogen timere, starter ét klik på en Hurtigstart-knap en timer. Brug blyanten til at ændre tiderne.";
-"guide.timers.3" = "Vis/Skjul og Juster skjuler en widget eller stiller widgets op ved siden af vinduet Timere.";
-"guide.timers.4" = "Vindue åbner timeren som et almindeligt vindue, så du kan dele kun det vindue via skærmdeling eller AirPlay.";
+"guide.timers.3" = "Med knapperne Vis/Skjul og Juster skjuler du en widget eller stiller widgets pænt op ved siden af vinduet Timere.";
+"guide.timers.4" = "Knappen Vindue åbner timeren som et almindeligt vindue, så du kan dele kun det vindue via skærmdeling eller AirPlay.";
 "guide.timers.5" = "Temaknappen skifter mellem lyst, mørkt og Kamæleon, som tilpasser sig skærmen bagved. Kamæleon kræver tilladelse til skærmoptagelse.";
 "guide.timers.6" = "Musiklinjen afspiller baggrundsmusik, mens du forbereder dig. Du lægger selv numrene i en mappe.";
 "guide.pomodoro.title" = "Pomodoro";
 "guide.pomodoro.summary" = "Skift mellem fokus og pause, indtil du stopper.";
 "guide.pomodoro.1" = "Skriv fokus- og pausetid med en skråstreg, som 25/5 eller 50m/10m, for at starte en pomodoro.";
-"guide.pomodoro.2" = "Der lyder en forskellig klang ved hvert skift, og widgetten bliver rød ved fokus og grøn ved pause.";
+"guide.pomodoro.2" = "Hvert skift har sin egen lyd, og widgetten bliver rød under fokus og grøn under pause.";
 "guide.pomodoro.3" = "Tryk på ⌘⌃B hvor som helst for at starte 25 minutters fokus med 5 minutters pauser.";
 "guide.teleprompter.title" = "Teleprompter";
 "guide.teleprompter.summary" = "Dit manuskript ruller i et jævnt tempo, så du kan læse, mens du ser ind i kameraet.";
 "guide.teleprompter.1" = "Kopiér dit manuskript, og tryk på ⌘⌃P for at åbne det i teleprompteren. Brug blyanten til at redigere det der.";
 "guide.teleprompter.2" = "Tryk på Afspil for at starte rulningen. Den stopper af sig selv, når manuskriptet er slut.";
-"guide.teleprompter.3" = "Spejlvend vender teksten til teleprompterudstyr med reflekterende glas.";
+"guide.teleprompter.3" = "Knappen Spejlvend vender teksten om til teleprompterudstyr med reflekterende glas.";
 "guide.teleprompter.4" = "Hastighed, tekststørrelse og spejlvending huskes til næste gang.";
 "guide.remote.title" = "iPhone-fjernbetjening";
 "guide.remote.summary" = "Start og stop timere fra din iPhone på scenen.";
@@ -243,10 +243,10 @@
 "guide.remote.2" = "Vælg denne Mac i appen, og indtast den firecifrede kode fra menulinjen ▸ Fjernbetjening.";
 "guide.remote.3" = "Din iPhone og Mac skal være på samme Wi‑Fi. Efter første gang forbinder de uden kode.";
 "guide.remote.4" = "Flere fjernbetjeninger kan styre én Mac, så både taler og scenechef kan bruge den.";
-"guide.shortcuts.title" = "Genveje";
-"guide.shortcuts.summary" = "De virker overalt, selv når et andet program er forrest, eller du er midt i en præsentation.";
-"guide.shortcuts.taken" = "Bruges af et andet program";
-"guide.shortcuts.note" = "Hold Kommando (⌘) og Control (⌃) nede samtidig. En genvej markeret “Bruges af et andet program” virker igen, når det program afsluttes.";
+"guide.shortcuts.title" = "Tastaturgenveje";
+"guide.shortcuts.summary" = "De virker overalt, selv når en anden app er forrest, eller du er midt i en præsentation.";
+"guide.shortcuts.taken" = "Bruges af en anden app";
+"guide.shortcuts.note" = "Hold Kommando (⌘) og Control (⌃) nede samtidig. En genvej markeret “Bruges af en anden app” virker igen, når den app afsluttes.";
 "guide.support" = "Supportside";
 "guide.next" = "Næste";
 "guide.done" = "Kom i gang";
@@ -256,10 +256,10 @@
 
 /* Onboarding (first launch) */
 "onboarding.window" = "Velkommen til StickyPresenter";
-"onboarding.menubar.title" = "StickyPresenter bor i din menulinje";
+"onboarding.menubar.title" = "StickyPresenter ligger i din menulinje";
 "onboarding.menubar.body" = "Der er intet ikon i Dock. Sedler, timere, teleprompter og indstillinger ligger i seddelikonet øverst til højre på skærmen.";
 "onboarding.menubar.icon" = "Led efter dette ikon i menulinjen";
-"onboarding.hotkeys.title" = "Taster, der virker under dit oplæg";
+"onboarding.hotkeys.title" = "Taster, der virker under din præsentation";
 "onboarding.hotkeys.body" = "Disse genveje virker, selv når Keynote eller PowerPoint er i fuld skærm, uden at du forlader dine slides.";
 "onboarding.launch.title" = "Klar, før du præsenterer";
 "onboarding.launch.body" = "Åbn StickyPresenter ved login, så dine sedler og timere allerede venter, når du går på scenen.";
@@ -300,7 +300,7 @@
 "roadmap.a11y.voiceover.title" = "Bedre understøttelse af VoiceOver";
 "roadmap.a11y.voiceover.detail" = "VoiceOver læser hver seddel og knap op i en fornuftig rækkefølge.";
 "roadmap.a11y.contrast.title" = "Farver, der er lettere at se";
-"roadmap.a11y.contrast.detail" = "Seddelfarverne er stadig lette at skelne, også med Øg kontrast eller farveblindhed.";
+"roadmap.a11y.contrast.detail" = "Seddelfarverne er stadig lette at skelne, også med Forøg kontrast eller farveblindhed.";
 "roadmap.a11y.motion.title" = "Reduceret bevægelse";
 "roadmap.a11y.motion.detail" = "Når Reducer bevægelse er slået til, bliver animationerne roligere.";
 "roadmap.lang.more.title" = "Flere sprog";
@@ -310,16 +310,16 @@
 "roadmap.feedback.reply.title" = "Svar på din feedback";
 "roadmap.feedback.reply.detail" = "Læs vores svar på din feedback direkte i appen.";
 "roadmap.sync.icloud.title" = "Sedler på alle dine Mac’er";
-"roadmap.sync.icloud.detail" = "Fortsæt med de samme sedler på dine andre Mac’er via iCloud.";
+"roadmap.sync.icloud.detail" = "Du vil kunne fortsætte med de samme sedler på dine andre Mac’er via iCloud.";
 "roadmap.backup.title" = "Eksportér og importér sedler";
-"roadmap.backup.detail" = "Gem dine sedler i en fil, og indlæs dem igen på en anden Mac.";
-"roadmap.notifications.title" = "Timeradvarsler";
-"roadmap.notifications.detail" = "Få en notifikation, når en timer slutter, også mens du er i et andet program.";
+"roadmap.backup.detail" = "Du vil kunne gemme dine sedler i en fil og indlæse dem igen på en anden Mac.";
+"roadmap.notifications.title" = "Timernotifikationer";
+"roadmap.notifications.detail" = "Du vil kunne få en notifikation, når en timer slutter, også mens du er i en anden app.";
 "roadmap.siri-ai.title" = "Bare spørg Siri";
 "roadmap.siri-ai.detail" = "Siri finder dine sedler og starter timere med det samme, også selvom du ikke siger appens navn.";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"tip.talks" = "Du har gennemført %d oplæg med StickyPresenter";
+"tip.talks" = "Du har gennemført %d præsentationer med StickyPresenter";
 
 /* ===== 손쉬운 사용 (VoiceOver 이름 · 음성 명령 단어) ===== */
 "a11y.timer.input" = "Timerens varighed";
@@ -329,7 +329,7 @@
 "a11y.timer.remaining" = "%@ tilbage";
 "a11y.timer.finished" = "Tiden er gået";
 "a11y.timer.almostUp" = "Næsten slut";
-"a11y.preset.field" = "Forvalgets varighed";
+"a11y.preset.field" = "Forudindstillingens varighed";
 "a11y.music.volume" = "Musiklydstyrke";
 "a11y.music.more" = "Flere musikvalg";
 "a11y.input.start" = "Start";
@@ -338,19 +338,19 @@
 "a11y.input.theme" = "Tema";
 "a11y.input.size" = "Størrelse %@";
 "a11y.input.delete" = "Slet";
-"a11y.input.presets" = "Forvalg";
+"a11y.input.presets" = "Forudindstillinger";
 "a11y.input.music" = "Musik";
 "a11y.input.more" = "Mere";
 "a11y.input.color" = "Farve";
-"a11y.input.opacity" = "Opacitet";
+"a11y.input.opacity" = "Gennemsigtighed";
 "a11y.input.smaller" = "Mindre";
 "a11y.input.larger" = "Større";
 "a11y.input.lock" = "Lås";
 "a11y.input.unlock" = "Lås op";
 "a11y.input.rewind" = "Til start";
-"a11y.input.mirror" = "Spejl";
+"a11y.input.mirror" = "Spejlvend";
 "a11y.input.edit" = "Rediger";
-"a11y.input.preview" = "Eksempel";
+"a11y.input.preview" = "Forhåndsvisning";
 "a11y.input.speed" = "Hastighed";
 
 /* ===== Plus · Pro ===== */
@@ -360,15 +360,15 @@
 "notes.import.failed" = "Sedlerne kunne ikke importeres";
 "notes.import.failed.detail" = "Vælg en fil med sedler, der er eksporteret fra StickyPresenter.";
 "notes.import.nothing" = "Intet nyt at importere – sedlerne i filen er allerede på skærmen.";
-"plan.buy.lifetime" = "Køb for altid";
-"plan.buy.monthly" = "Start månedligt";
-"plan.buy.upgrade" = "Opgrader til Pro for altid";
-"plan.buy.weekly" = "Start ugentligt";
-"plan.buy.yearly" = "Start årligt";
+"plan.buy.lifetime" = "Køb livstidsadgang";
+"plan.buy.monthly" = "Start månedsabonnement";
+"plan.buy.upgrade" = "Opgrader til Pro med livstidsadgang";
+"plan.buy.weekly" = "Start ugeabonnement";
+"plan.buy.yearly" = "Start årsabonnement";
 "plan.current" = "Nuværende abonnement";
 "plan.free.tagline" = "Din første præsentation fra start til slut med kun denne app – gratis.";
 "plan.later" = "Ikke nu";
-"plan.legal.subscription" = "Abonnementer fornyes automatisk til samme pris, medmindre de opsiges senest 24 timer før periodens udløb, og opkræves via din Apple-konto. Nye årlige abonnenter kan få et første år med rabat, som derefter fornyes til normalpris. Administrer eller opsig i indstillingerne for din App Store-konto. »For altid« er et engangskøb, ikke et abonnement.";
+"plan.legal.subscription" = "Abonnementer fornyes automatisk til samme pris, medmindre de opsiges senest 24 timer før periodens udløb, og opkræves via din Apple-konto. Nye årsabonnenter kan få et første år med rabat, som derefter fornyes til normalpris. Administrer eller opsig i indstillingerne for din App Store-konto. Livstidsadgang er et engangskøb, ikke et abonnement.";
 "plan.loadFailed" = "Abonnementerne kunne ikke indlæses. Tjek din internetforbindelse, og prøv igen.";
 "plan.loading" = "Indlæser abonnementer…";
 "plan.plus.chameleon" = "Kamæleon-tema, der matcher skærmen bagved";
@@ -381,14 +381,14 @@
 "plan.price.perWeek" = "%@ / uge";
 "plan.privacy" = "Privatlivspolitik";
 "plan.pro.everythingInPlus" = "Alt i Plus";
-"plan.pro.remote" = "iPhone-fjernbetjening med alle betjeninger";
-"plan.pro.shortcuts" = "Start timere, Pomodoro og sedler med Genveje og Siri";
-"plan.pro.tagline" = "Styr din præsentation uden at lægge en hånd på din Mac.";
+"plan.pro.remote" = "iPhone-fjernbetjening med alle funktioner";
+"plan.pro.shortcuts" = "Start timere, pomodoroer og sedler med Genveje og Siri";
+"plan.pro.tagline" = "Styr din præsentation uden at røre din Mac.";
 "plan.pro.timerWindow" = "Timer i eget vindue til skærmdeling og AirPlay";
 "plan.pro.widget" = "Widget i Notifikationscenter";
-"plan.reason.chameleon.note" = "Timeren tager farverne bag sig og glider ind i ethvert dias.";
+"plan.reason.chameleon.note" = "Timeren tager farve efter skærmen bagved og falder naturligt ind på ethvert slide.";
 "plan.reason.chameleon.title" = "Kamæleon-temaet følger med Plus";
-"plan.reason.mirror.note" = "Dit manuskript kan læses rigtigt på teleprompterglasset.";
+"plan.reason.mirror.note" = "Dit manuskript vender rigtigt på teleprompterglasset.";
 "plan.reason.mirror.title" = "Spejlvendt teleprompter følger med Plus";
 "plan.reason.music.note" = "Vælg en af fire stemninger, og lad musikken spille sammen med din timer.";
 "plan.reason.music.title" = "Baggrundsmusik følger med Plus";
@@ -396,9 +396,9 @@
 "plan.reason.notes.title" = "Du bruger alle %d gratis sedler";
 "plan.reason.presets.note" = "Gør dine mest brugte præsentationslængder til knapper, der starter med ét klik.";
 "plan.reason.presets.title" = "Redigering af hurtige forudindstillinger følger med Plus";
-"plan.reason.remote.note" = "Med Pro uden grænse: styr timeren fra talerstolen uden at gå tilbage til din Mac.";
+"plan.reason.remote.note" = "Med Pro er der ingen grænse: Styr timeren fra talerstolen uden at gå tilbage til din Mac.";
 "plan.reason.remote.title" = "Du har styret %d præsentationer fra din iPhone";
-"plan.reason.shortcuts.note" = "Start en timer, en Pomodoro eller en seddel med én sætning eller én genvej.";
+"plan.reason.shortcuts.note" = "Start en timer, en pomodoro eller en seddel med én sætning eller én genvej.";
 "plan.reason.shortcuts.title" = "Genveje og Siri følger med Pro";
 "plan.reason.talks.note" = "Med Plus viser du så mange sedler og timere, du vil, og indretter scenen efter din præsentation.";
 "plan.reason.talks.title" = "Du har holdt tiden i %d præsentationer";
@@ -428,7 +428,7 @@
 "plan.table.remoteTrial" = "%d gratis præsentationer";
 "plan.table.shortcuts" = "Genveje og Siri";
 "plan.table.teleprompter" = "Teleprompter";
-"plan.table.themes" = "Temaerne System, Lys og Mørk";
+"plan.table.themes" = "Temaerne System, Lyst og Mørkt";
 "plan.table.timers" = "Nedtællingstimere";
 "plan.table.timersFree" = "%d";
 "plan.table.timerWindow" = "Timervindue (skærmdeling, AirPlay)";
@@ -441,21 +441,21 @@
 "plan.tier.free" = "Gratis";
 "remote.problem.trialEnded" = "Alle %d gratis præsentationer med iPhone-fjernbetjeningen er brugt – Fortsæt med Pro…";
 "remote.trial.left" = "Gratis præsentationer med iPhone-fjernbetjeningen tilbage: %d – Se Pro…";
-"settings.exportNotes" = "Eksporter sedler…";
-"settings.importNotes" = "Importer sedler…";
+"settings.exportNotes" = "Eksportér sedler…";
+"settings.importNotes" = "Importér sedler…";
 "settings.notes" = "Sedler";
-"plan.shortcuts.dialog" = "Start fra Genveje og Siri følger med StickyPresenter Pro. Kig på din Mac.";
+"plan.shortcuts.dialog" = "Med StickyPresenter Pro kan du starte fra Genveje og Siri. Kig på din Mac.";
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
-"intent.addNote.title" = "Tilføj note";
-"intent.addNote.description" = "Sætter en note med din tekst på skærmen uden at hente appen frem.";
+"intent.addNote.title" = "Tilføj seddel";
+"intent.addNote.description" = "Sætter en seddel med din tekst på skærmen uden at hente appen frem.";
 "intent.addNote.body" = "Tekst";
-"intent.addNote.prompt" = "Hvad skal der stå på noten?";
-"intent.addNote.done" = "Din note er på skærmen.";
-"intent.addNote.summary ${body}" = "Tilføj note: ${body}";
-"intent.addNote.short" = "Tilføj note";
-"plan.notes.dialog" = "Du har nået grænsen for gratis noter. Se abonnementerne på din Mac.";
-"intent.remaining.title" = "Resterende tid";
+"intent.addNote.prompt" = "Hvad skal der stå på sedlen?";
+"intent.addNote.done" = "Din seddel er på skærmen.";
+"intent.addNote.summary ${body}" = "Tilføj seddel: ${body}";
+"intent.addNote.short" = "Tilføj seddel";
+"plan.notes.dialog" = "Du har nået grænsen for gratis sedler. Se abonnementerne på din Mac.";
+"intent.remaining.title" = "Tid tilbage";
 "intent.remaining.description" = "Fortæller, hvor meget tid den kørende timer har tilbage, og returnerer det i sekunder.";
 "intent.remaining.running %@ %@" = "Der er %2$@ tilbage på “%1$@”.";
 "intent.remaining.paused %@ %@" = "“%1$@” er sat på pause med %2$@ tilbage.";
@@ -463,17 +463,17 @@
 "intent.remaining.short" = "Tid tilbage";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "Tiden på deltagernes telefoner";
+"timer.share.title" = "Vis tiden på deltagernes telefoner";
 "timer.share.help" = "Scan QR-koden for at se den resterende tid i stort format på en telefon. Hvis du sætter på pause eller ændrer tiden, så vis den igen.";
 "timer.share.copy" = "Kopiér link";
-"roadmap.invite.clip.title" = "Tiden på deltagernes telefoner";
+"roadmap.invite.clip.title" = "Vis tiden på deltagernes telefoner";
 "roadmap.invite.clip.detail" = "Deltagerne åbner et link eller en QR-kode og ser den resterende tid i stort format uden appen.";
 "plan.table.hideScript" = "Skjul sedler og manuskript ved skærmdeling";
-"plan.reason.hideScript.title" = "Skjulte sedler og manuskript følger med Pro";
+"plan.reason.hideScript.title" = "Med Pro kan du skjule sedler og manuskript ved skærmdeling";
 "plan.reason.hideScript.note" = "Du ser dem stadig på din skærm. Det gør de andre ikke.";
 "teleprompter.hide" = "Skjuler sedler og manuskript, når du deler eller optager skærmen. Mødeapps kan være forskellige, så tjek det én gang, før du starter.";
 "plan.table.autoClose" = "Luk færdige timere efter 10 sekunder";
-"plan.reason.autoClose.title" = "Automatisk lukning af timere følger med Pro";
+"plan.reason.autoClose.title" = "Automatisk lukning af færdige timere følger med Pro";
 "plan.reason.autoClose.note" = "Ti sekunder efter at timeren er færdig, forsvinder den af sig selv fra skærmen.";
 "timer.position" = "Timervinduets placering";
 "timer.position.topLeft" = "Flyt til øverste venstre hjørne";
@@ -483,4 +483,4 @@
 "timer.position.bottomRight" = "Flyt til nederste højre hjørne";
 "timer.position.hint" = "Klik på et sted på den lille skærm, så flytter timeren sig derhen.";
 "plan.table.positionPad" = "Flyt timere fra panelet";
-"plan.reason.positionPad.title" = "At flytte timere fra panelet følger med Pro";
+"plan.reason.positionPad.title" = "Med Pro kan du flytte timere fra panelet";

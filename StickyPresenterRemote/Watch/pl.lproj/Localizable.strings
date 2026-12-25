@@ -5,8 +5,8 @@
 "5분 남았어요" = "Zostało 5 minut";
 "1분 남았어요" = "Została 1 minuta";
 "시간이 다 됐어요" = "Czas minął";
-"5분 남으면 진동" = "Wibracja przy 5 min";
-"1분 남으면 진동" = "Wibracja przy 1 min";
+"5분 남으면 진동" = "Wibracja 5 min przed końcem";
+"1분 남으면 진동" = "Wibracja 1 min przed końcem";
 "끝나면 진동" = "Wibracja na koniec";
 "30초 빼기" = "Odejmij 30 sekund";
 "30초 더하기" = "Dodaj 30 sekund";

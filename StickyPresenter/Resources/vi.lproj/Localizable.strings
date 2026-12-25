@@ -31,7 +31,7 @@
 "remote.forget.message" = "Các điều khiển từ xa đang kết nối sẽ bị ngắt và cần nhập lại mã ghép nối.";
 "remote.forget.confirm" = "Quên";
 "remote.problem.wrongCode" = "Đã từ chối %@: mã không đúng";
-"remote.problem.outdated" = "Đã từ chối ứng dụng điều khiển phiên bản cũ — hãy cập nhật trên iPhone";
+"remote.problem.outdated" = "Đã từ chối ứng dụng điều khiển từ xa phiên bản cũ — hãy cập nhật trên iPhone";
 "remote.problem.advertising" = "iPhone không tìm thấy máy Mac này — Mở cài đặt Mạng cục bộ…";
 
 /* ===== Alerts ===== */
@@ -47,9 +47,9 @@
 "teleprompter.placeholder" = "Dán kịch bản của bạn vào đây...\n\nMáy nhắc chữ sẽ tự cuộn văn bản.\n\nDùng các nút để chỉnh tốc độ và cỡ chữ.";
 "📺 TELEPROMPTER" = "📺 MÁY NHẮC CHỮ";
 "Preview mode" = "Chế độ xem trước";
-"Edit text" = "Sửa văn bản";
+"Edit text" = "Sửa kịch bản";
 "Mirror text (for teleprompter glass)" = "Lật gương văn bản (cho kính máy nhắc chữ)";
-"Font" = "Phông chữ";
+"Font" = "Cỡ chữ";
 
 /* ===== Sticky note ===== */
 "Lock editing" = "Khóa chỉnh sửa";
@@ -81,8 +81,8 @@
 "Close" = "Đóng";
 "timer.theme" = "Chủ đề: %@";
 "timer.widgetSize" = "Kích thước widget: %@ (%dpt)";
-"timer.restartAs" = "Bắt đầu lại bộ hẹn giờ này thành %@";
-"timer.next.title" = "Hẹn giờ tiếp theo";
+"timer.restartAs" = "Chạy lại bộ hẹn giờ này với %@";
+"timer.next.title" = "Bộ hẹn giờ tiếp theo";
 "timer.again" = "Chạy lại %@";
 "timer.next.dismiss" = "Đóng lựa chọn";
 
@@ -120,7 +120,7 @@
 "mood.calm" = "Thư giãn";
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Sôi động";
-"mood.focus.hint" = "Nhạc không lời đều đặn — để làm việc sâu và tập dượt";
+"mood.focus.hint" = "Nhạc không lời đều đặn — để tập trung cao độ và tập dượt";
 "mood.calm.hint" = "Nhạc ambient và piano độc tấu — để thả lỏng trước buổi nói";
 "mood.jazz.hint" = "Jazz quán cà phê và bossa nova — cho không gian thoải mái, trò chuyện";
 "mood.upbeat.hint" = "Pop nhẹ và funk — để khởi động và giờ giải lao";
@@ -159,7 +159,7 @@
 "settings.general" = "Chung";
 "settings.launchAtLogin" = "Mở khi đăng nhập";
 "settings.launchAtLogin.failed" = "Không thể đổi mục đăng nhập: %@";
-"settings.launchAtLogin.approval" = "Hãy cho phép StickyPresenter trong Cài đặt hệ thống ▸ Chung ▸ Mục đăng nhập.";
+"settings.launchAtLogin.approval" = "Hãy cho phép StickyPresenter trong Cài đặt hệ thống ▸ Cài đặt chung ▸ Mục đăng nhập.";
 "settings.defaultColor" = "Màu ghi chú mới";
 "settings.help" = "Trợ giúp";
 "settings.showGuide" = "Mở hướng dẫn sử dụng";
@@ -186,7 +186,7 @@
 "teleprompter.speed" = "Tốc độ cuộn";
 "timer.inputHelp.tooltip" = "Hiện các định dạng nhập";
 "timer.inputHelp.title" = "Bạn có thể nhập";
-"timer.inputHelp.minutes" = "Một số nghĩa là số phút (10 phút)";
+"timer.inputHelp.minutes" = "Chỉ nhập số thì tính theo phút (10 phút)";
 "timer.inputHelp.colon" = "Phút:giây (5 phút 30 giây)";
 "timer.inputHelp.hms" = "Giờ:phút:giây";
 "timer.inputHelp.units" = "Kèm đơn vị (1 giờ 20 phút)";
@@ -222,20 +222,20 @@
 "guide.timers.summary" = "Theo dõi thời gian bằng một widget nhỏ ở góc màn hình.";
 "guide.timers.1" = "Nhập thời gian trong cửa sổ Bộ hẹn giờ rồi nhấn Return. Dấu hỏi cạnh ô nhập liệt kê các định dạng.";
 "guide.timers.2" = "Khi chưa có bộ hẹn giờ, chỉ cần nhấp một nút Bắt đầu nhanh là chạy. Dùng biểu tượng bút chì để đổi các mốc đó.";
-"guide.timers.3" = "Hiện/Ẩn và Căn chỉnh sẽ ẩn một widget hoặc xếp các widget cạnh cửa sổ Bộ hẹn giờ.";
-"guide.timers.4" = "Cửa sổ mở bộ hẹn giờ thành một cửa sổ thông thường, nên bạn có thể chỉ chia sẻ cửa sổ đó qua chia sẻ màn hình hoặc AirPlay.";
+"guide.timers.3" = "Nút Hiện/Ẩn và Căn chỉnh dùng để ẩn widget hoặc xếp gọn các widget cạnh cửa sổ Bộ hẹn giờ.";
+"guide.timers.4" = "Nút Cửa sổ mở bộ hẹn giờ thành một cửa sổ thông thường, nên bạn có thể chỉ chia sẻ cửa sổ đó qua chia sẻ màn hình hoặc AirPlay.";
 "guide.timers.5" = "Nút chủ đề chuyển qua lại giữa sáng, tối và Tắc kè hoa, chủ đề tự phối màu theo màn hình phía sau. Tắc kè hoa cần quyền Ghi màn hình.";
 "guide.timers.6" = "Thanh nhạc phát nhạc nền khi bạn chuẩn bị. Bạn tự thêm bài hát vào một thư mục.";
 "guide.pomodoro.title" = "Pomodoro";
 "guide.pomodoro.summary" = "Luân phiên các phiên tập trung và nghỉ cho đến khi bạn dừng.";
 "guide.pomodoro.1" = "Nhập thời gian tập trung và nghỉ cách nhau bằng dấu gạch chéo, như 25/5 hoặc 50m/10m, để bắt đầu Pomodoro.";
-"guide.pomodoro.2" = "Mỗi lần chuyển đổi có một chuông khác nhau, widget chuyển đỏ khi tập trung và xanh khi nghỉ.";
+"guide.pomodoro.2" = "Mỗi lần chuyển phiên sẽ có một tiếng chuông khác nhau, widget chuyển sang đỏ khi tập trung và xanh lá khi nghỉ.";
 "guide.pomodoro.3" = "Nhấn ⌘⌃B ở bất cứ đâu để bắt đầu 25 phút tập trung với các quãng nghỉ 5 phút.";
 "guide.teleprompter.title" = "Máy nhắc chữ";
 "guide.teleprompter.summary" = "Kịch bản cuộn với nhịp đều để bạn đọc mà vẫn nhìn vào máy quay.";
 "guide.teleprompter.1" = "Sao chép kịch bản rồi nhấn ⌘⌃P để mở trong máy nhắc chữ. Dùng bút chì để sửa tại đó.";
-"guide.teleprompter.2" = "Nhấn Phát để bắt đầu cuộn. Máy tự dừng ở cuối kịch bản.";
-"guide.teleprompter.3" = "Lật gương đảo ngược chữ cho thiết bị nhắc chữ có kính phản chiếu.";
+"guide.teleprompter.2" = "Nhấn Phát để bắt đầu cuộn. Văn bản tự dừng khi đến cuối kịch bản.";
+"guide.teleprompter.3" = "Nút Lật gương đảo ngược chữ theo chiều ngang, dành cho thiết bị nhắc chữ có kính phản chiếu.";
 "guide.teleprompter.4" = "Tốc độ, cỡ chữ và chế độ lật gương được ghi nhớ cho lần sau.";
 "guide.remote.title" = "Điều khiển từ xa trên iPhone";
 "guide.remote.summary" = "Bắt đầu và dừng bộ hẹn giờ từ iPhone khi đang trên sân khấu.";
@@ -312,7 +312,7 @@
 "roadmap.sync.icloud.title" = "Ghi chú trên mọi Mac của bạn";
 "roadmap.sync.icloud.detail" = "Tiếp tục với cùng các ghi chú trên những Mac khác qua iCloud.";
 "roadmap.backup.title" = "Xuất và nhập ghi chú";
-"roadmap.backup.detail" = "Lưu ghi chú ra một tệp rồi tải lại trên Mac khác.";
+"roadmap.backup.detail" = "Lưu ghi chú ra một tệp rồi nhập lại trên Mac khác.";
 "roadmap.notifications.title" = "Nhắc khi hết giờ";
 "roadmap.notifications.detail" = "Nhận thông báo khi bộ hẹn giờ kết thúc, kể cả khi bạn đang ở ứng dụng khác.";
 "roadmap.siri-ai.title" = "Chỉ cần nói với Siri";
@@ -329,7 +329,7 @@
 "a11y.timer.remaining" = "Còn %@";
 "a11y.timer.finished" = "Hết giờ";
 "a11y.timer.almostUp" = "Sắp hết giờ";
-"a11y.preset.field" = "Thời lượng mẫu";
+"a11y.preset.field" = "Thời lượng của mốc nhanh";
 "a11y.music.volume" = "Âm lượng nhạc";
 "a11y.music.more" = "Tùy chọn nhạc khác";
 "a11y.input.start" = "Bắt đầu";
@@ -338,7 +338,7 @@
 "a11y.input.theme" = "Chủ đề";
 "a11y.input.size" = "Cỡ %@";
 "a11y.input.delete" = "Xóa";
-"a11y.input.presets" = "Mẫu nhanh";
+"a11y.input.presets" = "Mốc nhanh";
 "a11y.input.music" = "Nhạc";
 "a11y.input.more" = "Thêm";
 "a11y.input.color" = "Màu";
@@ -372,11 +372,11 @@
 "plan.loadFailed" = "Không tải được các gói. Hãy kiểm tra kết nối Internet rồi thử lại.";
 "plan.loading" = "Đang tải các gói…";
 "plan.plus.chameleon" = "Chủ đề Tắc kè hoa (đổi theo màu màn hình phía sau)";
-"plan.plus.mirror" = "Lật ngược máy nhắc chữ (cho kính nhắc chữ)";
-"plan.plus.music" = "Nhạc nền với bốn không khí";
+"plan.plus.mirror" = "Lật gương máy nhắc chữ (cho kính nhắc chữ)";
+"plan.plus.music" = "Nhạc nền với bốn kiểu không khí";
 "plan.plus.presets" = "Tự sửa mốc nhanh";
-"plan.plus.tagline" = "Ghi chú và hẹn giờ không giới hạn, trên sân khấu của riêng bạn.";
-"plan.plus.unlimited" = "Ghi chú và hẹn giờ không giới hạn";
+"plan.plus.tagline" = "Ghi chú và bộ hẹn giờ không giới hạn, trên sân khấu của riêng bạn.";
+"plan.plus.unlimited" = "Ghi chú và bộ hẹn giờ không giới hạn";
 "plan.price.perMonth" = "%@ / tháng";
 "plan.price.perWeek" = "%@ / tuần";
 "plan.privacy" = "Chính sách quyền riêng tư";
@@ -384,28 +384,28 @@
 "plan.pro.remote" = "Điều khiển từ xa trên iPhone (mở mọi thao tác của ứng dụng điều khiển)";
 "plan.pro.shortcuts" = "Bắt đầu hẹn giờ, Pomodoro và ghi chú bằng Phím tắt và Siri";
 "plan.pro.tagline" = "Điều khiển bài thuyết trình mà không cần chạm vào Mac.";
-"plan.pro.timerWindow" = "Hẹn giờ trong cửa sổ riêng để chia sẻ màn hình và AirPlay";
+"plan.pro.timerWindow" = "Bộ hẹn giờ trong cửa sổ riêng để chia sẻ màn hình và AirPlay";
 "plan.pro.widget" = "Tiện ích trong Trung tâm thông báo";
-"plan.reason.chameleon.note" = "Hẹn giờ đổi màu theo màn hình phía sau nên hòa hợp với mọi trang chiếu.";
+"plan.reason.chameleon.note" = "Bộ hẹn giờ đổi màu theo màn hình phía sau nên hòa hợp với mọi trang chiếu.";
 "plan.reason.chameleon.title" = "Chủ đề Tắc kè hoa có trong Plus";
 "plan.reason.mirror.note" = "Kịch bản vẫn đọc xuôi trên kính máy nhắc chữ.";
-"plan.reason.mirror.title" = "Lật ngược máy nhắc chữ có trong Plus";
-"plan.reason.music.note" = "Chọn một trong bốn không khí và để nhạc phát cùng hẹn giờ.";
+"plan.reason.mirror.title" = "Lật gương máy nhắc chữ có trong Plus";
+"plan.reason.music.note" = "Chọn một trong bốn kiểu không khí và để nhạc phát cùng bộ hẹn giờ.";
 "plan.reason.music.title" = "Nhạc nền có trong Plus";
 "plan.reason.notes.note" = "Plus cho phép thêm ghi chú không giới hạn. Các ghi chú đang trên màn hình vẫn giữ nguyên.";
 "plan.reason.notes.title" = "Bạn đang dùng hết %d ghi chú miễn phí";
 "plan.reason.presets.note" = "Biến các thời lượng thuyết trình hay dùng thành nút bắt đầu chỉ với một lần bấm.";
 "plan.reason.presets.title" = "Sửa mốc nhanh có trong Plus";
-"plan.reason.remote.note" = "Pro không giới hạn: điều khiển hẹn giờ ngay trên bục mà không phải quay lại Mac.";
+"plan.reason.remote.note" = "Pro không giới hạn số lần: điều khiển bộ hẹn giờ ngay trên bục mà không phải quay lại Mac.";
 "plan.reason.remote.title" = "Bạn đã điều khiển %d bài thuyết trình từ iPhone";
 "plan.reason.shortcuts.note" = "Bắt đầu hẹn giờ, Pomodoro hoặc ghi chú chỉ bằng một câu nói hay một phím tắt.";
 "plan.reason.shortcuts.title" = "Phím tắt và Siri có trong Pro";
-"plan.reason.talks.note" = "Với Plus, mở bao nhiêu ghi chú và hẹn giờ tùy thích, bày sân khấu hợp với bài thuyết trình của bạn.";
+"plan.reason.talks.note" = "Với Plus, mở bao nhiêu ghi chú và bộ hẹn giờ tùy thích, bày sân khấu hợp với bài thuyết trình của bạn.";
 "plan.reason.talks.title" = "Bạn đã giữ đúng giờ %d bài thuyết trình";
-"plan.reason.timers.note" = "Plus cho phép mở hẹn giờ không giới hạn. Các hẹn giờ đang chạy vẫn tiếp tục.";
-"plan.reason.timers.title" = "Bạn đang dùng hết %d hẹn giờ miễn phí";
+"plan.reason.timers.note" = "Plus cho phép mở bộ hẹn giờ không giới hạn. Các bộ hẹn giờ đang chạy vẫn tiếp tục.";
+"plan.reason.timers.title" = "Bạn đang dùng hết %d bộ hẹn giờ miễn phí";
 "plan.reason.timerWindow.note" = "Cho khán giả thấy thời gian còn lại qua Zoom, chia sẻ màn hình hoặc AirPlay.";
-"plan.reason.timerWindow.title" = "Cửa sổ hẹn giờ riêng có trong Pro";
+"plan.reason.timerWindow.title" = "Cửa sổ bộ hẹn giờ riêng có trong Pro";
 "plan.reload" = "Thử lại";
 "plan.restore" = "Khôi phục giao dịch mua";
 "settings.gift" = "Tặng quà";
@@ -417,7 +417,7 @@
 "plan.table.chameleon" = "Chủ đề Tắc kè hoa";
 "plan.table.hotkeys" = "Phím tắt bàn phím";
 "plan.table.included" = "Có";
-"plan.table.mirror" = "Lật ngược máy nhắc chữ";
+"plan.table.mirror" = "Lật gương máy nhắc chữ";
 "plan.table.music" = "Nhạc nền";
 "plan.table.notes" = "Ghi chú dán";
 "plan.table.notesFree" = "%d";
@@ -429,9 +429,9 @@
 "plan.table.shortcuts" = "Phím tắt và Siri";
 "plan.table.teleprompter" = "Máy nhắc chữ";
 "plan.table.themes" = "Chủ đề Hệ thống, Sáng và Tối";
-"plan.table.timers" = "Hẹn giờ đếm ngược";
+"plan.table.timers" = "Bộ hẹn giờ đếm ngược";
 "plan.table.timersFree" = "%d";
-"plan.table.timerWindow" = "Cửa sổ hẹn giờ (chia sẻ màn hình, AirPlay)";
+"plan.table.timerWindow" = "Cửa sổ bộ hẹn giờ (chia sẻ màn hình, AirPlay)";
 "plan.table.title" = "So sánh các gói";
 "plan.table.unlimited" = "Không giới hạn";
 "plan.table.widget" = "Tiện ích Trung tâm thông báo";
@@ -439,8 +439,8 @@
 "plan.term.weekly" = "Gói tuần";
 "plan.terms" = "Điều khoản sử dụng";
 "plan.tier.free" = "Miễn phí";
-"remote.problem.trialEnded" = "Đã dùng hết %d lần dùng thử điều khiển iPhone — Tiếp tục với Pro…";
-"remote.trial.left" = "Còn %d lần dùng thử điều khiển iPhone — Xem Pro…";
+"remote.problem.trialEnded" = "Đã dùng hết %d lần dùng thử điều khiển từ xa trên iPhone — Tiếp tục với Pro…";
+"remote.trial.left" = "Còn %d lần dùng thử điều khiển từ xa trên iPhone — Xem Pro…";
 "settings.exportNotes" = "Xuất ghi chú…";
 "settings.importNotes" = "Nhập ghi chú…";
 "settings.notes" = "Ghi chú";
@@ -473,7 +473,7 @@
 "plan.reason.hideScript.note" = "Bạn vẫn thấy trên màn hình của mình, người xem thì không.";
 "teleprompter.hide" = "Ẩn ghi chú và kịch bản khi chia sẻ hoặc quay màn hình. Mỗi ứng dụng họp có thể khác nhau, hãy kiểm tra trước khi bắt đầu.";
 "plan.table.autoClose" = "Đóng bộ hẹn giờ sau khi kết thúc 10 giây";
-"plan.reason.autoClose.title" = "Tự động đóng bộ hẹn giờ có trong Pro";
+"plan.reason.autoClose.title" = "Tự động đóng bộ hẹn giờ đã kết thúc có trong Pro";
 "plan.reason.autoClose.note" = "Mười giây sau khi kết thúc, bộ hẹn giờ tự biến mất khỏi màn hình.";
 "timer.position" = "Vị trí cửa sổ bộ hẹn giờ";
 "timer.position.topLeft" = "Chuyển lên góc trên bên trái";

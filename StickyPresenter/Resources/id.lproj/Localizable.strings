@@ -66,7 +66,7 @@
 "New Sticky Note" = "Catatan Baru";
 "Quick Start" = "Mulai Cepat";
 "No timers" = "Tidak ada timer";
-"Tap a preset or enter a time" = "Ketuk preset atau masukkan waktu";
+"Tap a preset or enter a time" = "Klik preset atau masukkan waktu";
 "Show" = "Tampilkan";
 "Hide" = "Sembunyikan";
 "Show / hide widget" = "Tampilkan / sembunyikan widget";
@@ -81,7 +81,7 @@
 "Close" = "Tutup";
 "timer.theme" = "Tema: %@";
 "timer.widgetSize" = "Ukuran widget: %@ (%dpt)";
-"timer.restartAs" = "Mulai ulang timer ini sebagai %@";
+"timer.restartAs" = "Mulai ulang timer ini dengan durasi %@";
 "timer.next.title" = "Timer berikutnya";
 "timer.again" = "Mulai %@ lagi";
 "timer.next.dismiss" = "Tutup pilihan";
@@ -105,7 +105,7 @@
 /* ===== Quick preset editor ===== */
 "Edit quick presets" = "Edit preset cepat";
 "Quick Presets" = "Preset Cepat";
-"Reset" = "Setel Ulang";
+"Reset" = "Atur Ulang";
 "Same format as the input field —  5:30 · 1h 20m · 45s · 10" = "Format sama dengan kolom input —  5:30 · 1h 20m · 45s · 10";
 "Add preset" = "Tambah preset";
 "Add a preset" = "Tambah preset";
@@ -120,9 +120,9 @@
 "mood.calm" = "Tenang";
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Ceria";
-"mood.focus.hint" = "Instrumental stabil — untuk kerja mendalam dan latihan";
-"mood.calm.hint" = "Ambient dan piano solo — untuk menenangkan diri sebelum bicara";
-"mood.jazz.hint" = "Jazz kafe dan bossa nova — untuk ruangan santai dan penuh obrolan";
+"mood.focus.hint" = "Instrumental lembut — untuk fokus mendalam dan latihan";
+"mood.calm.hint" = "Ambient dan piano solo — untuk menenangkan diri sebelum presentasi";
+"mood.jazz.hint" = "Jazz kafe dan bossa nova — untuk suasana santai sambil mengobrol";
 "mood.upbeat.hint" = "Pop ringan dan funk — untuk pemanasan dan istirahat";
 "Play music" = "Putar musik";
 "Pause music" = "Jeda musik";
@@ -157,9 +157,9 @@
 "alert.notesCorrupt.reveal" = "Tampilkan di Finder";
 "window.guide" = "Panduan Pengguna StickyPresenter";
 "settings.general" = "Umum";
-"settings.launchAtLogin" = "Buka saat login";
-"settings.launchAtLogin.failed" = "Tidak dapat mengubah item login: %@";
-"settings.launchAtLogin.approval" = "Izinkan StickyPresenter di Pengaturan Sistem ▸ Umum ▸ Item Login.";
+"settings.launchAtLogin" = "Buka saat masuk";
+"settings.launchAtLogin.failed" = "Tidak dapat mengubah item masuk: %@";
+"settings.launchAtLogin.approval" = "Izinkan StickyPresenter di Pengaturan Sistem ▸ Umum ▸ Item Masuk.";
 "settings.defaultColor" = "Warna catatan baru";
 "settings.help" = "Bantuan";
 "settings.showGuide" = "Buka Panduan Pengguna";
@@ -208,9 +208,9 @@
 "guide.welcome.title" = "Mulai Menggunakan";
 "guide.welcome.summary" = "StickyPresenter menghadirkan catatan, timer, dan teleprompter yang melayang di atas Keynote, bahkan dalam layar penuh.";
 "guide.welcome.1" = "Setiap jendela melayang di atas slide layar penuh tanpa merebut fokus dari aplikasi presentasi Anda.";
-"guide.welcome.2" = "Semuanya ada di ikon catatan pada bilah menu. Tidak ada ikon di Dock.";
+"guide.welcome.2" = "Semuanya ada di ikon catatan pada bar menu. Tidak ada ikon di Dock.";
 "guide.welcome.3" = "Catatan disimpan di Mac ini saat Anda mengetik dan kembali di tempat yang sama lain kali.";
-"guide.welcome.4" = "Buka panduan ini lagi kapan saja dari bilah menu ▸ Bantuan ▸ Panduan Pengguna.";
+"guide.welcome.4" = "Buka panduan ini lagi kapan saja dari bar menu ▸ Bantuan ▸ Panduan Pengguna.";
 "guide.notes.title" = "Catatan Tempel";
 "guide.notes.summary" = "Sematkan naskah atau pengingat Anda di atas slide.";
 "guide.notes.1" = "Seret di bagian mana pun pada catatan untuk memindahkannya. Seret tepinya untuk mengubah ukuran.";
@@ -240,7 +240,7 @@
 "guide.remote.title" = "Remote iPhone";
 "guide.remote.summary" = "Mulai dan hentikan timer dari iPhone saat berada di panggung.";
 "guide.remote.1" = "Unduh Remote Controller for Sticky dari App Store di iPhone Anda.";
-"guide.remote.2" = "Pilih Mac ini di aplikasi, lalu masukkan kode empat digit dari bilah menu ▸ Remote.";
+"guide.remote.2" = "Pilih Mac ini di aplikasi, lalu masukkan kode empat digit dari bar menu ▸ Remote.";
 "guide.remote.3" = "iPhone dan Mac harus berada di Wi‑Fi yang sama. Setelah pertama kali, keduanya terhubung tanpa kode.";
 "guide.remote.4" = "Beberapa remote dapat mengendalikan satu Mac, sehingga pembicara dan petugas panggung sama-sama bisa memakainya.";
 "guide.shortcuts.title" = "Pintasan";
@@ -256,17 +256,17 @@
 
 /* Onboarding (first launch) */
 "onboarding.window" = "Selamat Datang di StickyPresenter";
-"onboarding.menubar.title" = "StickyPresenter ada di bilah menu Anda";
+"onboarding.menubar.title" = "StickyPresenter ada di bar menu Anda";
 "onboarding.menubar.body" = "Tidak ada ikon di Dock. Catatan, timer, teleprompter, dan pengaturan semuanya ada di ikon catatan di kanan atas layar.";
-"onboarding.menubar.icon" = "Cari ikon ini di bilah menu";
-"onboarding.hotkeys.title" = "Tombol yang berfungsi saat Anda bicara";
+"onboarding.menubar.icon" = "Cari ikon ini di bar menu";
+"onboarding.hotkeys.title" = "Pintasan yang berfungsi saat presentasi";
 "onboarding.hotkeys.body" = "Pintasan ini berfungsi bahkan saat Keynote atau PowerPoint dalam layar penuh, tanpa meninggalkan slide Anda.";
 "onboarding.launch.title" = "Siap sebelum presentasi";
-"onboarding.launch.body" = "Buka StickyPresenter saat login, supaya catatan dan timer sudah menunggu ketika Anda naik panggung.";
+"onboarding.launch.body" = "Buka StickyPresenter saat masuk ke Mac, supaya catatan dan timer sudah menunggu ketika Anda naik panggung.";
 "onboarding.launch.later" = "Anda bisa mengubahnya kapan saja di Pengaturan.";
 "onboarding.back" = "Kembali";
 "onboarding.openGuide" = "Buka Panduan Pengguna";
-"onboarding.start" = "Mulai Menggunakan";
+"onboarding.start" = "Mulai";
 "onboarding.page" = "Halaman %d dari %d";
 
 /* Tips */
@@ -300,26 +300,26 @@
 "roadmap.a11y.voiceover.title" = "Dukungan VoiceOver yang lebih baik";
 "roadmap.a11y.voiceover.detail" = "VoiceOver membacakan setiap catatan dan tombol dalam urutan yang masuk akal.";
 "roadmap.a11y.contrast.title" = "Warna yang lebih mudah dibedakan";
-"roadmap.a11y.contrast.detail" = "Warna catatan tetap mudah dibedakan, bahkan dengan Tingkatkan Kontras atau buta warna.";
-"roadmap.a11y.motion.title" = "Gerakan dikurangi";
+"roadmap.a11y.contrast.detail" = "Warna catatan tetap mudah dibedakan, bahkan dengan Tambah Kontras atau buta warna.";
+"roadmap.a11y.motion.title" = "Kurangi gerakan";
 "roadmap.a11y.motion.detail" = "Saat Kurangi Gerakan aktif, animasi menjadi lebih tenang.";
 "roadmap.lang.more.title" = "Lebih banyak bahasa";
 "roadmap.lang.more.detail" = "Gunakan aplikasi dalam lebih banyak bahasa, tidak hanya Inggris dan Korea.";
 "roadmap.whatsnew.title" = "Yang baru";
-"roadmap.whatsnew.detail" = "Setelah pembaruan, lihat yang baru saat pertama kali membuka aplikasi.";
+"roadmap.whatsnew.detail" = "Setelah pembaruan, Anda akan melihat apa yang baru saat pertama kali membuka aplikasi.";
 "roadmap.feedback.reply.title" = "Balasan untuk masukan Anda";
 "roadmap.feedback.reply.detail" = "Baca balasan kami atas masukan Anda langsung di aplikasi.";
 "roadmap.sync.icloud.title" = "Catatan di semua Mac Anda";
-"roadmap.sync.icloud.detail" = "Lanjutkan dengan catatan yang sama di Mac lain lewat iCloud.";
+"roadmap.sync.icloud.detail" = "Anda akan bisa melanjutkan catatan yang sama di Mac lain lewat iCloud.";
 "roadmap.backup.title" = "Ekspor dan impor catatan";
-"roadmap.backup.detail" = "Simpan catatan ke file lalu muat lagi di Mac lain.";
-"roadmap.notifications.title" = "Peringatan timer";
-"roadmap.notifications.detail" = "Dapatkan notifikasi saat timer berakhir, bahkan ketika Anda sedang di aplikasi lain.";
+"roadmap.backup.detail" = "Anda akan bisa menyimpan catatan ke file lalu memuatnya lagi di Mac lain.";
+"roadmap.notifications.title" = "Notifikasi timer selesai";
+"roadmap.notifications.detail" = "Anda akan mendapat notifikasi saat timer berakhir, bahkan ketika sedang di aplikasi lain.";
 "roadmap.siri-ai.title" = "Cukup minta Siri";
 "roadmap.siri-ai.detail" = "Siri akan menemukan catatan Anda dan langsung memulai timer, meski Anda tidak menyebut nama aplikasinya.";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"tip.talks" = "Kamu sudah menuntaskan %d presentasi bersama StickyPresenter";
+"tip.talks" = "Anda sudah menuntaskan %d presentasi bersama StickyPresenter";
 
 /* ===== 손쉬운 사용 (VoiceOver 이름 · 음성 명령 단어) ===== */
 "a11y.timer.input" = "Durasi timer";
@@ -333,7 +333,7 @@
 "a11y.music.volume" = "Volume musik";
 "a11y.music.more" = "Opsi musik lainnya";
 "a11y.input.start" = "Mulai";
-"a11y.input.minus30" = "Kurang 30";
+"a11y.input.minus30" = "Kurangi 30";
 "a11y.input.plus30" = "Tambah 30";
 "a11y.input.theme" = "Tema";
 "a11y.input.size" = "Ukuran %@";
@@ -360,15 +360,15 @@
 "notes.import.failed" = "Catatan tidak dapat diimpor";
 "notes.import.failed.detail" = "Pilih file catatan yang diekspor dari StickyPresenter.";
 "notes.import.nothing" = "Tidak ada yang baru untuk diimpor — catatan dalam file ini sudah ada di layar.";
-"plan.buy.lifetime" = "Beli selamanya";
-"plan.buy.monthly" = "Mulai bulanan";
+"plan.buy.lifetime" = "Beli akses selamanya";
+"plan.buy.monthly" = "Mulai langganan bulanan";
 "plan.buy.upgrade" = "Tingkatkan ke Pro selamanya";
-"plan.buy.weekly" = "Mulai mingguan";
-"plan.buy.yearly" = "Mulai tahunan";
+"plan.buy.weekly" = "Mulai langganan mingguan";
+"plan.buy.yearly" = "Mulai langganan tahunan";
 "plan.current" = "Paket saat ini";
-"plan.free.tagline" = "Presentasi pertama Anda dari awal sampai akhir dengan satu app ini — gratis.";
+"plan.free.tagline" = "Presentasi pertama Anda dari awal sampai akhir dengan satu aplikasi ini — gratis.";
 "plan.later" = "Nanti saja";
-"plan.legal.subscription" = "Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir, dan ditagihkan ke Akun Apple Anda. Pelanggan tahunan baru mungkin mendapat diskon untuk tahun pertama, lalu diperpanjang dengan harga normal. Kelola atau batalkan di pengaturan akun App Store Anda. Selamanya adalah pembelian sekali, bukan langganan.";
+"plan.legal.subscription" = "Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir, dan ditagihkan ke Akun Apple Anda. Pelanggan tahunan baru mungkin mendapat diskon untuk tahun pertama, lalu diperpanjang dengan harga normal. Kelola atau batalkan di pengaturan akun App Store Anda. Akses selamanya adalah pembelian satu kali, bukan langganan.";
 "plan.loadFailed" = "Paket tidak dapat dimuat. Periksa koneksi internet Anda, lalu coba lagi.";
 "plan.loading" = "Memuat paket…";
 "plan.plus.chameleon" = "Tema Bunglon yang mengikuti layar di belakangnya";
@@ -385,7 +385,7 @@
 "plan.pro.shortcuts" = "Mulai timer, Pomodoro, dan catatan dengan Pintasan dan Siri";
 "plan.pro.tagline" = "Pandu presentasi Anda tanpa menyentuh Mac.";
 "plan.pro.timerWindow" = "Timer di jendela sendiri untuk berbagi layar dan AirPlay";
-"plan.pro.widget" = "Widget Pusat Pemberitahuan";
+"plan.pro.widget" = "Widget Pusat Notifikasi";
 "plan.reason.chameleon.note" = "Timer mengikuti warna layar di belakangnya sehingga menyatu dengan setiap slide.";
 "plan.reason.chameleon.title" = "Tema Bunglon tersedia di Plus";
 "plan.reason.mirror.note" = "Naskah Anda terbaca dengan benar di kaca teleprompter.";
@@ -394,8 +394,8 @@
 "plan.reason.music.title" = "Musik latar tersedia di Plus";
 "plan.reason.notes.note" = "Dengan Plus, Anda bisa menambah catatan sebanyak yang Anda mau. Catatan yang sudah ada di layar tetap seperti semula.";
 "plan.reason.notes.title" = "Semua %d catatan gratis sudah terpakai";
-"plan.reason.presets.note" = "Jadikan durasi presentasi yang paling sering Anda pakai tombol yang mulai dengan sekali klik.";
-"plan.reason.presets.title" = "Edit preset cepat tersedia di Plus";
+"plan.reason.presets.note" = "Jadikan durasi presentasi yang paling sering Anda pakai sebagai tombol untuk mulai dengan sekali klik.";
+"plan.reason.presets.title" = "Pengeditan preset cepat tersedia di Plus";
 "plan.reason.remote.note" = "Dengan Pro tanpa batas: kendalikan timer dari podium tanpa kembali ke Mac.";
 "plan.reason.remote.title" = "Anda sudah memandu %d presentasi dari iPhone";
 "plan.reason.shortcuts.note" = "Mulai timer, Pomodoro, atau catatan dengan satu kalimat atau satu pintasan.";
@@ -410,7 +410,7 @@
 "plan.restore" = "Pulihkan Pembelian";
 "settings.gift" = "Kirim hadiah";
 "plan.restore.none" = "Tidak ditemukan pembelian untuk Akun Apple ini.";
-"plan.settings.earlyUser" = "Anda sudah memakai app ini sejak semuanya gratis, jadi Pro tetap milik Anda.";
+"plan.settings.earlyUser" = "Anda sudah memakai aplikasi ini sejak semuanya gratis, jadi Pro tetap milik Anda.";
 "plan.settings.seePlans" = "Lihat Paket";
 "plan.showShortTerms" = "Lihat mingguan dan bulanan";
 "plan.subtitle" = "Tata panggung sesuai gaya Anda, lalu pandu tanpa menyentuh Mac. Bayar tahunan atau sekali untuk selamanya.";
@@ -434,7 +434,7 @@
 "plan.table.timerWindow" = "Jendela timer (berbagi layar, AirPlay)";
 "plan.table.title" = "Bandingkan paket";
 "plan.table.unlimited" = "Tanpa batas";
-"plan.table.widget" = "Widget Pusat Pemberitahuan";
+"plan.table.widget" = "Widget Pusat Notifikasi";
 "plan.term.monthly" = "Bulanan";
 "plan.term.weekly" = "Mingguan";
 "plan.terms" = "Ketentuan Penggunaan";
@@ -448,17 +448,17 @@
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
 "intent.addNote.title" = "Tambah catatan";
-"intent.addNote.description" = "Menempelkan catatan berisi teksmu di layar tanpa membawa app ke depan.";
+"intent.addNote.description" = "Menempelkan catatan berisi teks Anda di layar tanpa membawa aplikasi ke depan.";
 "intent.addNote.body" = "Teks";
 "intent.addNote.prompt" = "Mau tulis apa di catatan?";
-"intent.addNote.done" = "Catatanmu sudah tertempel.";
+"intent.addNote.done" = "Catatan Anda sudah tertempel.";
 "intent.addNote.summary ${body}" = "Tambah catatan: ${body}";
 "intent.addNote.short" = "Tambah catatan";
 "plan.notes.dialog" = "Batas catatan gratis sudah tercapai. Lihat paketnya di Mac.";
 "intent.remaining.title" = "Sisa waktu";
 "intent.remaining.description" = "Memberi tahu sisa waktu timer yang berjalan dan mengembalikannya dalam detik.";
-"intent.remaining.running %@ %@" = "“%1$@” tinggal %2$@.";
-"intent.remaining.paused %@ %@" = "“%1$@” dijeda, tinggal %2$@.";
+"intent.remaining.running %@ %@" = "Timer “%1$@”: sisa %2$@.";
+"intent.remaining.paused %@ %@" = "Timer “%1$@” dijeda, sisa %2$@.";
 "intent.remaining.none" = "Tidak ada timer yang berjalan.";
 "intent.remaining.short" = "Sisa waktu";
 
@@ -467,10 +467,10 @@
 "timer.share.help" = "Pindai kode QR untuk melihat sisa waktu besar di ponsel. Jika dijeda atau waktunya diubah, tunjukkan lagi.";
 "timer.share.copy" = "Salin Tautan";
 "roadmap.invite.clip.title" = "Tampilkan waktu di ponsel peserta";
-"roadmap.invite.clip.detail" = "Peserta membuka tautan atau kode QR dan melihat sisa waktu dalam ukuran besar tanpa app.";
+"roadmap.invite.clip.detail" = "Peserta membuka tautan atau kode QR dan melihat sisa waktu dalam ukuran besar tanpa aplikasi.";
 "plan.table.hideScript" = "Sembunyikan catatan dan naskah saat berbagi layar";
 "plan.reason.hideScript.title" = "Menyembunyikan catatan dan naskah tersedia di Pro";
-"plan.reason.hideScript.note" = "Kamu tetap melihatnya di layarmu, orang lain tidak.";
+"plan.reason.hideScript.note" = "Anda tetap melihatnya di layar Anda, tetapi orang yang Anda ajak berbagi tidak.";
 "teleprompter.hide" = "Menyembunyikan catatan dan naskah saat berbagi atau merekam layar. Tiap aplikasi rapat bisa berbeda, jadi cek dulu sebelum mulai.";
 "plan.table.autoClose" = "Tutup timer yang selesai setelah 10 detik";
 "plan.reason.autoClose.title" = "Menutup timer otomatis tersedia di Pro";

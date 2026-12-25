@@ -120,8 +120,8 @@
 "mood.calm" = "Calme";
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Entraînant";
-"mood.focus.hint" = "Instrumentaux réguliers — travail en profondeur et répétitions";
-"mood.calm.hint" = "Ambient et piano solo — pour se détendre avant une intervention";
+"mood.focus.hint" = "Instrumentaux paisibles — concentration et répétitions";
+"mood.calm.hint" = "Ambient et piano solo — pour se détendre avant une présentation";
 "mood.jazz.hint" = "Jazz de café et bossa nova — pour des salles détendues et conviviales";
 "mood.upbeat.hint" = "Pop légère et funk — échauffements et pauses";
 "Play music" = "Lire la musique";
@@ -216,7 +216,7 @@
 "guide.notes.1" = "Faites glisser une note n’importe où pour la déplacer. Faites glisser un bord pour la redimensionner.";
 "guide.notes.2" = "Survolez une note pour afficher les boutons de couleur, d’opacité et de taille du texte.";
 "guide.notes.3" = "Verrouillez une note pour que rien ne change par erreur pendant votre présentation.";
-"guide.notes.4" = "Une note fermée par erreur ? « Rouvrir la dernière note fermée » dans le menu ramène les 20 dernières.";
+"guide.notes.4" = "Une note fermée par erreur ? « Rouvrir la dernière note fermée » dans le menu permet de récupérer les 20 dernières.";
 "guide.notes.5" = "Copiez votre texte et appuyez sur ⌘⌃V pour en faire une nouvelle note.";
 "guide.timers.title" = "Minuteurs";
 "guide.timers.summary" = "Gardez un œil sur le temps grâce à un petit widget dans un coin de l’écran.";
@@ -240,7 +240,7 @@
 "guide.remote.title" = "Télécommande iPhone";
 "guide.remote.summary" = "Démarrez et arrêtez les minuteurs depuis votre iPhone, sur scène.";
 "guide.remote.1" = "Téléchargez Remote Controller for Sticky sur l’App Store, sur votre iPhone.";
-"guide.remote.2" = "Choisissez ce Mac dans l’app, puis saisissez le code à quatre chiffres affiché dans la barre des menus ▸ Remote.";
+"guide.remote.2" = "Choisissez ce Mac dans l’app, puis saisissez le code à quatre chiffres affiché dans la barre des menus ▸ Télécommande.";
 "guide.remote.3" = "Votre iPhone et votre Mac doivent être sur le même Wi‑Fi. Après la première fois, ils se connectent sans code.";
 "guide.remote.4" = "Plusieurs télécommandes peuvent piloter un même Mac : l’intervenant et le régisseur peuvent donc l’utiliser tous les deux.";
 "guide.shortcuts.title" = "Raccourcis";
@@ -256,10 +256,10 @@
 
 /* Onboarding (first launch) */
 "onboarding.window" = "Bienvenue dans StickyPresenter";
-"onboarding.menubar.title" = "StickyPresenter vit dans votre barre des menus";
+"onboarding.menubar.title" = "StickyPresenter se trouve dans la barre des menus";
 "onboarding.menubar.body" = "Il n’y a pas d’icône dans le Dock. Les notes, les minuteurs, le prompteur et les réglages se trouvent tous dans l’icône de note en haut à droite de l’écran.";
 "onboarding.menubar.icon" = "Repérez cette icône dans la barre des menus";
-"onboarding.hotkeys.title" = "Des touches utiles pendant votre intervention";
+"onboarding.hotkeys.title" = "Des raccourcis utiles pendant votre présentation";
 "onboarding.hotkeys.body" = "Ces raccourcis fonctionnent même quand Keynote ou PowerPoint est en plein écran, sans quitter vos diapositives.";
 "onboarding.launch.title" = "Prêt avant de présenter";
 "onboarding.launch.body" = "Ouvrez StickyPresenter à l’ouverture de session : vos notes et vos minuteurs vous attendront déjà quand vous monterez sur scène.";
@@ -326,7 +326,7 @@
 "a11y.timer.start" = "Démarrer le minuteur";
 "a11y.timer.minus30" = "Retirer 30 secondes";
 "a11y.timer.plus30" = "Ajouter 30 secondes";
-"a11y.timer.remaining" = "%@ restantes";
+"a11y.timer.remaining" = "Temps restant : %@";
 "a11y.timer.finished" = "Temps écoulé";
 "a11y.timer.almostUp" = "Presque fini";
 "a11y.preset.field" = "Durée du préréglage";
@@ -361,10 +361,10 @@
 "notes.import.failed.detail" = "Choisissez un fichier de notes exporté depuis StickyPresenter.";
 "notes.import.nothing" = "Rien de nouveau à importer : les notes de ce fichier sont déjà à l’écran.";
 "plan.buy.lifetime" = "Acheter à vie";
-"plan.buy.monthly" = "Commencer au mois";
+"plan.buy.monthly" = "S’abonner au mois";
 "plan.buy.upgrade" = "Passer à Pro à vie";
-"plan.buy.weekly" = "Commencer à la semaine";
-"plan.buy.yearly" = "Commencer à l’année";
+"plan.buy.weekly" = "S’abonner à la semaine";
+"plan.buy.yearly" = "S’abonner à l’année";
 "plan.current" = "Formule actuelle";
 "plan.free.tagline" = "Votre première présentation, du début à la fin, avec cette seule app – gratuitement.";
 "plan.later" = "Plus tard";
@@ -401,7 +401,7 @@
 "plan.reason.shortcuts.note" = "Lancez un minuteur, un Pomodoro ou une note d’une seule phrase ou d’un seul raccourci.";
 "plan.reason.shortcuts.title" = "Raccourcis et Siri sont inclus dans Pro";
 "plan.reason.talks.note" = "Avec Plus, affichez autant de notes et de minuteurs que vous voulez et adaptez la scène à votre présentation.";
-"plan.reason.talks.title" = "Vous avez tenu le temps de %d présentations";
+"plan.reason.talks.title" = "Présentations terminées dans les temps : %d";
 "plan.reason.timers.note" = "Plus vous permet de lancer autant de minuteurs que vous voulez. Ceux en cours continuent.";
 "plan.reason.timers.title" = "Vos %d minuteurs gratuits sont tous utilisés";
 "plan.reason.timerWindow.note" = "Montrez le temps restant à votre public via Zoom, le partage d’écran ou AirPlay.";
@@ -413,7 +413,7 @@
 "plan.settings.earlyUser" = "Vous êtes là depuis que tout était gratuit : Pro reste à vous.";
 "plan.settings.seePlans" = "Voir les formules";
 "plan.showShortTerms" = "Voir les formules hebdo et mensuelle";
-"plan.subtitle" = "Adaptez la scène à vous, puis pilotez-la sans toucher votre Mac. Payez à l’année ou une fois pour toujours.";
+"plan.subtitle" = "Faites de la scène la vôtre, puis pilotez-la sans toucher à votre Mac. Payez à l’année ou une fois pour toutes.";
 "plan.table.chameleon" = "Thème Caméléon";
 "plan.table.hotkeys" = "Raccourcis clavier";
 "plan.table.included" = "Inclus";
@@ -423,7 +423,7 @@
 "plan.table.notesFree" = "%d";
 "plan.table.notIncluded" = "Non inclus";
 "plan.table.pomodoro" = "Pomodoro";
-"plan.table.presets" = "Modifier les préréglages rapides";
+"plan.table.presets" = "Modification des préréglages rapides";
 "plan.table.remote" = "Télécommande iPhone";
 "plan.table.remoteTrial" = "%d présentations offertes";
 "plan.table.shortcuts" = "Raccourcis et Siri";
@@ -435,8 +435,8 @@
 "plan.table.title" = "Comparer les formules";
 "plan.table.unlimited" = "Illimité";
 "plan.table.widget" = "Widget du Centre de notifications";
-"plan.term.monthly" = "Mois";
-"plan.term.weekly" = "Semaine";
+"plan.term.monthly" = "Mensuel";
+"plan.term.weekly" = "Hebdomadaire";
 "plan.terms" = "Conditions d’utilisation";
 "plan.tier.free" = "Gratuit";
 "remote.problem.trialEnded" = "Vos %d présentations offertes avec la télécommande iPhone sont utilisées – Continuer avec Pro…";
@@ -463,17 +463,17 @@
 "intent.remaining.short" = "Temps restant";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "Le temps sur les téléphones des participants";
+"timer.share.title" = "Temps restant sur les téléphones des participants";
 "timer.share.help" = "Scannez le QR code pour voir le temps restant en grand sur un téléphone. Après une pause ou un changement de temps, montrez-le à nouveau.";
 "timer.share.copy" = "Copier le lien";
-"roadmap.invite.clip.title" = "Le temps sur les téléphones des participants";
+"roadmap.invite.clip.title" = "Temps restant sur les téléphones des participants";
 "roadmap.invite.clip.detail" = "Les participants ouvrent un lien ou un QR code et voient le temps restant en grand, sans l'app.";
 "plan.table.hideScript" = "Masquer les notes et le texte lors du partage d’écran";
 "plan.reason.hideScript.title" = "Masquer les notes et le texte est inclus dans Pro";
-"plan.reason.hideScript.note" = "Vous les voyez toujours sur votre écran, pas les autres.";
+"plan.reason.hideScript.note" = "Vous les voyez toujours sur votre écran, mais pas les personnes avec qui vous le partagez.";
 "teleprompter.hide" = "Masque les notes et le texte quand vous partagez ou enregistrez l’écran. Cela peut varier selon l’app de réunion : vérifiez avant de commencer.";
 "plan.table.autoClose" = "Fermer les minuteurs terminés après 10 secondes";
-"plan.reason.autoClose.title" = "La fermeture automatique des minuteurs est incluse dans Pro";
+"plan.reason.autoClose.title" = "La fermeture automatique des minuteurs terminés est incluse dans Pro";
 "plan.reason.autoClose.note" = "Dix secondes après la fin, le minuteur disparaît tout seul de l’écran.";
 "timer.position" = "Position de la fenêtre du minuteur";
 "timer.position.topLeft" = "Déplacer en haut à gauche";
@@ -481,6 +481,6 @@
 "timer.position.center" = "Déplacer au centre";
 "timer.position.bottomLeft" = "Déplacer en bas à gauche";
 "timer.position.bottomRight" = "Déplacer en bas à droite";
-"timer.position.hint" = "Cliquez à un endroit du petit écran : le minuteur s’y place.";
+"timer.position.hint" = "Cliquez sur la miniature de l’écran : le minuteur se place à cet endroit.";
 "plan.table.positionPad" = "Déplacer les minuteurs depuis le panneau";
 "plan.reason.positionPad.title" = "Déplacer les minuteurs depuis le panneau est inclus dans Pro";

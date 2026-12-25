@@ -8,7 +8,7 @@
 "menu.hideAll" = "🙈 隱藏所有便利貼";
 "menu.defaultColor" = "🎨 預設顏色";
 "menu.removeAll" = "🗑 移除所有便利貼";
-"menu.remote" = "📱 遙控";
+"menu.remote" = "📱 遙控器";
 "menu.contact.email" = "✉️ 電子郵件 (leeo@kakao.com)";
 "menu.contact.instagram" = "📷 Instagram 私訊 (@lee25_ios)";
 "menu.quit" = "結束 StickyPresenter";
@@ -30,8 +30,8 @@
 "remote.forget.title" = "要清除所有已配對的遙控器嗎？";
 "remote.forget.message" = "已連線的遙控器將會中斷連線，之後需要重新輸入配對碼。";
 "remote.forget.confirm" = "清除";
-"remote.problem.wrongCode" = "代碼不正確，已拒絕 %@ 的連線";
-"remote.problem.outdated" = "遙控 App 版本過舊，已拒絕連線——請在 iPhone 上更新";
+"remote.problem.wrongCode" = "配對碼不正確，已拒絕 %@ 的連線";
+"remote.problem.outdated" = "遙控器 App 版本過舊，已拒絕連線——請在 iPhone 上更新";
 "remote.problem.advertising" = "iPhone 找不到這部 Mac——打開區域網路設定⋯";
 
 /* ===== Alerts ===== */
@@ -41,13 +41,13 @@
 "alert.removeAll.confirm" = "全部移除";
 
 /* ===== First-launch guide note ===== */
-"guide.note" = "👋 StickyPresenter 使用指南\n\n📌 拖移即可移動便利貼\n🖱 滑鼠移上去會顯示控制項\n🎨 調整顏色 · 透明度 · 字體大小\n🔒 鎖定按鈕可防止誤編輯\n\n⌘⌃N  新增便利貼\n⌘⌃T  開啟計時器\n⌘⌃B  番茄鐘 (25/5)\n⌘⌃P  提詞機\n⌘⌃S  顯示所有便利貼\n⌘⌃H  隱藏所有便利貼\n\n💡 也可以直接從計時器的控制項\n   新增便利貼！";
+"guide.note" = "👋 StickyPresenter 使用指南\n\n📌 拖移即可移動便利貼\n🖱 滑鼠移上去會顯示控制項\n🎨 調整顏色 · 不透明度 · 字體大小\n🔒 鎖定按鈕可防止誤編輯\n\n⌘⌃N  新增便利貼\n⌘⌃T  開啟計時器\n⌘⌃B  番茄鐘 (25/5)\n⌘⌃P  提詞機\n⌘⌃S  顯示所有便利貼\n⌘⌃H  隱藏所有便利貼\n\n💡 也可以直接在計時器視窗\n   新增便利貼！";
 
 /* ===== Teleprompter ===== */
 "teleprompter.placeholder" = "在這裡貼上你的講稿...\n\n提詞機會自動捲動文字。\n\n可用控制項調整速度與字體大小。";
 "📺 TELEPROMPTER" = "📺 提詞機";
 "Preview mode" = "預覽模式";
-"Edit text" = "編輯文字";
+"Edit text" = "編輯講稿";
 "Mirror text (for teleprompter glass)" = "鏡像文字（適用於提詞機玻璃）";
 "Font" = "字體";
 
@@ -56,7 +56,7 @@
 "Unlock editing" = "解除鎖定";
 "Empty note" = "空白便利貼";
 "note.charCount" = "%d 字";
-"note.opacity" = "透明度：%d%%";
+"note.opacity" = "不透明度：%d%%";
 
 /* ===== Timer window titles ===== */
 "window.timer" = "計時器";
@@ -66,14 +66,14 @@
 "New Sticky Note" = "新增便利貼";
 "Quick Start" = "快速開始";
 "No timers" = "沒有計時器";
-"Tap a preset or enter a time" = "點選預設值或輸入時間";
+"Tap a preset or enter a time" = "點選預設組或輸入時間";
 "Show" = "顯示";
 "Hide" = "隱藏";
 "Show / hide widget" = "顯示／隱藏小工具";
 "Align" = "對齊";
 "Align widget next to the panel" = "將小工具對齊到面板旁";
 "Window" = "視窗";
-"Open in a window (screen share / AirPlay)" = "在視窗中開啟（螢幕分享／AirPlay）";
+"Open in a window (screen share / AirPlay)" = "在視窗中開啟（螢幕共享／AirPlay）";
 "Delete timer" = "刪除計時器";
 "Reuse this timer with another duration" = "以其他時長重複使用此計時器";
 "Add Timer" = "新增計時器";
@@ -81,7 +81,7 @@
 "Close" = "關閉";
 "timer.theme" = "主題：%@";
 "timer.widgetSize" = "小工具大小：%@ (%dpt)";
-"timer.restartAs" = "將此計時器重新開始為 %@";
+"timer.restartAs" = "以 %@ 重新開始此計時器";
 "timer.next.title" = "下一個計時器";
 "timer.again" = "再來一次 %@";
 "timer.next.dismiss" = "關閉選項";
@@ -103,17 +103,17 @@
 "unit.zeroSec" = "0 秒";
 
 /* ===== Quick preset editor ===== */
-"Edit quick presets" = "編輯快速預設值";
-"Quick Presets" = "快速預設值";
+"Edit quick presets" = "編輯快速預設組";
+"Quick Presets" = "快速預設組";
 "Reset" = "重置";
 "Same format as the input field —  5:30 · 1h 20m · 45s · 10" = "格式與輸入欄位相同 —  5:30 · 1h 20m · 45s · 10";
-"Add preset" = "新增預設值";
-"Add a preset" = "新增一個預設值";
-"No readable preset — buttons stay hidden" = "沒有可辨識的預設值 — 按鈕會保持隱藏";
-"Remove preset" = "移除預設值";
-"Keep at least one preset" = "至少保留一個預設值";
+"Add preset" = "新增預設組";
+"Add a preset" = "新增一個預設組";
+"No readable preset — buttons stay hidden" = "沒有可辨識的預設組 — 按鈕會保持隱藏";
+"Remove preset" = "移除預設組";
+"Keep at least one preset" = "至少保留一個預設組";
 "preset.restore" = "還原 %@";
-"preset.max" = "最多 %d 個預設值";
+"preset.max" = "最多 %d 個預設組";
 
 /* ===== Music ===== */
 "mood.focus" = "專注";
@@ -129,8 +129,8 @@
 "Next Track" = "下一首";
 "Play With Timer" = "隨計時器播放";
 "Refresh" = "重新整理";
-"music.empty" = "沒有曲目 — 請把音訊加入「%@」資料夾";
-"music.openFolder" = "開啟「%@」資料夾";
+"music.empty" = "沒有曲目 — 請把音訊加入「%@」檔案夾";
+"music.openFolder" = "開啟「%@」檔案夾";
 "music.credits" = "音樂出處";
 "music.count.one" = "%1$d 首 · %2$@";
 "music.count.other" = "%1$d 首 · %2$@";
@@ -176,7 +176,7 @@
 "note.close" = "關閉便利貼";
 "note.close.help" = "關閉便利貼（可從選單的「重新開啟已關閉的便利貼」找回）";
 "note.color.help" = "變更便利貼顏色";
-"note.opacity.help" = "調整透明度";
+"note.opacity.help" = "調整不透明度";
 "note.fontSmaller" = "縮小文字";
 "note.fontLarger" = "放大文字";
 "teleprompter.close" = "關閉提詞機";
@@ -188,12 +188,12 @@
 "timer.inputHelp.title" = "你可以輸入";
 "timer.inputHelp.minutes" = "數字代表分鐘（10 分鐘）";
 "timer.inputHelp.colon" = "分:秒（5 分 30 秒）";
-"timer.inputHelp.hms" = "時:分:秒";
+"timer.inputHelp.hms" = "時:分:秒（1 小時 15 分）";
 "timer.inputHelp.units" = "加上單位（1 小時 20 分）";
 "timer.inputHelp.seconds" = "秒（45 秒）";
 "timer.inputHelp.pomodoro" = "專注／休息番茄鐘循環";
 "timer.inputHelp.footer" = "點選範例即可填入。計時器最長 99:59:59。";
-"chameleon.permission.title" = "變色龍需要「螢幕錄製」權限";
+"chameleon.permission.title" = "變色龍需要「螢幕錄影」權限";
 "chameleon.permission.message" = "變色龍每秒讀取一次計時器正後方的螢幕顏色，並讓背景與之相配。影像只用來判斷顏色，不會儲存，也不會傳送到任何地方。\n\n繼續後，macOS 會詢問權限。如果你先前拒絕過，請到「系統設定」開啟 StickyPresenter。";
 "chameleon.permission.continue" = "繼續";
 "chameleon.permission.openSettings" = "開啟系統設定";
@@ -214,21 +214,21 @@
 "guide.notes.title" = "便利貼";
 "guide.notes.summary" = "把講稿或提醒釘在投影片上方。";
 "guide.notes.1" = "在便利貼任何位置拖移即可移動，拖移邊緣則可調整大小。";
-"guide.notes.2" = "滑鼠移到便利貼上，就會顯示顏色、透明度和文字大小的按鈕。";
+"guide.notes.2" = "滑鼠移到便利貼上，就會顯示顏色、不透明度和文字大小的按鈕。";
 "guide.notes.3" = "鎖定便利貼，簡報時就不會誤改內容。";
 "guide.notes.4" = "不小心關掉了？選單裡的「重新開啟已關閉的便利貼」可找回最近 20 則。";
 "guide.notes.5" = "複製講稿後按 ⌘⌃V，就能變成一則新便利貼。";
 "guide.timers.title" = "計時器";
-"guide.timers.summary" = "用角落的小小工具掌握時間。";
+"guide.timers.summary" = "用畫面角落的小工具掌握簡報時間。";
 "guide.timers.1" = "在「計時器」視窗輸入時間後按 Return。欄位旁的問號會列出可用格式。";
 "guide.timers.2" = "沒有計時器時，點一下「快速開始」按鈕就能開始。按鉛筆可修改這些時間。";
 "guide.timers.3" = "「顯示／隱藏」和「對齊」可隱藏小工具，或將小工具排列在「計時器」視窗旁。";
-"guide.timers.4" = "「視窗」會把計時器開成一般視窗，這樣螢幕分享或 AirPlay 時就能只分享那個視窗。";
-"guide.timers.5" = "主題按鈕會在淺色、深色和變色龍之間切換，變色龍會配合後方的螢幕。變色龍需要「螢幕錄製」權限。";
-"guide.timers.6" = "音樂列會在你準備時播放背景音樂。曲目需要自己加到資料夾裡。";
+"guide.timers.4" = "「視窗」會把計時器開成一般視窗，這樣螢幕共享或 AirPlay 時就能只共享那個視窗。";
+"guide.timers.5" = "主題按鈕會在淺色、深色和變色龍之間切換，變色龍會配合後方的螢幕。變色龍需要「螢幕錄影」權限。";
+"guide.timers.6" = "音樂列會在你準備時播放背景音樂。曲目需要自己加到檔案夾裡。";
 "guide.pomodoro.title" = "番茄鐘";
 "guide.pomodoro.summary" = "輪流進行專注與休息，直到你停止。";
-"guide.pomodoro.1" = "用斜線輸入專注與休息時間，例如 25/5 或 50m/10m，就能開始番茄鐘。";
+"guide.pomodoro.1" = "輸入以斜線分隔的專注與休息時間，例如 25/5 或 50m/10m，就能開始番茄鐘。";
 "guide.pomodoro.2" = "每次切換都會播放不同的提示音，小工具在專注時變紅、休息時變綠。";
 "guide.pomodoro.3" = "在任何地方按 ⌘⌃B，即可開始 25 分鐘專注、5 分鐘休息。";
 "guide.teleprompter.title" = "提詞機";
@@ -240,7 +240,7 @@
 "guide.remote.title" = "iPhone 遙控器";
 "guide.remote.summary" = "在台上用 iPhone 開始和停止計時器。";
 "guide.remote.1" = "在 iPhone 的 App Store 取得 Remote Controller for Sticky。";
-"guide.remote.2" = "在 App 中選擇這部 Mac，然後輸入選單列 ▸ 遙控中的四位數代碼。";
+"guide.remote.2" = "在 App 中選擇這部 Mac，然後輸入選單列 ▸ 遙控器中的四位數代碼。";
 "guide.remote.3" = "iPhone 和 Mac 必須在同一個 Wi‑Fi。第一次之後就不需要代碼即可連線。";
 "guide.remote.4" = "一部 Mac 可由多個遙控器控制，講者和舞台監督都能使用。";
 "guide.shortcuts.title" = "快速鍵";
@@ -252,7 +252,7 @@
 "guide.done" = "開始使用";
 
 /* Remote kill switch */
-"remote.unavailable" = "iPhone 遙控暫時無法使用";
+"remote.unavailable" = "iPhone 遙控器暫時無法使用";
 
 /* Onboarding (first launch) */
 "onboarding.window" = "歡迎使用 StickyPresenter";
@@ -297,17 +297,17 @@
 "intent.openNote.note.description" = "要移到最前面的便利貼";
 
 /* ===== 앞으로 만들 기능 (원본: StickyPresenterRoadmap.swift) ===== */
-"roadmap.a11y.voiceover.title" = "更完善的 VoiceOver 支援";
-"roadmap.a11y.voiceover.detail" = "VoiceOver 會依合理的順序朗讀每則便利貼和按鈕。";
+"roadmap.a11y.voiceover.title" = "更完善的旁白支援";
+"roadmap.a11y.voiceover.detail" = "旁白會依合理的順序朗讀每則便利貼和按鈕。";
 "roadmap.a11y.contrast.title" = "更容易辨識的顏色";
-"roadmap.a11y.contrast.detail" = "即使開啟「提高對比」或有色覺障礙，便利貼顏色依然容易區分。";
+"roadmap.a11y.contrast.detail" = "即使開啟「增加對比」或有色覺障礙，便利貼顏色依然容易區分。";
 "roadmap.a11y.motion.title" = "減少動態效果";
 "roadmap.a11y.motion.detail" = "開啟「減少動態效果」後，動畫會更平緩。";
 "roadmap.lang.more.title" = "更多語言";
 "roadmap.lang.more.detail" = "除了英文和韓文，更多語言也能使用。";
 "roadmap.whatsnew.title" = "新功能介紹";
 "roadmap.whatsnew.detail" = "更新後第一次開啟 App 時，會看到新增了什麼。";
-"roadmap.feedback.reply.title" = "回覆你的意見回饋";
+"roadmap.feedback.reply.title" = "接收意見回覆";
 "roadmap.feedback.reply.detail" = "直接在 App 中閱讀我們對你意見的回覆。";
 "roadmap.sync.icloud.title" = "所有 Mac 上的便利貼";
 "roadmap.sync.icloud.detail" = "透過 iCloud 在其他 Mac 上接續使用同樣的便利貼。";
@@ -329,16 +329,16 @@
 "a11y.timer.remaining" = "剩餘 %@";
 "a11y.timer.finished" = "時間到";
 "a11y.timer.almostUp" = "即將結束";
-"a11y.preset.field" = "預設長度";
+"a11y.preset.field" = "預設組時間";
 "a11y.music.volume" = "音樂音量";
 "a11y.music.more" = "更多音樂選項";
 "a11y.input.start" = "開始";
 "a11y.input.minus30" = "減30秒";
 "a11y.input.plus30" = "加30秒";
 "a11y.input.theme" = "主題";
-"a11y.input.size" = "尺寸 %@";
+"a11y.input.size" = "大小 %@";
 "a11y.input.delete" = "刪除";
-"a11y.input.presets" = "預設";
+"a11y.input.presets" = "預設組";
 "a11y.input.music" = "音樂";
 "a11y.input.more" = "更多";
 "a11y.input.color" = "顏色";
@@ -356,10 +356,10 @@
 /* ===== Plus · Pro ===== */
 "notes.export.failed" = "無法儲存便利貼";
 "notes.export.filename" = "StickyPresenter 便利貼.json";
-"notes.import.done" = "已輸入 %d 張便利貼";
-"notes.import.failed" = "無法輸入便利貼";
-"notes.import.failed.detail" = "請選擇從 StickyPresenter 輸出的便利貼檔案。";
-"notes.import.nothing" = "沒有可輸入的新便利貼，這個檔案中的便利貼已經在畫面上。";
+"notes.import.done" = "已匯入 %d 張便利貼";
+"notes.import.failed" = "無法匯入便利貼";
+"notes.import.failed.detail" = "請選擇從 StickyPresenter 匯出的便利貼檔案。";
+"notes.import.nothing" = "沒有可匯入的新便利貼，這個檔案中的便利貼已經在畫面上。";
 "plan.buy.lifetime" = "永久買斷";
 "plan.buy.monthly" = "開始月訂閱";
 "plan.buy.upgrade" = "升級為 Pro 永久版";
@@ -374,7 +374,7 @@
 "plan.plus.chameleon" = "變色龍主題（隨背後畫面顏色變化）";
 "plan.plus.mirror" = "提詞機鏡像（用於提詞機玻璃）";
 "plan.plus.music" = "四種氛圍的背景音樂";
-"plan.plus.presets" = "自訂快速預設值";
+"plan.plus.presets" = "自訂快速預設組";
 "plan.plus.tagline" = "便利貼和計時器隨心用，舞台照你來。";
 "plan.plus.unlimited" = "便利貼和計時器無限量";
 "plan.price.perMonth" = "%@ / 月";
@@ -395,7 +395,7 @@
 "plan.reason.notes.note" = "Plus 可以隨意新增便利貼。畫面上現有的便利貼維持不變。";
 "plan.reason.notes.title" = "免費的 %d 張便利貼都已用上";
 "plan.reason.presets.note" = "把常用的簡報時間做成按鈕，一鍵開始。";
-"plan.reason.presets.title" = "編輯快速預設值需要 Plus";
+"plan.reason.presets.title" = "編輯快速預設組需要 Plus";
 "plan.reason.remote.note" = "Pro 不限次數，站在講台上就能操控計時器，不必走回 Mac。";
 "plan.reason.remote.title" = "你已用 iPhone 掌控了 %d 場簡報";
 "plan.reason.shortcuts.note" = "一句話或一個捷徑，就能開始計時器、番茄鐘或便利貼。";
@@ -423,7 +423,7 @@
 "plan.table.notesFree" = "%d 張";
 "plan.table.notIncluded" = "不包含";
 "plan.table.pomodoro" = "番茄鐘";
-"plan.table.presets" = "編輯快速預設值";
+"plan.table.presets" = "編輯快速預設組";
 "plan.table.remote" = "iPhone 遙控器";
 "plan.table.remoteTrial" = "試用 %d 次";
 "plan.table.shortcuts" = "捷徑和 Siri";
@@ -441,10 +441,10 @@
 "plan.tier.free" = "免費";
 "remote.problem.trialEnded" = "iPhone 遙控器的 %d 次試用已用完 — 用 Pro 繼續⋯";
 "remote.trial.left" = "iPhone 遙控器試用剩下 %d 次 — 查看 Pro⋯";
-"settings.exportNotes" = "輸出便利貼⋯";
-"settings.importNotes" = "輸入便利貼⋯";
+"settings.exportNotes" = "匯出便利貼⋯";
+"settings.importNotes" = "匯入便利貼⋯";
 "settings.notes" = "便利貼";
-"plan.shortcuts.dialog" = "透過捷徑和 Siri 開始需要 StickyPresenter Pro。請在 Mac 上查看。";
+"plan.shortcuts.dialog" = "從捷徑和 Siri 啟動是 StickyPresenter Pro 的功能。請在 Mac 上查看。";
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
 "intent.addNote.title" = "新增便利貼";

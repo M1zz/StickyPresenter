@@ -41,7 +41,7 @@
 "alert.removeAll.confirm" = "Verwijder alles";
 
 /* ===== First-launch guide note ===== */
-"guide.note" = "👋 Handleiding StickyPresenter\n\n📌 Sleep om een notitie te verplaatsen\n🖱 Beweeg de muis erover om de knoppen te tonen\n🎨 Pas kleur · doorzichtigheid · lettergrootte aan\n🔒 Met de slotknop kan niets worden gewijzigd\n\n⌘⌃N  Nieuwe notitie\n⌘⌃T  Open timers\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Toon alle notities\n⌘⌃H  Verberg alle notities\n\n💡 Je kunt ook een notitie maken\n   direct vanuit de timerknoppen!";
+"guide.note" = "👋 Handleiding StickyPresenter\n\n📌 Sleep om een notitie te verplaatsen\n🖱 Beweeg de muis erover om de knoppen te tonen\n🎨 Pas kleur · dekking · lettergrootte aan\n🔒 Vergrendel met de slotknop tegen wijzigingen\n\n⌘⌃N  Nieuwe notitie\n⌘⌃T  Open timers\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Toon alle notities\n⌘⌃H  Verberg alle notities\n\n💡 Je kunt ook een notitie maken\n   direct vanuit de timerknoppen!";
 
 /* ===== Teleprompter ===== */
 "teleprompter.placeholder" = "Plak hier je script...\n\nDe teleprompter scrolt de tekst automatisch.\n\nGebruik de knoppen om snelheid en lettergrootte aan te passen.";
@@ -49,7 +49,7 @@
 "Preview mode" = "Voorvertoning";
 "Edit text" = "Tekst bewerken";
 "Mirror text (for teleprompter glass)" = "Tekst spiegelen (voor teleprompterglas)";
-"Font" = "Lettertype";
+"Font" = "Tekst";
 
 /* ===== Sticky note ===== */
 "Lock editing" = "Bewerken vergrendelen";
@@ -73,7 +73,7 @@
 "Align" = "Lijn uit";
 "Align widget next to the panel" = "Lijn de widget uit naast het paneel";
 "Window" = "Venster";
-"Open in a window (screen share / AirPlay)" = "Open in een venster (scherm delen / AirPlay)";
+"Open in a window (screen share / AirPlay)" = "Open in een venster (schermdeling / AirPlay)";
 "Delete timer" = "Verwijder timer";
 "Reuse this timer with another duration" = "Gebruik deze timer opnieuw met een andere duur";
 "Add Timer" = "Voeg timer toe";
@@ -121,7 +121,7 @@
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Opgewekt";
 "mood.focus.hint" = "Rustige instrumentale muziek – voor geconcentreerd werk en oefenen";
-"mood.calm.hint" = "Ambient en solopiano – om tot rust te komen voor een praatje";
+"mood.calm.hint" = "Ambient en solopiano – om tot rust te komen voor een presentatie";
 "mood.jazz.hint" = "Café-jazz en bossanova – voor ontspannen zalen en gesprekken";
 "mood.upbeat.hint" = "Lichte pop en funk – voor opwarmen en pauzes";
 "Play music" = "Speel muziek af";
@@ -153,7 +153,7 @@
 "menu.settings" = "⚙️ Instellingen…";
 "alert.ok" = "OK";
 "alert.notesCorrupt.title" = "Je opgeslagen notities konden niet worden gelezen";
-"alert.notesCorrupt.message" = "Het notitiebestand is beschadigd, dus StickyPresenter start leeg. Het originele bestand is bewaard als %@. Heb je het nodig om te herstellen, stuur het dan naar de ontwikkelaar.";
+"alert.notesCorrupt.message" = "Het notitiebestand is beschadigd, dus StickyPresenter start leeg. Het originele bestand is bewaard als %@. Wil je het laten herstellen, stuur het dan naar de ontwikkelaar.";
 "alert.notesCorrupt.reveal" = "Toon in Finder";
 "window.guide" = "Gebruikershandleiding StickyPresenter";
 "settings.general" = "Algemeen";
@@ -194,7 +194,7 @@
 "timer.inputHelp.pomodoro" = "Pomodoro-cyclus van focus en pauze";
 "timer.inputHelp.footer" = "Klik op een voorbeeld om het in te vullen. Timers kunnen maximaal 99:59:59 duren.";
 "chameleon.permission.title" = "Kameleon heeft toestemming voor schermopname nodig";
-"chameleon.permission.message" = "Kameleon leest één keer per seconde de kleur van het scherm vlak achter de timer en past de achtergrond daarop aan. De afbeelding wordt alleen gebruikt om een kleur te bepalen en wordt nergens opgeslagen of naartoe gestuurd.\n\nAls je doorgaat, vraagt macOS om toestemming. Heb je die eerder geweigerd, zet StickyPresenter dan aan in Systeeminstellingen.";
+"chameleon.permission.message" = "Kameleon leest één keer per seconde de kleur van het scherm vlak achter de timer en past de achtergrond daarop aan. De afbeelding wordt alleen gebruikt om een kleur te bepalen en wordt nooit bewaard of ergens naartoe gestuurd.\n\nAls je doorgaat, vraagt macOS om toestemming. Heb je die eerder geweigerd, zet StickyPresenter dan aan in Systeeminstellingen.";
 "chameleon.permission.continue" = "Ga door";
 "chameleon.permission.openSettings" = "Open Systeeminstellingen";
 "chameleon.permission.skip" = "Sla over";
@@ -211,8 +211,8 @@
 "guide.welcome.2" = "Alles zit in het notitiesymbool in de menubalk. Er is geen symbool in het Dock.";
 "guide.welcome.3" = "Notities worden tijdens het typen op deze Mac bewaard en staan de volgende keer op dezelfde plek.";
 "guide.welcome.4" = "Open deze handleiding op elk moment via menubalk ▸ Help ▸ Gebruikershandleiding.";
-"guide.notes.title" = "Plaknotities";
-"guide.notes.summary" = "Zet je script of herinneringen boven op je dia’s.";
+"guide.notes.title" = "Notities";
+"guide.notes.summary" = "Zet je script of aantekeningen boven op je dia’s.";
 "guide.notes.1" = "Sleep ergens op een notitie om hem te verplaatsen. Sleep aan een rand om het formaat te wijzigen.";
 "guide.notes.2" = "Beweeg de muis over een notitie om de knoppen voor kleur, dekking en tekstgrootte te tonen.";
 "guide.notes.3" = "Vergrendel een notitie zodat er tijdens je presentatie niets per ongeluk verandert.";
@@ -221,16 +221,16 @@
 "guide.timers.title" = "Timers";
 "guide.timers.summary" = "Houd de tijd in de gaten met een klein widgetje in de hoek.";
 "guide.timers.1" = "Voer een tijd in het venster Timers in en druk op Return. Het vraagteken naast het veld toont de notaties.";
-"guide.timers.2" = "Zonder timers start één klik op een Snelstart-knop er een. Met het potlood pas je die tijden aan.";
-"guide.timers.3" = "Tonen/verbergen en Uitlijnen verbergen een widget of zetten widgets naast het venster Timers.";
-"guide.timers.4" = "Venster opent de timer als gewoon venster, zodat je alleen dat venster kunt delen via scherm delen of AirPlay.";
+"guide.timers.2" = "Lopen er geen timers, dan start je er een met één klik op een Snelstart-knop. Met het potlood pas je die tijden aan.";
+"guide.timers.3" = "Met Toon/Verberg verberg je een widget en met Lijn uit zet je widgets netjes naast het venster Timers.";
+"guide.timers.4" = "Venster opent de timer als gewoon venster, zodat je alleen dat venster kunt delen via schermdeling of AirPlay.";
 "guide.timers.5" = "De themaknop wisselt tussen licht, donker en Kameleon, dat zich aanpast aan het scherm erachter. Kameleon heeft toestemming voor schermopname nodig.";
 "guide.timers.6" = "De muziekbalk speelt achtergrondmuziek terwijl je je voorbereidt. De nummers zet je zelf in een map.";
 "guide.pomodoro.title" = "Pomodoro";
 "guide.pomodoro.summary" = "Wissel focus- en pauzesessies af tot je stopt.";
 "guide.pomodoro.1" = "Typ focus- en pauzetijd met een schuine streep, zoals 25/5 of 50m/10m, om een pomodoro te starten.";
 "guide.pomodoro.2" = "Bij elke wissel klinkt een andere toon en de widget wordt rood bij focus en groen bij pauze.";
-"guide.pomodoro.3" = "Druk ergens op ⌘⌃B om 25 minuten focus met pauzes van 5 minuten te starten.";
+"guide.pomodoro.3" = "Druk waar dan ook op ⌘⌃B om 25 minuten focus met pauzes van 5 minuten te starten.";
 "guide.teleprompter.title" = "Teleprompter";
 "guide.teleprompter.summary" = "Je script scrolt in een gelijkmatig tempo, zodat je kunt lezen terwijl je in de camera kijkt.";
 "guide.teleprompter.1" = "Kopieer je script en druk op ⌘⌃P om het in de teleprompter te openen. Met het potlood bewerk je het daar.";
@@ -259,7 +259,7 @@
 "onboarding.menubar.title" = "StickyPresenter zit in je menubalk";
 "onboarding.menubar.body" = "Er is geen symbool in het Dock. Notities, timers, teleprompter en instellingen zitten allemaal in het notitiesymbool rechtsboven op je scherm.";
 "onboarding.menubar.icon" = "Zoek dit symbool in de menubalk";
-"onboarding.hotkeys.title" = "Toetsen die tijdens je praatje werken";
+"onboarding.hotkeys.title" = "Toetsen die tijdens je presentatie werken";
 "onboarding.hotkeys.body" = "Deze sneltoetsen werken zelfs als Keynote of PowerPoint op volledig scherm staat, zonder dat je je dia’s hoeft te verlaten.";
 "onboarding.launch.title" = "Klaar voor je presenteert";
 "onboarding.launch.body" = "Open StickyPresenter bij het inloggen, zodat je notities en timers al klaarstaan als je het podium op loopt.";
@@ -300,9 +300,9 @@
 "roadmap.a11y.voiceover.title" = "Betere ondersteuning voor VoiceOver";
 "roadmap.a11y.voiceover.detail" = "VoiceOver leest elke notitie en knop voor in een logische volgorde.";
 "roadmap.a11y.contrast.title" = "Kleuren die makkelijker te zien zijn";
-"roadmap.a11y.contrast.detail" = "Notitiekleuren blijven goed te onderscheiden, ook met Hoger contrast of kleurenblindheid.";
+"roadmap.a11y.contrast.detail" = "Notitiekleuren blijven goed te onderscheiden, ook met ‘Verhoog contrast’ of kleurenblindheid.";
 "roadmap.a11y.motion.title" = "Minder beweging";
-"roadmap.a11y.motion.detail" = "Met Beperk beweging aan worden animaties rustiger.";
+"roadmap.a11y.motion.detail" = "Met ‘Verminder beweging’ aan worden animaties rustiger.";
 "roadmap.lang.more.title" = "Meer talen";
 "roadmap.lang.more.detail" = "Gebruik de app in meer talen, niet alleen Engels en Koreaans.";
 "roadmap.whatsnew.title" = "Wat is er nieuw";
@@ -316,7 +316,7 @@
 "roadmap.notifications.title" = "Timermeldingen";
 "roadmap.notifications.detail" = "Ontvang een melding als een timer afloopt, ook als je in een andere app zit.";
 "roadmap.siri-ai.title" = "Vraag het gewoon aan Siri";
-"roadmap.siri-ai.detail" = "Siri vindt je notities en start meteen timers, ook als je de naam van de app niet noemt.";
+"roadmap.siri-ai.detail" = "Straks vindt Siri je notities en start meteen timers, ook als je de naam van de app niet noemt.";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
 "tip.talks" = "Je hebt al %d presentaties gegeven met StickyPresenter";
@@ -328,8 +328,8 @@
 "a11y.timer.plus30" = "30 seconden erbij";
 "a11y.timer.remaining" = "Nog %@";
 "a11y.timer.finished" = "Tijd is om";
-"a11y.timer.almostUp" = "Bijna klaar";
-"a11y.preset.field" = "Duur van voorkeuze";
+"a11y.timer.almostUp" = "Tijd bijna om";
+"a11y.preset.field" = "Duur van voorinstelling";
 "a11y.music.volume" = "Muziekvolume";
 "a11y.music.more" = "Meer muziekopties";
 "a11y.input.start" = "Start";
@@ -338,7 +338,7 @@
 "a11y.input.theme" = "Thema";
 "a11y.input.size" = "Grootte %@";
 "a11y.input.delete" = "Verwijder";
-"a11y.input.presets" = "Voorkeuzes";
+"a11y.input.presets" = "Voorinstellingen";
 "a11y.input.music" = "Muziek";
 "a11y.input.more" = "Meer";
 "a11y.input.color" = "Kleur";
@@ -361,10 +361,10 @@
 "notes.import.failed.detail" = "Kies een notitiebestand dat uit StickyPresenter is geëxporteerd.";
 "notes.import.nothing" = "Niets nieuws om te importeren: de notities in dit bestand staan al op je scherm.";
 "plan.buy.lifetime" = "Koop voor altijd";
-"plan.buy.monthly" = "Start per maand";
+"plan.buy.monthly" = "Start maandabonnement";
 "plan.buy.upgrade" = "Upgrade naar Pro voor altijd";
-"plan.buy.weekly" = "Start per week";
-"plan.buy.yearly" = "Start per jaar";
+"plan.buy.weekly" = "Start weekabonnement";
+"plan.buy.yearly" = "Start jaarabonnement";
 "plan.current" = "Huidig abonnement";
 "plan.free.tagline" = "Je eerste presentatie van begin tot eind met deze ene app – gratis.";
 "plan.later" = "Niet nu";
@@ -372,7 +372,7 @@
 "plan.loadFailed" = "De abonnementen konden niet worden geladen. Controleer je internetverbinding en probeer het opnieuw.";
 "plan.loading" = "Abonnementen laden…";
 "plan.plus.chameleon" = "Kameleon-thema dat zich aanpast aan het scherm erachter";
-"plan.plus.mirror" = "Gespiegelde teleprompter voor promptglas";
+"plan.plus.mirror" = "Gespiegelde teleprompter voor teleprompterglas";
 "plan.plus.music" = "Achtergrondmuziek in vier sferen";
 "plan.plus.presets" = "Eigen snelle voorinstellingen bewerken";
 "plan.plus.tagline" = "Notities en timers zonder grenzen, op een podium dat van jou is.";
@@ -382,14 +382,14 @@
 "plan.privacy" = "Privacybeleid";
 "plan.pro.everythingInPlus" = "Alles van Plus";
 "plan.pro.remote" = "iPhone-afstandsbediening met alle bedieningen";
-"plan.pro.shortcuts" = "Timers, Pomodoro’s en notities starten met Opdrachten en Siri";
+"plan.pro.shortcuts" = "Timers, pomodoro’s en notities starten met Opdrachten en Siri";
 "plan.pro.tagline" = "Leid je presentatie zonder je Mac aan te raken.";
 "plan.pro.timerWindow" = "Timer in een eigen venster voor schermdeling en AirPlay";
-"plan.pro.widget" = "Widget in het berichtencentrum";
+"plan.pro.widget" = "Widget in het meldingencentrum";
 "plan.reason.chameleon.note" = "De timer neemt de kleuren erachter over en past in elke dia.";
 "plan.reason.chameleon.title" = "Het Kameleon-thema zit in Plus";
-"plan.reason.mirror.note" = "Je tekst is goed leesbaar op het glas van de teleprompter.";
-"plan.reason.mirror.title" = "Gespiegelde teleprompter zit in Plus";
+"plan.reason.mirror.note" = "Je script is gewoon leesbaar op teleprompterglas, niet in spiegelbeeld.";
+"plan.reason.mirror.title" = "De gespiegelde teleprompter zit in Plus";
 "plan.reason.music.note" = "Kies een van vier sferen en laat muziek meespelen met je timer.";
 "plan.reason.music.title" = "Achtergrondmuziek zit in Plus";
 "plan.reason.notes.note" = "Met Plus voeg je zoveel notities toe als je wilt. De notities op je scherm blijven gewoon staan.";
@@ -398,7 +398,7 @@
 "plan.reason.presets.title" = "Snelle voorinstellingen bewerken zit in Plus";
 "plan.reason.remote.note" = "Met Pro zonder limiet: bedien de timer vanaf het spreekgestoelte zonder terug te lopen naar je Mac.";
 "plan.reason.remote.title" = "Je hebt %d presentaties vanaf je iPhone geleid";
-"plan.reason.shortcuts.note" = "Start een timer, Pomodoro of notitie met één zin of één opdracht.";
+"plan.reason.shortcuts.note" = "Start een timer, pomodoro of notitie met één zin of één opdracht.";
 "plan.reason.shortcuts.title" = "Opdrachten en Siri zitten in Pro";
 "plan.reason.talks.note" = "Met Plus zet je zoveel notities en timers neer als je wilt en stem je het podium af op je presentatie.";
 "plan.reason.talks.title" = "Je bent %d keer binnen de tijd gebleven";
@@ -412,10 +412,10 @@
 "plan.restore.none" = "Er zijn geen aankopen gevonden voor dit Apple Account.";
 "plan.settings.earlyUser" = "Je gebruikt de app al sinds alles gratis was, dus Pro blijft van jou.";
 "plan.settings.seePlans" = "Bekijk abonnementen";
-"plan.showShortTerms" = "Toon per week en per maand";
+"plan.showShortTerms" = "Toon week- en maandabonnementen";
 "plan.subtitle" = "Maak het podium van jou en bedien het zonder je Mac aan te raken. Betaal per jaar of eenmalig voor altijd.";
 "plan.table.chameleon" = "Kameleon-thema";
-"plan.table.hotkeys" = "Toetscombinaties";
+"plan.table.hotkeys" = "Sneltoetsen";
 "plan.table.included" = "Inbegrepen";
 "plan.table.mirror" = "Gespiegelde teleprompter";
 "plan.table.music" = "Achtergrondmuziek";
@@ -434,13 +434,13 @@
 "plan.table.timerWindow" = "Timervenster (schermdeling, AirPlay)";
 "plan.table.title" = "Vergelijk";
 "plan.table.unlimited" = "Onbeperkt";
-"plan.table.widget" = "Widget in het berichtencentrum";
+"plan.table.widget" = "Widget in het meldingencentrum";
 "plan.term.monthly" = "Per maand";
 "plan.term.weekly" = "Per week";
 "plan.terms" = "Gebruiksvoorwaarden";
 "plan.tier.free" = "Gratis";
 "remote.problem.trialEnded" = "Alle %d gratis presentaties met de iPhone-afstandsbediening gebruikt – Ga verder met Pro…";
-"remote.trial.left" = "Gratis presentaties met de iPhone-afstandsbediening: %d – Bekijk Pro…";
+"remote.trial.left" = "Resterende gratis presentaties met de iPhone-afstandsbediening: %d – Bekijk Pro…";
 "settings.exportNotes" = "Notities exporteren…";
 "settings.importNotes" = "Notities importeren…";
 "settings.notes" = "Notities";
@@ -460,20 +460,20 @@
 "intent.remaining.running %@ %@" = "Nog %2$@ op ‘%1$@’.";
 "intent.remaining.paused %@ %@" = "‘%1$@’ is gepauzeerd, nog %2$@.";
 "intent.remaining.none" = "Er loopt geen timer.";
-"intent.remaining.short" = "Tijd over";
+"intent.remaining.short" = "Resterende tijd";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "De tijd op de telefoons van deelnemers";
+"timer.share.title" = "Toon resterende tijd op telefoons van deelnemers";
 "timer.share.help" = "Scan de QR-code om de resterende tijd groot op een telefoon te zien. Pauzeer je of verander je de tijd, toon hem dan opnieuw.";
 "timer.share.copy" = "Link kopiëren";
-"roadmap.invite.clip.title" = "De tijd op de telefoons van deelnemers";
+"roadmap.invite.clip.title" = "Toon resterende tijd op telefoons van deelnemers";
 "roadmap.invite.clip.detail" = "Deelnemers openen een link of QR-code en zien de resterende tijd groot, zonder app.";
 "plan.table.hideScript" = "Notities en script verbergen bij schermdeling";
 "plan.reason.hideScript.title" = "Notities en script verbergen zit in Pro";
 "plan.reason.hideScript.note" = "Jij ziet ze nog op je scherm, de anderen niet.";
 "teleprompter.hide" = "Verbergt je notities en script als je je scherm deelt of opneemt. Vergaderapps kunnen verschillen, dus controleer het vooraf even.";
 "plan.table.autoClose" = "Afgelopen timers na 10 seconden sluiten";
-"plan.reason.autoClose.title" = "Timers automatisch sluiten zit in Pro";
+"plan.reason.autoClose.title" = "Afgelopen timers automatisch sluiten zit in Pro";
 "plan.reason.autoClose.note" = "Tien seconden na afloop verdwijnt de timer vanzelf van je scherm.";
 "timer.position" = "Positie van het timervenster";
 "timer.position.topLeft" = "Verplaats naar linksboven";

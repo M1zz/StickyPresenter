@@ -120,7 +120,7 @@
 "mood.calm" = "Calma";
 "mood.jazz" = "Jazz";
 "mood.upbeat" = "Energia";
-"mood.focus.hint" = "Brani strumentali costanti: lavoro intenso e prove";
+"mood.focus.hint" = "Brani strumentali tranquilli: per concentrarsi e provare";
 "mood.calm.hint" = "Ambient e pianoforte solo: per rilassarsi prima di un intervento";
 "mood.jazz.hint" = "Jazz da caffè e bossa nova: per sale rilassate e conversazioni";
 "mood.upbeat.hint" = "Pop leggero e funk: per scaldarsi e per le pause";
@@ -235,7 +235,7 @@
 "guide.teleprompter.summary" = "Il testo scorre a ritmo costante e puoi leggere guardando la telecamera.";
 "guide.teleprompter.1" = "Copia il tuo testo e premi ⌘⌃P per aprirlo nel gobbo. Con la matita lo modifichi lì.";
 "guide.teleprompter.2" = "Premi Riproduci per far partire lo scorrimento. Si ferma da solo alla fine del testo.";
-"guide.teleprompter.3" = "Specchia capovolge il testo per i gobbi con vetro riflettente.";
+"guide.teleprompter.3" = "Specchia inverte il testo in orizzontale per i gobbi con vetro riflettente.";
 "guide.teleprompter.4" = "Velocità, dimensione del testo e specchio vengono ricordati per la volta successiva.";
 "guide.remote.title" = "Telecomando iPhone";
 "guide.remote.summary" = "Avvia e ferma i timer dal tuo iPhone mentre sei sul palco.";
@@ -255,13 +255,13 @@
 "remote.unavailable" = "Il telecomando iPhone non è al momento disponibile";
 
 /* Onboarding (first launch) */
-"onboarding.window" = "Benvenuto in StickyPresenter";
-"onboarding.menubar.title" = "StickyPresenter vive nella barra dei menu";
+"onboarding.window" = "Ti diamo il benvenuto in StickyPresenter";
+"onboarding.menubar.title" = "StickyPresenter si trova nella barra dei menu";
 "onboarding.menubar.body" = "Non c’è nessuna icona nel Dock. Note, timer, gobbo elettronico e impostazioni si trovano tutti nell’icona della nota in alto a destra sullo schermo.";
 "onboarding.menubar.icon" = "Cerca questa icona nella barra dei menu";
-"onboarding.hotkeys.title" = "Tasti che funzionano durante il tuo intervento";
+"onboarding.hotkeys.title" = "Scorciatoie da usare durante il tuo intervento";
 "onboarding.hotkeys.body" = "Queste scorciatoie funzionano anche con Keynote o PowerPoint a schermo intero, senza uscire dalle slide.";
-"onboarding.launch.title" = "Pronto prima di presentare";
+"onboarding.launch.title" = "Tutto pronto prima di presentare";
 "onboarding.launch.body" = "Apri StickyPresenter al login, così note e timer ti aspettano già quando sali sul palco.";
 "onboarding.launch.later" = "Puoi cambiarlo in qualsiasi momento in Impostazioni.";
 "onboarding.back" = "Indietro";
@@ -306,15 +306,15 @@
 "roadmap.lang.more.title" = "Altre lingue";
 "roadmap.lang.more.detail" = "Usa l’app in più lingue, non solo inglese e coreano.";
 "roadmap.whatsnew.title" = "Novità";
-"roadmap.whatsnew.detail" = "Dopo un aggiornamento, scopri le novità la prima volta che apri l’app.";
+"roadmap.whatsnew.detail" = "Dopo un aggiornamento, vedrai le novità la prima volta che apri l’app.";
 "roadmap.feedback.reply.title" = "Risposte ai tuoi commenti";
 "roadmap.feedback.reply.detail" = "Leggi le nostre risposte ai tuoi commenti direttamente nell’app.";
 "roadmap.sync.icloud.title" = "Le note su tutti i tuoi Mac";
-"roadmap.sync.icloud.detail" = "Ritrova le stesse note sugli altri Mac con iCloud.";
+"roadmap.sync.icloud.detail" = "Potrai ritrovare le stesse note sugli altri tuoi Mac con iCloud.";
 "roadmap.backup.title" = "Esporta e importa note";
 "roadmap.backup.detail" = "Salva le note in un file e ricaricale su un altro Mac.";
 "roadmap.notifications.title" = "Avvisi del timer";
-"roadmap.notifications.detail" = "Ricevi una notifica quando un timer finisce, anche se sei in un’altra app.";
+"roadmap.notifications.detail" = "Riceverai una notifica quando un timer finisce, anche se sei in un’altra app.";
 "roadmap.siri-ai.title" = "Basta chiederlo a Siri";
 "roadmap.siri-ai.detail" = "Siri troverà le tue note e avvierà subito i timer, anche senza dire il nome dell’app.";
 
@@ -360,19 +360,19 @@
 "notes.import.failed" = "Impossibile importare le note";
 "notes.import.failed.detail" = "Scegli un file di note esportato da StickyPresenter.";
 "notes.import.nothing" = "Niente di nuovo da importare: le note di questo file sono già sullo schermo.";
-"plan.buy.lifetime" = "Acquista a vita";
-"plan.buy.monthly" = "Inizia mensile";
+"plan.buy.lifetime" = "Acquista licenza a vita";
+"plan.buy.monthly" = "Attiva piano mensile";
 "plan.buy.upgrade" = "Passa a Pro a vita";
-"plan.buy.weekly" = "Inizia settimanale";
-"plan.buy.yearly" = "Inizia annuale";
+"plan.buy.weekly" = "Attiva piano settimanale";
+"plan.buy.yearly" = "Attiva piano annuale";
 "plan.current" = "Piano attuale";
 "plan.free.tagline" = "La tua prima presentazione, dall’inizio alla fine, con questa sola app e gratis.";
 "plan.later" = "Non ora";
-"plan.legal.subscription" = "Gli abbonamenti si rinnovano automaticamente allo stesso prezzo se non vengono disdetti almeno 24 ore prima della fine del periodo e sono addebitati sul tuo Account Apple. I nuovi abbonati annuali possono avere un primo anno scontato, che poi si rinnova al prezzo normale. Gestisci o disdici nelle impostazioni del tuo account App Store. L’acquisto a vita è un pagamento unico, non un abbonamento.";
+"plan.legal.subscription" = "Gli abbonamenti si rinnovano automaticamente allo stesso prezzo se non vengono disdetti almeno 24 ore prima della fine del periodo e sono addebitati sul tuo Apple Account. I nuovi abbonati annuali possono avere un primo anno scontato, che poi si rinnova al prezzo normale. Gestisci o disdici nelle impostazioni del tuo account App Store. L’acquisto a vita è un pagamento unico, non un abbonamento.";
 "plan.loadFailed" = "Impossibile caricare i piani. Controlla la connessione a Internet e riprova.";
 "plan.loading" = "Caricamento dei piani…";
 "plan.plus.chameleon" = "Tema Camaleonte che si adatta allo schermo dietro";
-"plan.plus.mirror" = "Gobbo a specchio per il vetro del prompter";
+"plan.plus.mirror" = "Testo a specchio per il vetro del gobbo";
 "plan.plus.music" = "Musica di sottofondo in quattro atmosfere";
 "plan.plus.presets" = "Preset rapidi personalizzati";
 "plan.plus.tagline" = "Note e timer senza limiti, su un palco tutto tuo.";
@@ -383,7 +383,7 @@
 "plan.pro.everythingInPlus" = "Tutto ciò che offre Plus";
 "plan.pro.remote" = "Telecomando iPhone con tutti i comandi";
 "plan.pro.shortcuts" = "Timer, Pomodoro e note con Comandi Rapidi e Siri";
-"plan.pro.tagline" = "Guida la presentazione senza mettere mano al Mac.";
+"plan.pro.tagline" = "Guida la presentazione senza toccare il Mac.";
 "plan.pro.timerWindow" = "Timer in una finestra a parte per condivisione schermo e AirPlay";
 "plan.pro.widget" = "Widget del Centro Notifiche";
 "plan.reason.chameleon.note" = "Il timer prende i colori di ciò che ha dietro e si fonde con ogni slide.";
@@ -397,11 +397,11 @@
 "plan.reason.presets.note" = "Trasforma le durate che usi più spesso in pulsanti che partono con un clic.";
 "plan.reason.presets.title" = "La modifica dei preset rapidi è inclusa in Plus";
 "plan.reason.remote.note" = "Con Pro senza limiti: guida il timer dal leggio senza tornare al Mac.";
-"plan.reason.remote.title" = "Hai guidato %d presentazioni dall’iPhone";
+"plan.reason.remote.title" = "Presentazioni guidate dall’iPhone: %d";
 "plan.reason.shortcuts.note" = "Avvia un timer, un Pomodoro o una nota con una frase o un comando rapido.";
 "plan.reason.shortcuts.title" = "Comandi Rapidi e Siri sono inclusi in Pro";
 "plan.reason.talks.note" = "Con Plus mostri tutte le note e i timer che vuoi e adatti il palco alla tua presentazione.";
-"plan.reason.talks.title" = "Hai rispettato i tempi in %d presentazioni";
+"plan.reason.talks.title" = "Presentazioni concluse nei tempi: %d";
 "plan.reason.timers.note" = "Con Plus avvii tutti i timer che vuoi. Quelli in corso continuano.";
 "plan.reason.timers.title" = "Stai usando tutti i %d timer gratuiti";
 "plan.reason.timerWindow.note" = "Mostra al pubblico il tempo rimasto su Zoom, in condivisione schermo o con AirPlay.";
@@ -409,13 +409,13 @@
 "plan.reload" = "Riprova";
 "plan.restore" = "Ripristina acquisti";
 "settings.gift" = "Regala";
-"plan.restore.none" = "Nessun acquisto trovato per questo Account Apple.";
+"plan.restore.none" = "Nessun acquisto trovato per questo Apple Account.";
 "plan.settings.earlyUser" = "Sei con noi da quando era tutto gratis: Pro resta tuo.";
 "plan.settings.seePlans" = "Vedi i piani";
 "plan.showShortTerms" = "Mostra settimanale e mensile";
 "plan.subtitle" = "Prepara il palco a modo tuo e guidalo senza toccare il Mac. Paga ogni anno o una volta per sempre.";
 "plan.table.chameleon" = "Tema Camaleonte";
-"plan.table.hotkeys" = "Abbreviazioni da tastiera";
+"plan.table.hotkeys" = "Scorciatoie da tastiera";
 "plan.table.included" = "Incluso";
 "plan.table.mirror" = "Gobbo a specchio";
 "plan.table.music" = "Musica di sottofondo";
@@ -433,7 +433,7 @@
 "plan.table.timersFree" = "%d";
 "plan.table.timerWindow" = "Finestra del timer (condivisione schermo, AirPlay)";
 "plan.table.title" = "Confronta i piani";
-"plan.table.unlimited" = "Illimitati";
+"plan.table.unlimited" = "Senza limiti";
 "plan.table.widget" = "Widget del Centro Notifiche";
 "plan.term.monthly" = "Mensile";
 "plan.term.weekly" = "Settimanale";
@@ -457,21 +457,21 @@
 "plan.notes.dialog" = "Hai raggiunto il limite di note gratuite. Guarda i piani sul Mac.";
 "intent.remaining.title" = "Tempo rimanente";
 "intent.remaining.description" = "Ti dice quanto manca al timer in corso e lo restituisce in secondi.";
-"intent.remaining.running %@ %@" = "A «%1$@» mancano %2$@.";
-"intent.remaining.paused %@ %@" = "«%1$@» è in pausa, mancano %2$@.";
+"intent.remaining.running %@ %@" = "«%1$@»: tempo rimasto %2$@.";
+"intent.remaining.paused %@ %@" = "«%1$@» è in pausa: tempo rimasto %2$@.";
 "intent.remaining.none" = "Nessun timer in corso.";
 "intent.remaining.short" = "Tempo rimasto";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "Il tempo sui telefoni dei partecipanti";
+"timer.share.title" = "Mostra il tempo sui telefoni dei partecipanti";
 "timer.share.help" = "Inquadra il QR per vedere in grande il tempo rimanente sul telefono. Se metti in pausa o cambi il tempo, mostralo di nuovo.";
 "timer.share.copy" = "Copia link";
-"roadmap.invite.clip.title" = "Il tempo sui telefoni dei partecipanti";
+"roadmap.invite.clip.title" = "Mostra il tempo sui telefoni dei partecipanti";
 "roadmap.invite.clip.detail" = "I partecipanti aprono un link o un QR e vedono in grande il tempo rimanente, senza app.";
-"plan.table.hideScript" = "Nascondi note e testo nella condivisione schermo";
-"plan.reason.hideScript.title" = "Nascondere note e testo è incluso in Pro";
+"plan.table.hideScript" = "Nascondi note e gobbo nella condivisione schermo";
+"plan.reason.hideScript.title" = "Nascondere note e gobbo è incluso in Pro";
 "plan.reason.hideScript.note" = "Tu continui a vederli sul tuo schermo, gli altri no.";
-"teleprompter.hide" = "Nasconde le note e il testo quando condividi o registri lo schermo. Può variare in base all’app di riunione: controlla prima di iniziare.";
+"teleprompter.hide" = "Nasconde le note e il gobbo quando condividi o registri lo schermo. Può variare in base all’app di riunione: controlla prima di iniziare.";
 "plan.table.autoClose" = "Chiudi i timer terminati dopo 10 secondi";
 "plan.reason.autoClose.title" = "La chiusura automatica dei timer è inclusa in Pro";
 "plan.reason.autoClose.note" = "Dieci secondi dopo la fine, il timer scompare da solo dallo schermo.";

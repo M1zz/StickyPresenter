@@ -4,7 +4,7 @@
 "widget.total" = "รวม %@";
 "widget.finished" = "%@ · สิ้นสุดแล้ว";
 "widget.running" = "%@ · กำลังทำงาน";
-"widget.paused" = "%@ · หยุดชั่วคราว";
+"widget.paused" = "%@ · หยุดชั่วคราวอยู่";
 
 /* ===== Plus · Pro ===== */
 "widget.locked.detail" = "ดูเวลาที่เหลือได้ทันทีในศูนย์การแจ้งเตือนด้วย StickyPresenter Pro";

@@ -5,7 +5,7 @@
 "실행 중인 타이머 없음" = "Tidak Ada Timer yang Berjalan";
 "아래에서 시간을 골라 시작하세요" = "Pilih waktu di bawah untuk memulai";
 "Mac에서 StickyPresenter가 켜져 있나요?" = "Apakah StickyPresenter berjalan di Mac Anda?";
-"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Ikon timer harus terlihat di bilah menu. Aplikasi tetap di sana meski semua jendelanya ditutup.";
+"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Ikon catatan harus terlihat di bar menu. Aplikasi tetap di sana meski semua jendelanya ditutup.";
 "두 기기가 같은 Wi-Fi인가요?" = "Apakah kedua perangkat berada di Wi-Fi yang sama?";
 "네트워크가 다르거나 게스트 Wi-Fi에 붙어 있으면 서로를 찾지 못합니다." = "Keduanya tidak akan saling menemukan jika berbeda jaringan atau memakai Wi-Fi tamu.";
 "iPhone의 로컬 네트워크 접근을 허용했나요?" = "Sudahkah Anda mengizinkan akses Jaringan Lokal di iPhone?";
@@ -18,7 +18,7 @@
 "연결할 Mac 고르기" = "Pilih Mac";
 "Mac을 찾는 중" = "Mencari Mac Anda";
 "%@에 연결하는 중입니다" = "Menghubungkan ke %@";
-"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Anda memerlukan kode 4 digit dari ikon timer → Remote di bilah menu Mac";
+"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Anda memerlukan kode 4 digit dari ikon catatan → Remote di bar menu Mac";
 "주변에서 StickyPresenter가 켜진 Mac을 찾고 있습니다" = "Mencari Mac terdekat yang menjalankan StickyPresenter";
 "Mac 앱 업데이트가 필요합니다" = "Aplikasi Mac perlu diperbarui";
 "연결하는 중…" = "Menghubungkan…";
@@ -26,7 +26,7 @@
 "연결 코드 %lld자리가 필요합니다" = "Perlu kode pemasangan %lld digit";
 "확인해 보세요" = "Hal yang Perlu Diperiksa";
 "iPhone 설정 열기" = "Buka Pengaturan iPhone";
-"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Klik ikon timer di bilah menu Mac, lalu masukkan **Kode Pemasangan** yang tampil di bawah **Remote**.";
+"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Klik ikon catatan di bar menu Mac, lalu masukkan **Kode Pemasangan** yang tampil di bawah **Remote**.";
 "연결" = "Hubungkan";
 "연결 코드" = "Kode Pemasangan";
 "취소" = "Batal";
@@ -41,7 +41,7 @@
 "일시정지" = "Jeda";
 "시작" = "Mulai";
 "창 크기" = "Ukuran Widget";
-"초기화" = "Setel Ulang";
+"초기화" = "Atur Ulang";
 "표시" = "Tampilkan";
 "감추기" = "Sembunyikan";
 "정렬" = "Ratakan";
@@ -57,7 +57,7 @@
 "%@에 보낸 연결 요청을 아직 기다리는 중입니다. 잠시 후 다시 시도해 주세요." = "Masih menunggu jawaban dari %@. Coba lagi sebentar lagi.";
 "검색 실패 — 설정 > 개인정보 보호에서 로컬 네트워크 권한을 확인하세요" = "Pencarian gagal. Periksa akses Jaringan Lokal di Pengaturan > Privasi & Keamanan.";
 "%@에서 응답이 없습니다. Mac이 잠자기 상태가 아닌지, 두 기기가 같은 Wi-Fi인지, VPN이 꺼져 있는지 확인해 주세요." = "%@ tidak merespons. Pastikan Mac tidak sedang tidur, kedua perangkat di Wi-Fi yang sama, dan VPN dimatikan.";
-"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Kode salah. Masukkan 4 digit yang sekarang tampil di ikon timer → Remote di bilah menu Mac. Jika Anda membuat kode baru, gunakan kode baru itu.";
+"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Kode salah. Masukkan 4 digit yang sekarang tampil di ikon catatan → Remote di bar menu Mac. Jika Anda membuat kode baru, gunakan kode baru itu.";
 "%@에서 이 iPhone을 기억하지 못합니다. 목록에서 Mac을 눌러 연결 코드를 다시 넣어 주세요." = "%@ tidak lagi mengenali iPhone ini. Ketuk Mac di daftar lalu masukkan kodenya lagi.";
 "10초 넘게 Mac이 보이지 않습니다. 아래 항목을 위에서부터 하나씩 확인해 주세요." = "Lebih dari 10 detik Mac belum ditemukan. Periksa poin di bawah satu per satu dari atas.";
 
@@ -81,10 +81,10 @@
 "같은 Wi‑Fi에서 찾아요" = "Menemukan Mac di Wi‑Fi yang sama";
 "두 기기가 같은 Wi‑Fi에 있어야 서로를 찾습니다. 곧 로컬 네트워크 접근을 묻는데, 허용해야 Mac을 찾을 수 있습니다." = "Kedua perangkat harus berada di Wi‑Fi yang sama. Berikutnya Anda akan diminta mengizinkan akses Jaringan Lokal — izinkan agar aplikasi dapat menemukan Mac Anda.";
 "코드는 처음 한 번만" = "Kode cukup sekali";
-"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Pilih Mac Anda dari daftar, lalu masukkan kode empat digit yang tampil di ikon timer → Remote pada bilah menu. Selanjutnya terhubung otomatis.";
+"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Pilih Mac Anda dari daftar, lalu masukkan kode empat digit yang tampil di ikon catatan → Remote pada bar menu. Selanjutnya terhubung otomatis.";
 "Mac 앱 받기" = "Dapatkan Aplikasi Mac";
 "다음" = "Berikutnya";
-"Mac 찾기 시작" = "Cari Mac Saya";
+"Mac 찾기 시작" = "Cari Mac";
 "도움말" = "Bantuan";
 "처음 안내 다시 보기" = "Tampilkan Pengantar Lagi";
 "지원 페이지" = "Halaman Dukungan";
@@ -110,14 +110,14 @@
 /* Pro · 페이월 · 잠금 · 테마 */
 "발표를 넘기는 조작은 언제나 무료예요. 타이머 창을 꾸미고 옮기고, 손목으로 남은 시간을 받고 싶을 때 Pro를 고르세요." = "Menjalankan presentasi selalu gratis. Pilih Pro jika Anda ingin mengatur dan memindahkan jendela timer serta merasakan sisa waktu di pergelangan tangan.";
 "무료" = "Gratis";
-"연결 · 시작 · 멈춤 · 30초 조정 · 초기화" = "Hubungkan · Mulai · Jeda · ±30 detik · Setel Ulang";
+"연결 · 시작 · 멈춤 · 30초 조정 · 초기화" = "Hubungkan · Mulai · Jeda · ±30 detik · Atur Ulang";
 "새 타이머 · Siri · 단축어" = "Timer baru · Siri · Pintasan";
 "감추기 · 정렬 · 지우기" = "Sembunyikan · Ratakan · Hapus";
 "타이머 창 크기 · 테마" = "Ukuran dan tema jendela timer";
 "끌어서 옮기기 · 다른 화면으로" = "Seret untuk memindahkan · Layar lain";
 "Apple Watch 남은 시간 · 손목 진동" = "Sisa waktu di Apple Watch · Getaran di pergelangan";
 "무료로 쓸 수 있어요" = "Gratis digunakan";
-"Pro에서 열려요" = "Terbuka dengan Pro";
+"Pro에서 열려요" = "Tersedia di Pro";
 "월 구독" = "Bulanan";
 "주 구독" = "Mingguan";
 "%@ / 월" = "%@ / bulan";
@@ -150,6 +150,6 @@
 "끝났어요" = "Waktu habis";
 "링크를 받은 때부터 혼자 세요. 진행자가 멈추거나 시간을 바꾸면 새 링크를 받아 주세요." = "Menghitung mundur sendiri sejak tautan dibuat. Jika pemandu menjeda atau mengubah waktu, minta tautan baru.";
 "참가자에게 보여 주기" = "Tunjukkan ke peserta";
-"남은 시간을 내 폰에서 크게 볼 수 있어요." = "Lihat sisa waktu dalam ukuran besar di ponselmu sendiri.";
+"남은 시간을 내 폰에서 크게 볼 수 있어요." = "Lihat sisa waktu dalam ukuran besar di ponsel Anda sendiri.";
 "참가자 휴대폰에 남은 시간 띄우기" = "Tampilkan waktu di ponsel peserta";
-"링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요." = "Peserta membuka tautan atau kode QR dan melihat sisa waktu dalam ukuran besar tanpa app.";
+"링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요." = "Peserta membuka tautan atau kode QR dan melihat sisa waktu dalam ukuran besar tanpa aplikasi.";

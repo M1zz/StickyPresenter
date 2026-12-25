@@ -5,7 +5,7 @@
 "실행 중인 타이머 없음" = "Ingen tidtaker går";
 "아래에서 시간을 골라 시작하세요" = "Velg en tid nedenfor for å starte";
 "Mac에서 StickyPresenter가 켜져 있나요?" = "Kjører StickyPresenter på Macen din?";
-"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Tidtakerikonet skal vises i menylinjen. Appen blir værende der selv om du lukker alle vinduene.";
+"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Notatikonet skal vises i menylinjen. Appen blir værende der selv om du lukker alle vinduene.";
 "두 기기가 같은 Wi-Fi인가요?" = "Er begge enhetene på samme Wi-Fi?";
 "네트워크가 다르거나 게스트 Wi-Fi에 붙어 있으면 서로를 찾지 못합니다." = "På ulike nettverk eller gjeste-Wi-Fi finner de ikke hverandre.";
 "iPhone의 로컬 네트워크 접근을 허용했나요?" = "Har du tillatt tilgang til lokalt nettverk på iPhone?";
@@ -18,15 +18,15 @@
 "연결할 Mac 고르기" = "Velg en Mac";
 "Mac을 찾는 중" = "Ser etter Macen din";
 "%@에 연결하는 중입니다" = "Kobler til %@";
-"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Du trenger den firesifrede koden fra tidtakerikon → Fjernkontroll i menylinjen på Macen";
-"주변에서 StickyPresenter가 켜진 Mac을 찾고 있습니다" = "Ser i nærheten etter en Mac der StickyPresenter kjører";
+"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Du trenger den firesifrede koden fra notatikonet → Fjernkontroll i menylinjen på Macen";
+"주변에서 StickyPresenter가 켜진 Mac을 찾고 있습니다" = "Ser etter en Mac i nærheten der StickyPresenter kjører";
 "Mac 앱 업데이트가 필요합니다" = "Mac-appen må oppdateres";
 "연결하는 중…" = "Kobler til …";
 "지난번에 연결한 Mac" = "Sist tilkoblede Mac";
 "연결 코드 %lld자리가 필요합니다" = "Trenger en paringskode på %lld sifre";
 "확인해 보세요" = "Ting å sjekke";
 "iPhone 설정 열기" = "Åpne iPhone-innstillinger";
-"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Klikk på tidtakerikonet i menylinjen på Macen, og skriv inn **paringskoden** som vises under **Fjernkontroll**.";
+"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Klikk på notatikonet i menylinjen på Macen, og skriv inn **paringskoden** som vises under **Fjernkontroll**.";
 "연결" = "Koble til";
 "연결 코드" = "Paringskode";
 "취소" = "Avbryt";
@@ -44,10 +44,10 @@
 "초기화" = "Tilbakestill";
 "표시" = "Vis";
 "감추기" = "Skjul";
-"정렬" = "Juster";
+"정렬" = "Still opp";
 "삭제" = "Slett";
 "위치" = "Plassering";
-"위젯 창 없음" = "Ingen widget-vindu";
+"위젯 창 없음" = "Ikke noe widgetvindu";
 "끌어서 옮기기" = "Dra for å flytte";
 "화면 %lld/%lld · 끌어서 옮기기" = "Skjerm %1$lld/%2$lld · Dra for å flytte";
 "Mac 찾는 중…" = "Ser etter Mac …";
@@ -57,7 +57,7 @@
 "%@에 보낸 연결 요청을 아직 기다리는 중입니다. 잠시 후 다시 시도해 주세요." = "Venter fortsatt på svar fra %@. Prøv igjen om litt.";
 "검색 실패 — 설정 > 개인정보 보호에서 로컬 네트워크 권한을 확인하세요" = "Søket mislyktes. Sjekk tilgang til lokalt nettverk i Innstillinger > Personvern og sikkerhet.";
 "%@에서 응답이 없습니다. Mac이 잠자기 상태가 아닌지, 두 기기가 같은 Wi-Fi인지, VPN이 꺼져 있는지 확인해 주세요." = "%@ svarer ikke. Sjekk at Macen ikke er i dvale, at begge enhetene er på samme Wi-Fi, og at VPN er slått av.";
-"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Feil kode. Skriv inn de 4 sifrene som vises nå under tidtakerikon → Fjernkontroll i menylinjen på Macen. Har du laget en ny kode, er det den som gjelder.";
+"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Feil kode. Skriv inn de 4 sifrene som vises nå under notatikonet → Fjernkontroll i menylinjen på Macen. Har du laget en ny kode, er det den som gjelder.";
 "%@에서 이 iPhone을 기억하지 못합니다. 목록에서 Mac을 눌러 연결 코드를 다시 넣어 주세요." = "%@ kjenner ikke lenger igjen denne iPhonen. Trykk på Macen i listen og skriv inn koden på nytt.";
 "10초 넘게 Mac이 보이지 않습니다. 아래 항목을 위에서부터 하나씩 확인해 주세요." = "Ingen Mac funnet på over 10 sekunder. Gå gjennom punktene nedenfor ovenfra.";
 
@@ -81,10 +81,10 @@
 "같은 Wi‑Fi에서 찾아요" = "Finner Macen på samme Wi‑Fi";
 "두 기기가 같은 Wi‑Fi에 있어야 서로를 찾습니다. 곧 로컬 네트워크 접근을 묻는데, 허용해야 Mac을 찾을 수 있습니다." = "Begge enhetene må være på samme Wi‑Fi. Deretter blir du spurt om tilgang til lokalt nettverk – tillat det slik at appen kan finne Macen din.";
 "코드는 처음 한 번만" = "Koden trengs bare én gang";
-"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Velg Macen din i listen, og skriv inn den firesifrede koden som vises under tidtakerikon → Fjernkontroll i menylinjen. Etter det kobler den seg til av seg selv.";
+"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Velg Macen din i listen, og skriv inn den firesifrede koden som vises under notatikonet → Fjernkontroll i menylinjen. Etter det kobler den seg til av seg selv.";
 "Mac 앱 받기" = "Hent Mac-appen";
 "다음" = "Neste";
-"Mac 찾기 시작" = "Finn Macen min";
+"Mac 찾기 시작" = "Søk etter Mac";
 "도움말" = "Hjelp";
 "처음 안내 다시 보기" = "Vis introduksjonen igjen";
 "지원 페이지" = "Støtteside";
@@ -96,7 +96,7 @@
 "Mac에서 타이머 시작" = "Start tidtaker på Mac";
 "Mac의 StickyPresenter에 카운트다운 타이머를 띄웁니다. 연결되는 즉시 시작합니다." = "Starter en nedtellingstidtaker i StickyPresenter på Macen så snart fjernkontrollen kobler til.";
 "분" = "Minutter";
-"Mac에 띄울 타이머 길이(분)" = "Lengden på tidtakeren på Mac-en, i minutter";
+"Mac에 띄울 타이머 길이(분)" = "Lengden på tidtakeren på Macen, i minutter";
 "Mac에서 ${minutes}분 타이머 시작" = "Start en tidtaker på ${minutes} minutter på Mac";
 "Mac 타이머" = "Mac-tidtaker";
 
@@ -108,14 +108,14 @@
 "발표 중 남은 시간을 손목 진동으로 알려 주고, 손목에서 시작·일시정지와 30초 조정을 해요." = "Håndleddet vibrerer når tiden begynner å renne ut, og du kan starte, sette på pause eller justere med 30 sekunder rett fra klokken.";
 
 /* Pro · 페이월 · 잠금 · 테마 */
-"발표를 넘기는 조작은 언제나 무료예요. 타이머 창을 꾸미고 옮기고, 손목으로 남은 시간을 받고 싶을 때 Pro를 고르세요." = "Det er alltid gratis å styre presentasjonen. Velg Pro når du vil tilpasse og flytte tidtakervinduet og kjenne gjenværende tid på håndleddet.";
+"발표를 넘기는 조작은 언제나 무료예요. 타이머 창을 꾸미고 옮기고, 손목으로 남은 시간을 받고 싶을 때 Pro를 고르세요." = "Det er alltid gratis å styre presentasjonen. Velg Pro når du vil tilpasse og flytte tidtakervinduet og kjenne gjenstående tid på håndleddet.";
 "무료" = "Gratis";
 "연결 · 시작 · 멈춤 · 30초 조정 · 초기화" = "Koble til · Start · Pause · ±30 sekunder · Tilbakestill";
 "새 타이머 · Siri · 단축어" = "Nye tidtakere · Siri · Snarveier";
-"감추기 · 정렬 · 지우기" = "Skjul · Juster · Slett";
+"감추기 · 정렬 · 지우기" = "Skjul · Still opp · Slett";
 "타이머 창 크기 · 테마" = "Størrelse og tema for tidtakervinduet";
 "끌어서 옮기기 · 다른 화면으로" = "Dra for å flytte · Andre skjermer";
-"Apple Watch 남은 시간 · 손목 진동" = "Gjenværende tid på Apple Watch · Vibrasjon på håndleddet";
+"Apple Watch 남은 시간 · 손목 진동" = "Gjenstående tid på Apple Watch · Vibrasjon på håndleddet";
 "무료로 쓸 수 있어요" = "Gratis å bruke";
 "Pro에서 열려요" = "Låses opp med Pro";
 "월 구독" = "Månedlig";
@@ -149,7 +149,7 @@
 "일시정지됨" = "Satt på pause";
 "끝났어요" = "Tiden er ute";
 "링크를 받은 때부터 혼자 세요. 진행자가 멈추거나 시간을 바꾸면 새 링크를 받아 주세요." = "Teller ned på egen hånd fra lenken ble laget. Hvis ordstyreren pauser eller endrer tiden, be om en ny lenke.";
-"참가자에게 보여 주기" = "Vis deltakerne";
+"참가자에게 보여 주기" = "Vis for deltakerne";
 "남은 시간을 내 폰에서 크게 볼 수 있어요." = "Se gjenstående tid i stort format på din egen telefon.";
-"참가자 휴대폰에 남은 시간 띄우기" = "Tiden på deltakernes telefoner";
+"참가자 휴대폰에 남은 시간 띄우기" = "Vis tiden på deltakernes telefoner";
 "링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요." = "Deltakerne åpner en lenke eller QR-kode og ser gjenstående tid i stort format uten appen.";

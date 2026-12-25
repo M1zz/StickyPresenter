@@ -383,9 +383,9 @@
 "plan.pro.everythingInPlus" = "Everything in Plus";
 "plan.pro.remote" = "iPhone remote with every control unlocked";
 "plan.pro.shortcuts" = "Start timers, Pomodoros and notes with Shortcuts and Siri";
-"plan.pro.tagline" = "Run your talk without laying a hand on your Mac.";
+"plan.pro.tagline" = "Run your talk without touching your Mac.";
 "plan.pro.timerWindow" = "Timer in its own window for screen sharing and AirPlay";
-"plan.pro.widget" = "Notification Center widget";
+"plan.pro.widget" = "Notification Centre widget";
 "plan.reason.chameleon.note" = "The timer takes on the colours behind it, so it blends into any slide.";
 "plan.reason.chameleon.title" = "The Chameleon theme comes with Plus";
 "plan.reason.mirror.note" = "Your script reads the right way round on teleprompter glass.";
@@ -434,7 +434,7 @@
 "plan.table.timerWindow" = "Timer window (screen sharing, AirPlay)";
 "plan.table.title" = "Compare plans";
 "plan.table.unlimited" = "Unlimited";
-"plan.table.widget" = "Notification Center widget";
+"plan.table.widget" = "Notification Centre widget";
 "plan.term.monthly" = "Monthly";
 "plan.term.weekly" = "Weekly";
 "plan.terms" = "Terms of Use";

@@ -1,6 +1,6 @@
 /* Apple Watch 화면 문구. 키는 한국어 원문(코드의 문자열 그대로). */
 
-"iPhone에서 리모컨을 열어 두면 손목으로 조종할 수 있어요" = "Öffne die Fernbedienung auf dem iPhone, um sie am Handgelenk zu steuern";
+"iPhone에서 리모컨을 열어 두면 손목으로 조종할 수 있어요" = "Öffne die Fernbedienung auf dem iPhone, um vom Handgelenk aus zu steuern";
 "Mac에 닿지 않았어요" = "Mac nicht erreicht";
 "5분 남았어요" = "Noch 5 Minuten";
 "1분 남았어요" = "Noch 1 Minute";

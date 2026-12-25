@@ -368,7 +368,7 @@
 "plan.current" = "Current plan";
 "plan.free.tagline" = "Your first talk, start to finish, with this one app — free.";
 "plan.later" = "Not Now";
-"plan.legal.subscription" = "Subscriptions renew automatically at the same price unless cancelled at least 24 hours before the end of the period, and are charged to your Apple Account. New yearly subscribers may get a discounted first year, which then renews at the regular price. Manage or cancel in your App Store account settings. Lifetime is a one-time purchase, not a subscription.";
+"plan.legal.subscription" = "Subscriptions renew automatically at the same price unless canceled at least 24 hours before the end of the period, and are charged to your Apple Account. New yearly subscribers may get a discounted first year, which then renews at the regular price. Manage or cancel in your App Store account settings. Lifetime is a one-time purchase, not a subscription.";
 "plan.loadFailed" = "Couldn't load the plans. Check your internet connection and try again.";
 "plan.loading" = "Loading plans…";
 "plan.plus.chameleon" = "Chameleon theme that matches the screen behind it";
@@ -383,12 +383,12 @@
 "plan.pro.everythingInPlus" = "Everything in Plus";
 "plan.pro.remote" = "iPhone remote with every control unlocked";
 "plan.pro.shortcuts" = "Start timers, Pomodoros and notes with Shortcuts and Siri";
-"plan.pro.tagline" = "Run your talk without laying a hand on your Mac.";
+"plan.pro.tagline" = "Run your talk without touching your Mac.";
 "plan.pro.timerWindow" = "Timer in its own window for screen sharing and AirPlay";
 "plan.pro.widget" = "Notification Center widget";
 "plan.reason.chameleon.note" = "The timer takes on the colors behind it, so it blends into any slide.";
 "plan.reason.chameleon.title" = "The Chameleon theme comes with Plus";
-"plan.reason.mirror.note" = "Your script reads the right way round on teleprompter glass.";
+"plan.reason.mirror.note" = "Your script reads the right way around on teleprompter glass.";
 "plan.reason.mirror.title" = "The mirrored teleprompter comes with Plus";
 "plan.reason.music.note" = "Pick one of four moods and let music play along with your timer.";
 "plan.reason.music.title" = "Background music comes with Plus";

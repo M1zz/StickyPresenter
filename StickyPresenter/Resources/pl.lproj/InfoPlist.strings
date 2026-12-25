@@ -1,2 +1,2 @@
 "CFBundleDisplayName" = "StickyPresenter";
-"NSLocalNetworkUsageDescription" = "Wyszukuje urządzenia w tej samej sieci, aby iPhone mógł zdalnie sterować minutnikiem.";
+"NSLocalNetworkUsageDescription" = "Aplikacja wyszukuje urządzenia w tej samej sieci, aby iPhone mógł zdalnie sterować minutnikiem.";

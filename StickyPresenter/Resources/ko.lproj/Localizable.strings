@@ -81,7 +81,7 @@
 "Close" = "닫기";
 "timer.theme" = "테마: %@";
 "timer.widgetSize" = "위젯 크기: %1$@ (%2$dpt)";
-"timer.restartAs" = "%@ 로 다시 시작";
+"timer.restartAs" = "%@ 타이머로 다시 시작";
 "timer.next.title" = "다음 타이머";
 "timer.again" = "%@ 다시 시작";
 "timer.next.dismiss" = "선택지 닫기";
@@ -112,7 +112,7 @@
 "No readable preset — buttons stay hidden" = "읽을 수 있는 프리셋이 없어 버튼이 숨겨집니다";
 "Remove preset" = "프리셋 삭제";
 "Keep at least one preset" = "프리셋은 최소 하나 남겨야 합니다";
-"preset.restore" = "%@ 로 되돌리기";
+"preset.restore" = "기본값(%@)으로 되돌리기";
 "preset.max" = "프리셋은 최대 %d개";
 
 /* ===== 배경음악 ===== */
@@ -260,7 +260,7 @@
 "onboarding.menubar.body" = "Dock 아이콘이 없습니다. 노트·타이머·텔레프롬프터·설정은 모두 화면 오른쪽 위 노트 아이콘 안에 있습니다.";
 "onboarding.menubar.icon" = "메뉴 막대에서 이 아이콘을 찾으세요";
 "onboarding.hotkeys.title" = "발표 중에 쓰는 단축키";
-"onboarding.hotkeys.body" = "Keynote나 PowerPoint가 전체 화면이어도, 슬라이드에서 벗어나지 않고 바로 듣습니다.";
+"onboarding.hotkeys.body" = "Keynote나 PowerPoint가 전체 화면이어도, 슬라이드에서 벗어나지 않고 바로 작동합니다.";
 "onboarding.launch.title" = "발표 전에 미리 켜 두기";
 "onboarding.launch.body" = "로그인할 때 스티키 타이머를 열어 두면, 무대에 오를 때 노트와 타이머가 이미 기다리고 있습니다.";
 "onboarding.launch.later" = "설정에서 언제든 바꿀 수 있습니다.";
@@ -271,7 +271,7 @@
 
 /* Tips */
 "tip.pomodoro.title" = "뽀모도로는 한 줄이면 돼요";
-"tip.pomodoro.message" = "25/5 라고 치면 25분 집중, 5분 휴식을 멈출 때까지 되풀이합니다.";
+"tip.pomodoro.message" = "25/5라고 치면 25분 집중, 5분 휴식을 멈출 때까지 되풀이합니다.";
 "tip.pomodoro.try" = "25/5 넣어 보기";
 
 /* App Shortcuts */
@@ -301,8 +301,8 @@
 "roadmap.a11y.voiceover.detail" = "VoiceOver가 노트와 단추를 빠짐없이, 알맞은 순서로 읽어 줘요.";
 "roadmap.a11y.contrast.title" = "보기 편한 색과 대비";
 "roadmap.a11y.contrast.detail" = "대비를 높이거나 색을 구별하기 어려워도 노트 색을 알아볼 수 있어요.";
-"roadmap.a11y.motion.title" = "움직임 줄이기";
-"roadmap.a11y.motion.detail" = "움직임 줄이기를 켜면 화면 효과가 차분해져요.";
+"roadmap.a11y.motion.title" = "동작 줄이기";
+"roadmap.a11y.motion.detail" = "동작 줄이기를 켜면 화면 효과가 차분해져요.";
 "roadmap.lang.more.title" = "더 많은 언어";
 "roadmap.lang.more.detail" = "한국어와 영어 말고도 더 많은 나라 말로 쓸 수 있게 해요.";
 "roadmap.whatsnew.title" = "업데이트 소식";

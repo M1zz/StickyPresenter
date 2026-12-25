@@ -1,5 +1,5 @@
-"widget.displayName" = "Präsentations-Timer";
-"widget.description" = "Zeigt die verbleibende Zeit deines laufenden Präsentations-Timers.";
+"widget.displayName" = "Präsentationstimer";
+"widget.description" = "Zeigt die Restzeit deines laufenden Präsentationstimers.";
 "widget.empty" = "Kein Timer aktiv";
 "widget.total" = "Gesamt %@";
 "widget.finished" = "%@ · Fertig";

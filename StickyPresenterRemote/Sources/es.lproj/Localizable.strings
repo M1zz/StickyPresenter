@@ -5,7 +5,7 @@
 "실행 중인 타이머 없음" = "Ningún temporizador en marcha";
 "아래에서 시간을 골라 시작하세요" = "Elige abajo una duración para iniciar uno";
 "Mac에서 StickyPresenter가 켜져 있나요?" = "¿Está abierto StickyPresenter en tu Mac?";
-"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Debería verse el icono del temporizador en la barra de menús. La app permanece ahí aunque cierres todas sus ventanas.";
+"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Debería verse el icono de nota en la barra de menús. La app permanece ahí aunque cierres todas sus ventanas.";
 "두 기기가 같은 Wi-Fi인가요?" = "¿Están los dos dispositivos en la misma red Wi‑Fi?";
 "네트워크가 다르거나 게스트 Wi-Fi에 붙어 있으면 서로를 찾지 못합니다." = "Si están en redes distintas o en una red Wi‑Fi de invitados, no se encontrarán.";
 "iPhone의 로컬 네트워크 접근을 허용했나요?" = "¿Permitiste el acceso a la red local en el iPhone?";
@@ -18,7 +18,7 @@
 "연결할 Mac 고르기" = "Elige un Mac";
 "Mac을 찾는 중" = "Buscando tu Mac";
 "%@에 연결하는 중입니다" = "Conectando con %@";
-"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Necesitarás el código de 4 dígitos que aparece en el icono del temporizador → Control remoto, en la barra de menús del Mac";
+"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Necesitarás el código de 4 dígitos que aparece en el icono de nota → Control remoto, en la barra de menús del Mac";
 "주변에서 StickyPresenter가 켜진 Mac을 찾고 있습니다" = "Buscando cerca un Mac con StickyPresenter abierto";
 "Mac 앱 업데이트가 필요합니다" = "La app del Mac necesita una actualización";
 "연결하는 중…" = "Conectando…";
@@ -26,7 +26,7 @@
 "연결 코드 %lld자리가 필요합니다" = "Se necesita un código de vinculación de %lld dígitos";
 "확인해 보세요" = "Qué comprobar";
 "iPhone 설정 열기" = "Abrir Ajustes del iPhone";
-"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Haz clic en el icono del temporizador de la barra de menús del Mac e introduce el **Código de vinculación** que aparece en **Control remoto**.";
+"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Haz clic en el icono de nota de la barra de menús del Mac e introduce el **Código de vinculación** que aparece en **Control remoto**.";
 "연결" = "Conectar";
 "연결 코드" = "Código de vinculación";
 "취소" = "Cancelar";
@@ -57,7 +57,7 @@
 "%@에 보낸 연결 요청을 아직 기다리는 중입니다. 잠시 후 다시 시도해 주세요." = "Aún se espera la respuesta de %@. Vuelve a intentarlo en un momento.";
 "검색 실패 — 설정 > 개인정보 보호에서 로컬 네트워크 권한을 확인하세요" = "Error en la búsqueda. Comprueba el acceso a la red local en Ajustes > Privacidad y seguridad.";
 "%@에서 응답이 없습니다. Mac이 잠자기 상태가 아닌지, 두 기기가 같은 Wi-Fi인지, VPN이 꺼져 있는지 확인해 주세요." = "%@ no responde. Comprueba que el Mac no esté en reposo, que los dos dispositivos estén en la misma red Wi‑Fi y que no haya una VPN activada.";
-"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Código incorrecto. Introduce los 4 dígitos que aparecen ahora en el icono del temporizador → Control remoto, en la barra de menús del Mac. Si creaste un código nuevo, usa ese.";
+"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Código incorrecto. Introduce los 4 dígitos que aparecen ahora en el icono de nota → Control remoto, en la barra de menús del Mac. Si creaste un código nuevo, usa ese.";
 "%@에서 이 iPhone을 기억하지 못합니다. 목록에서 Mac을 눌러 연결 코드를 다시 넣어 주세요." = "%@ ya no reconoce este iPhone. Toca el Mac en la lista e introduce el código de nuevo.";
 "10초 넘게 Mac이 보이지 않습니다. 아래 항목을 위에서부터 하나씩 확인해 주세요." = "No se ha encontrado ningún Mac en más de 10 segundos. Revisa los puntos de abajo, de arriba abajo.";
 
@@ -78,13 +78,13 @@
 "이 판은 Mac 화면을 줄여 그린 것입니다. 사각형을 끌면 Mac의 타이머 창이 따라 움직이고, 화면이 여러 대면 옆 화면으로도 넘어갑니다." = "Este panel es una miniatura de la pantalla de tu Mac. Arrastra el rectángulo y la ventana del temporizador en el Mac lo seguirá, incluso hasta otra pantalla.";
 "Mac 앱의 리모컨이에요" = "Un control remoto para la app del Mac";
 "Mac에서 StickyPresenter가 켜져 있어야 합니다. 발표 중 손이 닿지 않는 Mac의 타이머를 iPhone에서 다룹니다." = "StickyPresenter debe estar abierto en tu Mac. Mientras presentas, controla sus temporizadores desde el iPhone, aunque el Mac te quede lejos.";
-"같은 Wi‑Fi에서 찾아요" = "Te encuentra en la misma red Wi‑Fi";
+"같은 Wi‑Fi에서 찾아요" = "Encuentra tu Mac en la misma red Wi‑Fi";
 "두 기기가 같은 Wi‑Fi에 있어야 서로를 찾습니다. 곧 로컬 네트워크 접근을 묻는데, 허용해야 Mac을 찾을 수 있습니다." = "Los dos dispositivos deben estar en la misma red Wi‑Fi para encontrarse. A continuación se te pedirá acceso a la red local: permítelo para que la app pueda encontrar tu Mac.";
 "코드는 처음 한 번만" = "El código, solo la primera vez";
-"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Elige tu Mac en la lista e introduce el código de cuatro dígitos que aparece bajo el icono del temporizador de la barra de menús → Control remoto. Después se conectará solo.";
+"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Elige tu Mac en la lista e introduce el código de cuatro dígitos que aparece bajo el icono de nota de la barra de menús → Control remoto. Después se conectará solo.";
 "Mac 앱 받기" = "Descargar la app del Mac";
 "다음" = "Siguiente";
-"Mac 찾기 시작" = "Buscar mi Mac";
+"Mac 찾기 시작" = "Buscar Mac";
 "도움말" = "Ayuda";
 "처음 안내 다시 보기" = "Ver la introducción otra vez";
 "지원 페이지" = "Página de soporte";
@@ -101,7 +101,7 @@
 "Mac 타이머" = "Temporizador del Mac";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"리모컨을 %lld번 열었어요" = "Has abierto el mando %lld veces";
+"리모컨을 %lld번 열었어요" = "Has abierto el control remoto %lld veces";
 
 /* 앞으로 만들 기능(로드맵) */
 "Apple Watch" = "Apple Watch";
@@ -139,7 +139,7 @@
 "Pro 사용 중" = "Tienes Pro";
 "Pro 둘러보기" = "Ver Pro";
 "Mac과 함께 열기" = "Desbloquear junto con tu Mac";
-"Mac의 StickyPresenter에서 연 Pro가 리모컨에도 그대로 열려요. 한 번만 고르면 돼요." = "El Pro que desbloquees en StickyPresenter en tu Mac también desbloqueará el mando. Solo eliges una vez.";
+"Mac의 StickyPresenter에서 연 Pro가 리모컨에도 그대로 열려요. 한 번만 고르면 돼요." = "El Pro que desbloquees en StickyPresenter en tu Mac también desbloqueará el control remoto. Solo eliges una vez.";
 "Mac의 StickyPresenter와 같은 Pro예요. 한 번 열면 Mac에서도 열려요." = "Es el mismo Pro que en StickyPresenter para Mac. Lo desbloqueas una vez y también queda activo allí.";
 
 /* 새 짜임(발표용 리모컨) — 오른쪽 위 메뉴 */
@@ -148,8 +148,8 @@
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
 "일시정지됨" = "En pausa";
 "끝났어요" = "Se acabó el tiempo";
-"링크를 받은 때부터 혼자 세요. 진행자가 멈추거나 시간을 바꾸면 새 링크를 받아 주세요." = "Cuenta por su cuenta desde que se creó el enlace. Si quien dirige pausa o cambia el tiempo, pide un enlace nuevo.";
+"링크를 받은 때부터 혼자 세요. 진행자가 멈추거나 시간을 바꾸면 새 링크를 받아 주세요." = "La cuenta atrás avanza sola desde que se creó el enlace. Si quien dirige pausa o cambia el tiempo, pide un enlace nuevo.";
 "참가자에게 보여 주기" = "Mostrar a participantes";
 "남은 시간을 내 폰에서 크게 볼 수 있어요." = "Mira el tiempo restante en grande en tu propio teléfono.";
-"참가자 휴대폰에 남은 시간 띄우기" = "El tiempo en los teléfonos de los participantes";
+"참가자 휴대폰에 남은 시간 띄우기" = "Tiempo restante en los teléfonos de los participantes";
 "링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요." = "Los participantes abren un enlace o código QR y ven el tiempo restante en grande, sin la app.";

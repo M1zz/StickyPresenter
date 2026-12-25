@@ -5,7 +5,7 @@
 "실행 중인 타이머 없음" = "Çalışan Zamanlayıcı Yok";
 "아래에서 시간을 골라 시작하세요" = "Başlatmak için aşağıdan bir süre seçin";
 "Mac에서 StickyPresenter가 켜져 있나요?" = "Mac’inizde StickyPresenter açık mı?";
-"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Menü çubuğunda zamanlayıcı simgesi görünmelidir. Tüm pencereleri kapatsanız da uygulama orada kalır.";
+"메뉴 막대에 타이머 아이콘이 보여야 합니다. 창을 모두 닫아도 앱은 메뉴 막대에 남아 있습니다." = "Menü çubuğunda not simgesi görünmelidir. Tüm pencereleri kapatsanız da uygulama orada kalır.";
 "두 기기가 같은 Wi-Fi인가요?" = "İki aygıt da aynı Wi-Fi ağında mı?";
 "네트워크가 다르거나 게스트 Wi-Fi에 붙어 있으면 서로를 찾지 못합니다." = "Farklı ağlarda ya da misafir Wi-Fi ağında birbirlerini bulamazlar.";
 "iPhone의 로컬 네트워크 접근을 허용했나요?" = "iPhone’da Yerel Ağ erişimine izin verdiniz mi?";
@@ -18,15 +18,15 @@
 "연결할 Mac 고르기" = "Bir Mac Seçin";
 "Mac을 찾는 중" = "Mac’iniz Aranıyor";
 "%@에 연결하는 중입니다" = "%@ aygıtına bağlanılıyor";
-"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Mac’inizin menü çubuğundaki zamanlayıcı simgesi → Uzaktan Kumanda bölümünde görünen 4 haneli kod gerekir";
+"Mac 메뉴 막대의 타이머 아이콘 → Remote 에 뜬 4자리 코드가 필요합니다" = "Mac’inizin menü çubuğundaki not simgesi → Uzaktan Kumanda bölümünde görünen 4 haneli kod gerekir";
 "주변에서 StickyPresenter가 켜진 Mac을 찾고 있습니다" = "Yakınlarda StickyPresenter çalışan bir Mac aranıyor";
 "Mac 앱 업데이트가 필요합니다" = "Mac uygulamasının güncellenmesi gerekiyor";
 "연결하는 중…" = "Bağlanılıyor…";
-"지난번에 연결한 Mac" = "Son kez bağlanılan Mac";
+"지난번에 연결한 Mac" = "Son bağlanılan Mac";
 "연결 코드 %lld자리가 필요합니다" = "%lld haneli bir eşleştirme kodu gerekiyor";
 "확인해 보세요" = "Kontrol Edilecekler";
 "iPhone 설정 열기" = "iPhone Ayarlarını Aç";
-"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Mac’inizin menü çubuğundaki zamanlayıcı simgesine tıklayın ve **Uzaktan Kumanda** altında görünen **Eşleştirme Kodu**’nu girin.";
+"Mac 메뉴 막대의 타이머 아이콘을 누르고 **Remote** 안의 **Pairing Code** 를 입력하세요." = "Mac’inizin menü çubuğundaki not simgesine tıklayın ve **Uzaktan Kumanda** altında görünen **Eşleştirme Kodu**’nu girin.";
 "연결" = "Bağlan";
 "연결 코드" = "Eşleştirme Kodu";
 "취소" = "İptal";
@@ -57,14 +57,14 @@
 "%@에 보낸 연결 요청을 아직 기다리는 중입니다. 잠시 후 다시 시도해 주세요." = "%@ aygıtının yanıtı hâlâ bekleniyor. Biraz sonra tekrar deneyin.";
 "검색 실패 — 설정 > 개인정보 보호에서 로컬 네트워크 권한을 확인하세요" = "Arama başarısız oldu. Ayarlar > Gizlilik ve Güvenlik bölümünde Yerel Ağ iznini kontrol edin.";
 "%@에서 응답이 없습니다. Mac이 잠자기 상태가 아닌지, 두 기기가 같은 Wi-Fi인지, VPN이 꺼져 있는지 확인해 주세요." = "%@ yanıt vermiyor. Mac’in uyku modunda olmadığını, iki aygıtın aynı Wi-Fi ağında olduğunu ve VPN’in kapalı olduğunu kontrol edin.";
-"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Kod yanlış. Mac’inizin menü çubuğundaki zamanlayıcı simgesi → Uzaktan Kumanda bölümünde şu an görünen 4 haneyi girin. Yeni kod oluşturduysanız yenisini kullanın.";
+"연결 코드가 다릅니다. Mac 메뉴 막대의 타이머 아이콘 → Remote 에 지금 떠 있는 4자리를 넣어 주세요. 코드를 새로 만들었다면 새 코드여야 합니다." = "Kod yanlış. Mac’inizin menü çubuğundaki not simgesi → Uzaktan Kumanda bölümünde şu an görünen 4 haneyi girin. Yeni kod oluşturduysanız yenisini kullanın.";
 "%@에서 이 iPhone을 기억하지 못합니다. 목록에서 Mac을 눌러 연결 코드를 다시 넣어 주세요." = "%@ bu iPhone’u artık tanımıyor. Listede Mac’e dokunun ve kodu yeniden girin.";
 "10초 넘게 Mac이 보이지 않습니다. 아래 항목을 위에서부터 하나씩 확인해 주세요." = "10 saniyeden uzun süredir Mac bulunamadı. Aşağıdaki maddeleri yukarıdan başlayarak kontrol edin.";
 
 /* 설정 · 첫 실행 안내 · 사용 팁 · 단축어 · 손쉬운 사용 */
 "설정" = "Ayarlar";
 "Mac에 연결되면 타이머를 시작합니다" = "Mac’e bağlanınca zamanlayıcı başlayacak";
-"%@에 연결됨" = "%@ aygıtına bağlandı";
+"%@에 연결됨" = "%@ aygıtına bağlı";
 "연결 안 됨" = "Bağlı değil";
 "남은 시간" = "Kalan süre";
 "%@, %lld%% 진행" = "%1$@, %%%2$lld tamamlandı";
@@ -81,10 +81,10 @@
 "같은 Wi‑Fi에서 찾아요" = "Mac’inizi aynı Wi‑Fi’de bulur";
 "두 기기가 같은 Wi‑Fi에 있어야 서로를 찾습니다. 곧 로컬 네트워크 접근을 묻는데, 허용해야 Mac을 찾을 수 있습니다." = "İki aygıtın da aynı Wi‑Fi ağında olması gerekir. Ardından Yerel Ağ erişimi istenecek; uygulamanın Mac’inizi bulabilmesi için izin verin.";
 "코드는 처음 한 번만" = "Kod yalnızca bir kez girilir";
-"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Listeden Mac’inizi seçin ve menü çubuğundaki zamanlayıcı simgesi → Uzaktan Kumanda bölümünde görünen dört haneli kodu girin. Sonrasında kendiliğinden bağlanır.";
+"목록에서 내 Mac을 고르고, Mac 메뉴 막대의 타이머 아이콘 → Remote에 뜬 네 자리 코드를 넣으세요. 다음부터는 저절로 연결됩니다." = "Listeden Mac’inizi seçin ve menü çubuğundaki not simgesi → Uzaktan Kumanda bölümünde görünen dört haneli kodu girin. Sonrasında kendiliğinden bağlanır.";
 "Mac 앱 받기" = "Mac Uygulamasını Edinin";
 "다음" = "İleri";
-"Mac 찾기 시작" = "Mac’imi Bul";
+"Mac 찾기 시작" = "Mac Ara";
 "도움말" = "Yardım";
 "처음 안내 다시 보기" = "Tanıtımı Yeniden Göster";
 "지원 페이지" = "Destek Sayfası";
@@ -101,11 +101,11 @@
 "Mac 타이머" = "Mac Zamanlayıcısı";
 
 /* 응원(팁) — 나머지 문구는 LeeoKit 에 있다 */
-"리모컨을 %lld번 열었어요" = "Kumandayı %lld kez açtınız";
+"리모컨을 %lld번 열었어요" = "Uzaktan kumandayı %lld kez açtınız";
 
 /* 앞으로 만들 기능(로드맵) */
 "Apple Watch" = "Apple Watch";
-"발표 중 남은 시간을 손목 진동으로 알려 주고, 손목에서 시작·일시정지와 30초 조정을 해요." = "Süre azalınca bileğin titrer; saatinden doğrudan başlatabilir, duraklatabilir veya 30 saniyelik adımlarla ayarlayabilirsin.";
+"발표 중 남은 시간을 손목 진동으로 알려 주고, 손목에서 시작·일시정지와 30초 조정을 해요." = "Süre azalınca saatiniz bileğinizde titrer; saatinizden doğrudan başlatabilir, duraklatabilir veya 30 saniyelik adımlarla ayarlayabilirsiniz.";
 
 /* Pro · 페이월 · 잠금 · 테마 */
 "발표를 넘기는 조작은 언제나 무료예요. 타이머 창을 꾸미고 옮기고, 손목으로 남은 시간을 받고 싶을 때 Pro를 고르세요." = "Sunumunuzu ilerletmek her zaman ücretsizdir. Zamanlayıcı penceresini özelleştirmek, taşımak ve kalan süreyi bileğinizde hissetmek istediğinizde Pro'yu seçin.";
@@ -139,7 +139,7 @@
 "Pro 사용 중" = "Pro Etkin";
 "Pro 둘러보기" = "Pro'yu İncele";
 "Mac과 함께 열기" = "Mac ile Birlikte Aç";
-"Mac의 StickyPresenter에서 연 Pro가 리모컨에도 그대로 열려요. 한 번만 고르면 돼요." = "Mac'teki StickyPresenter'da açtığınız Pro, kumandayı da açar. Yalnızca bir kez seçersiniz.";
+"Mac의 StickyPresenter에서 연 Pro가 리모컨에도 그대로 열려요. 한 번만 고르면 돼요." = "Mac’teki StickyPresenter’da açtığınız Pro, uzaktan kumandayı da açar. Yalnızca bir kez seçersiniz.";
 "Mac의 StickyPresenter와 같은 Pro예요. 한 번 열면 Mac에서도 열려요." = "Mac’teki StickyPresenter ile aynı Pro. Bir kez açtığınızda orada da açılır.";
 
 /* 새 짜임(발표용 리모컨) — 오른쪽 위 메뉴 */
@@ -148,8 +148,8 @@
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
 "일시정지됨" = "Duraklatıldı";
 "끝났어요" = "Süre doldu";
-"링크를 받은 때부터 혼자 세요. 진행자가 멈추거나 시간을 바꾸면 새 링크를 받아 주세요." = "Bağlantının oluşturulduğu andan itibaren kendi kendine geri sayar. Yönetici duraklatır ya da süreyi değiştirirse yeni bağlantı isteyin.";
+"링크를 받은 때부터 혼자 세요. 진행자가 멈추거나 시간을 바꾸면 새 링크를 받아 주세요." = "Bağlantının oluşturulduğu andan itibaren kendi kendine geri sayar. Sunumu yöneten kişi duraklatır ya da süreyi değiştirirse yeni bağlantı isteyin.";
 "참가자에게 보여 주기" = "Katılımcılara göster";
-"남은 시간을 내 폰에서 크게 볼 수 있어요." = "Kalan süreyi kendi telefonunda büyük gör.";
+"남은 시간을 내 폰에서 크게 볼 수 있어요." = "Kalan süreyi kendi telefonunuzda büyük görün.";
 "참가자 휴대폰에 남은 시간 띄우기" = "Süreyi katılımcıların telefonunda göster";
 "링크나 QR을 열면 앱 없이 참가자 휴대폰에 남은 시간이 크게 보여요." = "Katılımcılar bağlantıyı ya da QR kodunu açar, kalan süreyi uygulama olmadan büyük görür.";

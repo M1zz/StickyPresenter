@@ -32,7 +32,7 @@
 "remote.forget.confirm" = "Glöm";
 "remote.problem.wrongCode" = "Nekade %@: fel kod";
 "remote.problem.outdated" = "Nekade en gammal version av fjärrkontrollappen – uppdatera den på iPhonen";
-"remote.problem.advertising" = "iPhone hittar inte den här datorn – Öppna inställningar för lokalt nätverk…";
+"remote.problem.advertising" = "iPhone hittar inte den här Macen – Öppna inställningar för lokalt nätverk…";
 
 /* ===== Alerts ===== */
 "alert.cancel" = "Avbryt";
@@ -41,12 +41,12 @@
 "alert.removeAll.confirm" = "Ta bort alla";
 
 /* ===== First-launch guide note ===== */
-"guide.note" = "👋 Guide till StickyPresenter\n\n📌 Dra för att flytta en lapp\n🖱 För muspekaren över för att visa knapparna\n🎨 Justera färg · genomskinlighet · textstorlek\n🔒 Låsknappen hindrar redigering\n\n⌘⌃N  Ny lapp\n⌘⌃T  Öppna timers\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Visa alla lappar\n⌘⌃H  Dölj alla lappar\n\n💡 Du kan också skapa en lapp\n   direkt från timerns knappar!";
+"guide.note" = "👋 Guide till StickyPresenter\n\n📌 Dra för att flytta en lapp\n🖱 För muspekaren över för att visa knapparna\n🎨 Justera färg · opacitet · textstorlek\n🔒 Låsknappen hindrar redigering\n\n⌘⌃N  Ny lapp\n⌘⌃T  Öppna timers\n⌘⌃B  Pomodoro (25/5)\n⌘⌃P  Teleprompter\n⌘⌃S  Visa alla lappar\n⌘⌃H  Dölj alla lappar\n\n💡 Du kan också skapa en lapp\n   direkt från timerns knappar!";
 
 /* ===== Teleprompter ===== */
-"teleprompter.placeholder" = "Klistra in ditt manus här ...\n\nTeleprompter rullar texten automatiskt.\n\nAnvänd knapparna för att justera hastighet och textstorlek.";
+"teleprompter.placeholder" = "Klistra in ditt manus här ...\n\nTelepromptern rullar texten automatiskt.\n\nAnvänd reglagen för att justera hastighet och textstorlek.";
 "📺 TELEPROMPTER" = "📺 TELEPROMPTER";
-"Preview mode" = "Förhandsgranskningsläge";
+"Preview mode" = "Förhandsvisning";
 "Edit text" = "Redigera text";
 "Mirror text (for teleprompter glass)" = "Spegelvänd text (för teleprompterglas)";
 "Font" = "Typsnitt";
@@ -70,7 +70,7 @@
 "Show" = "Visa";
 "Hide" = "Dölj";
 "Show / hide widget" = "Visa/dölj widget";
-"Align" = "Justera";
+"Align" = "Rada upp";
 "Align widget next to the panel" = "Placera widgeten bredvid panelen";
 "Window" = "Fönster";
 "Open in a window (screen share / AirPlay)" = "Öppna i ett fönster (skärmdelning / AirPlay)";
@@ -81,10 +81,10 @@
 "Close" = "Stäng";
 "timer.theme" = "Tema: %@";
 "timer.widgetSize" = "Widgetstorlek: %@ (%d pt)";
-"timer.restartAs" = "Starta om den här timern som %@";
+"timer.restartAs" = "Starta om den här timern med %@";
 "timer.next.title" = "Nästa timer";
 "timer.again" = "Starta %@ igen";
-"timer.next.dismiss" = "Stäng val";
+"timer.next.dismiss" = "Stäng alternativen";
 
 /* ===== Theme names ===== */
 "theme.system" = "System";
@@ -119,9 +119,9 @@
 "mood.focus" = "Fokus";
 "mood.calm" = "Lugn";
 "mood.jazz" = "Jazz";
-"mood.upbeat" = "Pigg";
-"mood.focus.hint" = "Jämn instrumentalmusik – för djupt arbete och repetition";
-"mood.calm.hint" = "Ambient och pianosolo – för att varva ner före ett framträdande";
+"mood.upbeat" = "Livlig";
+"mood.focus.hint" = "Jämn instrumentalmusik – för djup koncentration och repetition";
+"mood.calm.hint" = "Ambient och pianosolo – för att varva ner före en presentation";
 "mood.jazz.hint" = "Kafé-jazz och bossa nova – för avslappnade lokaler och samtal";
 "mood.upbeat.hint" = "Lätt pop och funk – för uppvärmning och pauser";
 "Play music" = "Spela musik";
@@ -131,7 +131,7 @@
 "Refresh" = "Uppdatera";
 "music.empty" = "Inga spår – lägg ljudfiler i mappen %@";
 "music.openFolder" = "Öppna mappen %@";
-"music.credits" = "Musiktack";
+"music.credits" = "Musikkällor";
 "music.count.one" = "%1$d spår · %2$@";
 "music.count.other" = "%1$d spår · %2$@";
 "music.chip.none" = " (inga spår)";
@@ -221,8 +221,8 @@
 "guide.timers.title" = "Timers";
 "guide.timers.summary" = "Ha koll på tiden med en liten widget i hörnet.";
 "guide.timers.1" = "Skriv en tid i fönstret Timers och tryck på Retur. Frågetecknet bredvid fältet visar formaten.";
-"guide.timers.2" = "När det inte finns några timers startar ett klick på en Snabbstart-knapp en. Med pennan ändrar du tiderna.";
-"guide.timers.3" = "Visa/Dölj och Justera döljer en widget eller ställer upp widgetar bredvid fönstret Timers.";
+"guide.timers.2" = "Om det inte finns någon timer räcker ett klick på en knapp under Snabbstart. Tiderna ändrar du med pennan.";
+"guide.timers.3" = "Med Visa/Dölj gömmer du en widget, och med Rada upp samlar du widgetarna snyggt bredvid fönstret Timers.";
 "guide.timers.4" = "Fönster öppnar timern som ett vanligt fönster, så att du kan dela bara det fönstret via skärmdelning eller AirPlay.";
 "guide.timers.5" = "Temaknappen växlar mellan ljust, mörkt och Kameleont, som anpassar sig efter skärmen bakom. Kameleont behöver tillstånd för skärminspelning.";
 "guide.timers.6" = "Musikfältet spelar bakgrundsmusik medan du förbereder dig. Spåren lägger du själv i en mapp.";
@@ -233,10 +233,10 @@
 "guide.pomodoro.3" = "Tryck på ⌘⌃B var som helst för att starta 25 minuters fokus med 5 minuters pauser.";
 "guide.teleprompter.title" = "Teleprompter";
 "guide.teleprompter.summary" = "Ditt manus rullar i jämn takt så att du kan läsa medan du tittar in i kameran.";
-"guide.teleprompter.1" = "Kopiera ditt manus och tryck på ⌘⌃P för att öppna det i teleprompter. Med pennan redigerar du det där.";
-"guide.teleprompter.2" = "Tryck på Spela upp för att börja rulla. Den stannar av sig själv i slutet av manuset.";
+"guide.teleprompter.1" = "Kopiera ditt manus och tryck på ⌘⌃P för att öppna det i telepromptern. Med pennan redigerar du det där.";
+"guide.teleprompter.2" = "Tryck på Spela upp för att börja rulla. Texten stannar av sig själv i slutet av manuset.";
 "guide.teleprompter.3" = "Spegla vänder texten för teleprompterutrustning med reflekterande glas.";
-"guide.teleprompter.4" = "Hastighet, textstorlek och spegling kommer ihåg till nästa gång.";
+"guide.teleprompter.4" = "Hastighet, textstorlek och spegling sparas till nästa gång.";
 "guide.remote.title" = "iPhone-fjärrkontroll";
 "guide.remote.summary" = "Starta och stoppa timers från din iPhone när du står på scen.";
 "guide.remote.1" = "Hämta Remote Controller for Sticky från App Store på din iPhone.";
@@ -244,9 +244,9 @@
 "guide.remote.3" = "Din iPhone och Mac måste vara på samma Wi‑Fi. Efter första gången ansluter de utan kod.";
 "guide.remote.4" = "Flera fjärrkontroller kan styra en Mac, så både talaren och scenansvarig kan använda den.";
 "guide.shortcuts.title" = "Kortkommandon";
-"guide.shortcuts.summary" = "De fungerar överallt, även när ett annat program ligger överst eller du presenterar.";
-"guide.shortcuts.taken" = "Används av ett annat program";
-"guide.shortcuts.note" = "Håll ned Kommando (⌘) och Control (⌃) samtidigt. Ett kortkommando märkt ”Används av ett annat program” fungerar igen när det programmet avslutas.";
+"guide.shortcuts.summary" = "De fungerar överallt, även när en annan app ligger överst eller du presenterar.";
+"guide.shortcuts.taken" = "Används av en annan app";
+"guide.shortcuts.note" = "Håll ned Kommando (⌘) och Control (⌃) samtidigt. Ett kortkommando märkt ”Används av en annan app” fungerar igen när den appen avslutas.";
 "guide.support" = "Supportsida";
 "guide.next" = "Nästa";
 "guide.done" = "Kom igång";
@@ -256,10 +256,10 @@
 
 /* Onboarding (first launch) */
 "onboarding.window" = "Välkommen till StickyPresenter";
-"onboarding.menubar.title" = "StickyPresenter bor i din menyrad";
-"onboarding.menubar.body" = "Det finns ingen ikon i Dock. Lappar, timers, teleprompter och inställningar finns i lappikonen uppe till höger på skärmen.";
+"onboarding.menubar.title" = "StickyPresenter finns i menyraden";
+"onboarding.menubar.body" = "Det finns ingen ikon i Dock. Lappar, timers, telepromptern och inställningar finns i lappikonen uppe till höger på skärmen.";
 "onboarding.menubar.icon" = "Leta efter den här ikonen i menyraden";
-"onboarding.hotkeys.title" = "Tangenter som fungerar under ditt framträdande";
+"onboarding.hotkeys.title" = "Tangenter som fungerar under presentationen";
 "onboarding.hotkeys.body" = "De här kortkommandona fungerar även när Keynote eller PowerPoint är i helskärm, utan att du lämnar bilderna.";
 "onboarding.launch.title" = "Redo innan du presenterar";
 "onboarding.launch.body" = "Öppna StickyPresenter vid inloggning så att dina lappar och timers redan väntar när du går upp på scen.";
@@ -292,17 +292,17 @@
 "intent.timers.short" = "Timers";
 "entity.note.type" = "Lapp";
 "intent.openNote.title" = "Öppna lapp";
-"intent.openNote.description" = "Hämtar fram en av lapparna på skärmen överst.";
+"intent.openNote.description" = "Lägger en av lapparna på skärmen överst.";
 "intent.openNote.note" = "Lapp";
-"intent.openNote.note.description" = "Lappen som ska hämtas fram";
+"intent.openNote.note.description" = "Lappen som ska läggas överst";
 
 /* ===== 앞으로 만들 기능 (원본: StickyPresenterRoadmap.swift) ===== */
 "roadmap.a11y.voiceover.title" = "Bättre stöd för VoiceOver";
 "roadmap.a11y.voiceover.detail" = "VoiceOver läser upp varje lapp och knapp i en vettig ordning.";
 "roadmap.a11y.contrast.title" = "Färger som är lättare att se";
-"roadmap.a11y.contrast.detail" = "Lappfärgerna är fortfarande lätta att skilja åt, även med Öka kontrasten eller färgblindhet.";
+"roadmap.a11y.contrast.detail" = "Lappfärgerna är lätta att skilja åt, även med Öka kontrast på eller vid färgblindhet.";
 "roadmap.a11y.motion.title" = "Minskad rörelse";
-"roadmap.a11y.motion.detail" = "När Minska rörelser är på blir animationerna lugnare.";
+"roadmap.a11y.motion.detail" = "När Minska rörelse är på blir animationerna lugnare.";
 "roadmap.lang.more.title" = "Fler språk";
 "roadmap.lang.more.detail" = "Använd appen på fler språk, inte bara engelska och koreanska.";
 "roadmap.whatsnew.title" = "Nyheter";
@@ -313,8 +313,8 @@
 "roadmap.sync.icloud.detail" = "Fortsätt med samma lappar på dina andra Mac-datorer via iCloud.";
 "roadmap.backup.title" = "Exportera och importera lappar";
 "roadmap.backup.detail" = "Spara dina lappar i en fil och läs in dem igen på en annan Mac.";
-"roadmap.notifications.title" = "Timervarningar";
-"roadmap.notifications.detail" = "Få en avisering när en timer tar slut, även när du är i ett annat program.";
+"roadmap.notifications.title" = "Notis när timern är slut";
+"roadmap.notifications.detail" = "Få en notis när en timer tar slut, även när du är i en annan app.";
 "roadmap.siri-ai.title" = "Fråga bara Siri";
 "roadmap.siri-ai.detail" = "Siri hittar dina lappar och startar timers direkt, även om du inte säger appens namn.";
 
@@ -324,12 +324,12 @@
 /* ===== 손쉬운 사용 (VoiceOver 이름 · 음성 명령 단어) ===== */
 "a11y.timer.input" = "Timerns längd";
 "a11y.timer.start" = "Starta timer";
-"a11y.timer.minus30" = "Dra av 30 sekunder";
+"a11y.timer.minus30" = "Dra bort 30 sekunder";
 "a11y.timer.plus30" = "Lägg till 30 sekunder";
 "a11y.timer.remaining" = "%@ kvar";
 "a11y.timer.finished" = "Tiden är ute";
 "a11y.timer.almostUp" = "Nästan slut";
-"a11y.preset.field" = "Förvalets längd";
+"a11y.preset.field" = "Förinställningens längd";
 "a11y.music.volume" = "Musikvolym";
 "a11y.music.more" = "Fler musikval";
 "a11y.input.start" = "Starta";
@@ -338,7 +338,7 @@
 "a11y.input.theme" = "Tema";
 "a11y.input.size" = "Storlek %@";
 "a11y.input.delete" = "Radera";
-"a11y.input.presets" = "Förval";
+"a11y.input.presets" = "Förinställningar";
 "a11y.input.music" = "Musik";
 "a11y.input.more" = "Mer";
 "a11y.input.color" = "Färg";
@@ -350,7 +350,7 @@
 "a11y.input.rewind" = "Till början";
 "a11y.input.mirror" = "Spegla";
 "a11y.input.edit" = "Redigera";
-"a11y.input.preview" = "Förhandsvisa";
+"a11y.input.preview" = "Förhandsvisning";
 "a11y.input.speed" = "Hastighet";
 
 /* ===== Plus · Pro ===== */
@@ -361,31 +361,31 @@
 "notes.import.failed.detail" = "Välj en fil med lappar som exporterats från StickyPresenter.";
 "notes.import.nothing" = "Inget nytt att importera – lapparna i filen finns redan på skärmen.";
 "plan.buy.lifetime" = "Köp för alltid";
-"plan.buy.monthly" = "Starta månadsvis";
+"plan.buy.monthly" = "Prenumerera per månad";
 "plan.buy.upgrade" = "Uppgradera till Pro för alltid";
-"plan.buy.weekly" = "Starta veckovis";
-"plan.buy.yearly" = "Starta årsvis";
+"plan.buy.weekly" = "Prenumerera per vecka";
+"plan.buy.yearly" = "Prenumerera per år";
 "plan.current" = "Nuvarande abonnemang";
 "plan.free.tagline" = "Din första presentation från början till slut med bara den här appen – gratis.";
 "plan.later" = "Inte nu";
-"plan.legal.subscription" = "Abonnemang förnyas automatiskt till samma pris om de inte sägs upp senast 24 timmar innan perioden slutar, och debiteras ditt Apple-konto. Nya årsprenumeranter kan få ett rabatterat första år, som sedan förnyas till ordinarie pris. Hantera eller säg upp i inställningarna för ditt App Store-konto. ”För alltid” är ett engångsköp, inte ett abonnemang.";
+"plan.legal.subscription" = "Abonnemang förnyas automatiskt till samma pris om de inte sägs upp senast 24 timmar innan perioden slutar, och debiteras ditt Apple-konto. Nya årsprenumeranter kan få ett rabatterat första år, som sedan förnyas till ordinarie pris. Hantera eller säg upp i inställningarna för ditt App Store-konto. ”Livstid” är ett engångsköp, inte ett abonnemang.";
 "plan.loadFailed" = "Det gick inte att läsa in abonnemangen. Kontrollera internetanslutningen och försök igen.";
 "plan.loading" = "Läser in abonnemang…";
 "plan.plus.chameleon" = "Kameleonttema som matchar skärmen bakom";
 "plan.plus.mirror" = "Spegelvänd teleprompter för prompterglas";
 "plan.plus.music" = "Bakgrundsmusik i fyra stämningar";
 "plan.plus.presets" = "Redigera egna snabbförinställningar";
-"plan.plus.tagline" = "Lappar och timers utan gränser, på en scen som är din.";
+"plan.plus.tagline" = "Lappar och timers utan gränser, på en scen som passar dig.";
 "plan.plus.unlimited" = "Obegränsat med lappar och timers";
 "plan.price.perMonth" = "%@ / månad";
 "plan.price.perWeek" = "%@ / vecka";
 "plan.privacy" = "Integritetspolicy";
 "plan.pro.everythingInPlus" = "Allt i Plus";
 "plan.pro.remote" = "iPhone-fjärrkontroll med alla reglage";
-"plan.pro.shortcuts" = "Starta timers, Pomodoro och lappar med Genvägar och Siri";
+"plan.pro.shortcuts" = "Starta timers, pomodoro och lappar med Genvägar och Siri";
 "plan.pro.tagline" = "Styr presentationen utan att lägga en hand på din Mac.";
 "plan.pro.timerWindow" = "Timer i eget fönster för skärmdelning och AirPlay";
-"plan.pro.widget" = "Widget i notiscenter";
+"plan.pro.widget" = "Widget i Notiscenter";
 "plan.reason.chameleon.note" = "Timern tar färgerna bakom sig och smälter in i varje bild.";
 "plan.reason.chameleon.title" = "Kameleonttemat ingår i Plus";
 "plan.reason.mirror.note" = "Manuset går att läsa rättvänt på teleprompterglaset.";
@@ -396,9 +396,9 @@
 "plan.reason.notes.title" = "Du använder alla %d gratis lappar";
 "plan.reason.presets.note" = "Gör dina vanligaste presentationslängder till knappar som startar med ett klick.";
 "plan.reason.presets.title" = "Att redigera snabbförinställningar ingår i Plus";
-"plan.reason.remote.note" = "Med Pro utan gräns: styr timern från talarstolen utan att gå tillbaka till din Mac.";
+"plan.reason.remote.note" = "Pro har ingen gräns – styr timern från talarstolen utan att gå tillbaka till din Mac.";
 "plan.reason.remote.title" = "Du har styrt %d presentationer från iPhone";
-"plan.reason.shortcuts.note" = "Starta en timer, en Pomodoro eller en lapp med en fras eller en genväg.";
+"plan.reason.shortcuts.note" = "Starta en timer, en pomodoro eller en lapp med en fras eller en genväg.";
 "plan.reason.shortcuts.title" = "Genvägar och Siri ingår i Pro";
 "plan.reason.talks.note" = "Med Plus visar du så många lappar och timers du vill och anpassar scenen efter din presentation.";
 "plan.reason.talks.title" = "Du har hållit tiden i %d presentationer";
@@ -412,7 +412,7 @@
 "plan.restore.none" = "Inga köp hittades för det här Apple-kontot.";
 "plan.settings.earlyUser" = "Du har varit med sedan allt var gratis, så Pro får du behålla.";
 "plan.settings.seePlans" = "Visa abonnemang";
-"plan.showShortTerms" = "Visa vecka och månad";
+"plan.showShortTerms" = "Visa även vecka och månad";
 "plan.subtitle" = "Gör scenen till din och styr den utan att röra din Mac. Betala per år eller en gång för alltid.";
 "plan.table.chameleon" = "Kameleonttema";
 "plan.table.hotkeys" = "Kortkommandon";
@@ -434,7 +434,7 @@
 "plan.table.timerWindow" = "Timerfönster (skärmdelning, AirPlay)";
 "plan.table.title" = "Jämför";
 "plan.table.unlimited" = "Obegränsat";
-"plan.table.widget" = "Widget i notiscenter";
+"plan.table.widget" = "Widget i Notiscenter";
 "plan.term.monthly" = "Månad";
 "plan.term.weekly" = "Vecka";
 "plan.terms" = "Användarvillkor";
@@ -447,14 +447,14 @@
 "plan.shortcuts.dialog" = "Att starta från Genvägar och Siri ingår i StickyPresenter Pro. Titta på din Mac.";
 
 /* Siri · 단축어: 노트 추가 · 남은 시간 */
-"intent.addNote.title" = "Lägg till anteckning";
-"intent.addNote.description" = "Sätter upp en anteckning med din text på skärmen utan att ta fram appen.";
+"intent.addNote.title" = "Lägg till lapp";
+"intent.addNote.description" = "Sätter upp en lapp med din text på skärmen utan att ta fram appen.";
 "intent.addNote.body" = "Text";
-"intent.addNote.prompt" = "Vad ska det stå på anteckningen?";
-"intent.addNote.done" = "Din anteckning sitter på skärmen.";
-"intent.addNote.summary ${body}" = "Lägg till anteckning: ${body}";
-"intent.addNote.short" = "Lägg till anteckning";
-"plan.notes.dialog" = "Du har nått gränsen för gratis anteckningar. Se abonnemangen på din Mac.";
+"intent.addNote.prompt" = "Vad ska det stå på lappen?";
+"intent.addNote.done" = "Lappen sitter på skärmen.";
+"intent.addNote.summary ${body}" = "Lägg till lapp: ${body}";
+"intent.addNote.short" = "Lägg till lapp";
+"plan.notes.dialog" = "Du har nått gränsen för gratis lappar. Se abonnemangen på din Mac.";
 "intent.remaining.title" = "Återstående tid";
 "intent.remaining.description" = "Berättar hur mycket tid som är kvar på den pågående timern och returnerar det i sekunder.";
 "intent.remaining.running %@ %@" = "Det är %2$@ kvar på ”%1$@”.";
@@ -463,14 +463,14 @@
 "intent.remaining.short" = "Tid kvar";
 
 /* 참가자 휴대폰에 남은 시간 띄우기 (앱 클립) */
-"timer.share.title" = "Tiden i deltagarnas telefoner";
+"timer.share.title" = "Visa tiden i deltagarnas telefoner";
 "timer.share.help" = "Skanna QR-koden för att se återstående tid i stort format i en telefon. Om du pausar eller ändrar tiden, visa den igen.";
 "timer.share.copy" = "Kopiera länk";
-"roadmap.invite.clip.title" = "Tiden i deltagarnas telefoner";
+"roadmap.invite.clip.title" = "Visa tiden i deltagarnas telefoner";
 "roadmap.invite.clip.detail" = "Deltagarna öppnar en länk eller QR-kod och ser återstående tid i stort format utan appen.";
 "plan.table.hideScript" = "Dölj lappar och manus vid skärmdelning";
-"plan.reason.hideScript.title" = "Dolda lappar och manus ingår i Pro";
-"plan.reason.hideScript.note" = "Du ser dem fortfarande på din skärm. Det gör inte de andra.";
+"plan.reason.hideScript.title" = "Att dölja lappar och manus ingår i Pro";
+"plan.reason.hideScript.note" = "Du ser dem fortfarande på din skärm, men de du delar med ser dem inte.";
 "teleprompter.hide" = "Döljer lappar och manus när du delar eller spelar in skärmen. Mötesappar kan skilja sig åt, så kontrollera en gång innan du börjar.";
 "plan.table.autoClose" = "Stäng avslutade timers efter 10 sekunder";
 "plan.reason.autoClose.title" = "Automatisk stängning av timers ingår i Pro";
