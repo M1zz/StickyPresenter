@@ -365,7 +365,7 @@
 "plan.buy.upgrade" = "Pro 평생으로 올리기";
 "plan.buy.weekly" = "주 구독 시작";
 "plan.buy.yearly" = "연 구독 시작";
-"plan.current" = "지금 쓰는 칸";
+"plan.current" = "지금 쓰는 요금제";
 "plan.free.tagline" = "첫 발표를 처음부터 끝까지 이 앱 하나로, 무료로.";
 "plan.later" = "나중에";
 "plan.legal.subscription" = "구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 요금으로 자동 갱신되며, Apple 계정으로 결제돼요. 연 구독을 처음 시작하면 첫 해는 할인된 값일 수 있고, 그 뒤에는 정가로 갱신돼요. 해지와 관리는 App Store 계정 설정에서 해요. 평생은 구독이 아니라 한 번 결제예요.";
