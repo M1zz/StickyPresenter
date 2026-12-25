@@ -127,7 +127,7 @@
 "다른 기간 보기" = "Fler alternativ";
 "Pro 열기" = "Skaffa Pro";
 "구매 복원" = "Återställ köp";
-"결제는 App Store 계정으로 청구됩니다. 구독은 언제든지 App Store 설정에서 관리·해지할 수 있어요." = "Betalningen debiteras ditt App Store-konto. Du kan när som helst hantera eller säga upp ett abonnemang i App Store-inställningarna.";
+"결제는 App Store 계정으로 청구됩니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신돼요. App Store 설정에서 언제든지 관리·해지할 수 있어요." = "Betalningen debiteras ditt App Store-konto. Prenumerationer förnyas automatiskt om de inte avslutas minst 24 timmar före periodens slut. Du kan när som helst hantera eller avsluta en prenumeration i inställningarna för App Store.";
 "이용약관" = "Användarvillkor";
 "개인정보처리방침" = "Integritetspolicy";
 "닫기" = "Stäng";

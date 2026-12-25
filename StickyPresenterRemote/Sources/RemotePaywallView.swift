@@ -284,7 +284,7 @@ struct RemotePaywallView: View {
             }
             .disabled(store.isRestoring)
 
-            Text("결제는 App Store 계정으로 청구됩니다. 구독은 언제든지 App Store 설정에서 관리·해지할 수 있어요.")
+            Text("결제는 App Store 계정으로 청구됩니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신돼요. App Store 설정에서 언제든지 관리·해지할 수 있어요.")
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)

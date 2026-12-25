@@ -127,7 +127,7 @@
 "다른 기간 보기" = "More Plans";
 "Pro 열기" = "Get Pro";
 "구매 복원" = "Restore Purchases";
-"결제는 App Store 계정으로 청구됩니다. 구독은 언제든지 App Store 설정에서 관리·해지할 수 있어요." = "Payment is charged to your App Store account. You can manage or cancel a subscription anytime in App Store settings.";
+"결제는 App Store 계정으로 청구됩니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신돼요. App Store 설정에서 언제든지 관리·해지할 수 있어요." = "Payment is charged to your App Store account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. You can manage or cancel a subscription anytime in App Store settings.";
 "이용약관" = "Terms of Use";
 "개인정보처리방침" = "Privacy Policy";
 "닫기" = "Close";

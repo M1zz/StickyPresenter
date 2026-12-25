@@ -127,7 +127,7 @@
 "다른 기간 보기" = "Weitere Laufzeiten";
 "Pro 열기" = "Pro holen";
 "구매 복원" = "Käufe wiederherstellen";
-"결제는 App Store 계정으로 청구됩니다. 구독은 언제든지 App Store 설정에서 관리·해지할 수 있어요." = "Die Zahlung wird über deinen App Store-Account abgerechnet. Ein Abo kannst du jederzeit in den App Store-Einstellungen verwalten oder kündigen.";
+"결제는 App Store 계정으로 청구됩니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신돼요. App Store 설정에서 언제든지 관리·해지할 수 있어요." = "Die Zahlung wird deinem App-Store-Account belastet. Abos verlängern sich automatisch, wenn sie nicht mindestens 24 Stunden vor Ende des Zeitraums gekündigt werden. Du kannst ein Abo jederzeit in den App-Store-Einstellungen verwalten oder kündigen.";
 "이용약관" = "Nutzungsbedingungen";
 "개인정보처리방침" = "Datenschutzerklärung";
 "닫기" = "Schließen";
