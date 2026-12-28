@@ -4,6 +4,128 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` ▸ `### 앱스토어 (.
 리모컨 앱의 '이 버전의 새로운 기능' 칸에 그대로 올린다.
 Mac 앱 노트는 레포 최상단 `RELEASE_NOTES.md` 에 따로 있다.
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+설정에서 지금 쓰는 요금제를 바로 확인해요
+문구를 더 자연스럽게 다듬었어요
+
+### App Store (en-US)
+
+See your current plan in Settings
+Wording reads more naturally throughout
+
+### App Store (en-GB)
+
+See your current plan in Settings
+Wording reads more naturally throughout
+
+### App Store (ja)
+
+設定で今のプランをすぐ確認できます
+表示の言葉をより自然に整えました
+
+### App Store (zh-Hans)
+
+在设置中一眼看到当前方案
+界面文字更自然、更好读
+
+### App Store (Spanish)
+
+Consulta tu plan actual en Ajustes
+Los textos ahora suenan más naturales
+
+### App Store (German)
+
+Dein aktueller Tarif in den Einstellungen
+Texte in der App klingen jetzt natürlicher
+
+### App Store (French)
+
+Votre offre actuelle visible dans Réglages
+Des textes plus naturels dans toute l'app
+
+### App Store (Italian)
+
+Vedi il tuo piano attuale in Impostazioni
+Testi più naturali in tutta l'app
+
+### App Store (pt-BR)
+
+Veja seu plano atual nos Ajustes
+Textos mais naturais em todo o app
+
+### App Store (Russian)
+
+Текущий тариф сразу виден в настройках
+Тексты в приложении стали естественнее
+
+### App Store (zh-Hant)
+
+在設定中一眼看到目前方案
+介面文字更自然、更好讀
+
+### App Store (Thai)
+
+ดูแพ็กเกจที่ใช้อยู่ได้ทันทีในการตั้งค่า
+ปรับข้อความในแอปให้อ่านเป็นธรรมชาติขึ้น
+
+### App Store (Vietnamese)
+
+Xem ngay gói đang dùng trong Cài đặt
+Câu chữ trong ứng dụng tự nhiên hơn
+
+### App Store (Czech)
+
+Aktuální tarif najdete hned v Nastavení
+Texty v aplikaci znějí přirozeněji
+
+### App Store (Danish)
+
+Se din nuværende plan i Indstillinger
+Teksterne i appen lyder mere naturlige
+
+### App Store (Greek)
+
+Το τρέχον πρόγραμμά σας στις Ρυθμίσεις
+Πιο φυσικά κείμενα σε όλη την εφαρμογή
+
+### App Store (Finnish)
+
+Näet nykyisen pakettisi asetuksista
+Sovelluksen tekstit ovat luontevampia
+
+### App Store (Indonesian)
+
+Lihat paket Anda saat ini di Pengaturan
+Teks di aplikasi kini terasa lebih alami
+
+### App Store (Norwegian Bokmål)
+
+Se planen du har nå i Innstillinger
+Tekstene i appen er mer naturlige
+
+### App Store (Dutch)
+
+Je huidige plan staat in Instellingen
+Teksten in de app lezen nu natuurlijker
+
+### App Store (Polish)
+
+Sprawdź swój obecny plan w Ustawieniach
+Teksty w aplikacji brzmią naturalniej
+
+### App Store (Swedish)
+
+Se din nuvarande plan i Inställningar
+Texterna i appen låter mer naturliga
+
+### App Store (Turkish)
+
+Geçerli planınızı Ayarlar'da hemen görün
+Uygulamadaki metinler artık daha doğal
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
