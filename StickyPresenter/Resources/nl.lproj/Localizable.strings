@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "De gespiegelde teleprompter zit in Plus";
 "plan.reason.music.note" = "Kies een van vier sferen en laat muziek meespelen met je timer.";
 "plan.reason.music.title" = "Achtergrondmuziek zit in Plus";
-"plan.reason.notes.note" = "Met Plus voeg je zoveel notities toe als je wilt. De notities op je scherm blijven gewoon staan.";
+"plan.reason.notes.note" = "Met Plus voeg je zoveel notities toe als je wilt. De notities op je scherm blijven gewoon staan. Of sluit een notitie, dan is er plek voor een nieuwe.";
 "plan.reason.notes.title" = "Je gebruikt alle %d gratis notities";
 "plan.reason.presets.note" = "Maak van je vaste presentatieduren knoppen die met één klik starten.";
 "plan.reason.presets.title" = "Snelle voorinstellingen bewerken zit in Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Opdrachten en Siri zitten in Pro";
 "plan.reason.talks.note" = "Met Plus zet je zoveel notities en timers neer als je wilt en stem je het podium af op je presentatie.";
 "plan.reason.talks.title" = "Je bent %d keer binnen de tijd gebleven";
-"plan.reason.timers.note" = "Met Plus start je zoveel timers als je wilt. Lopende timers lopen gewoon door.";
+"plan.reason.timers.note" = "Met Plus start je zoveel timers als je wilt. Lopende timers lopen gewoon door. Of verwijder een afgelopen timer, dan kun je een nieuwe starten.";
 "plan.reason.timers.title" = "Je gebruikt alle %d gratis timers";
 "plan.reason.timerWindow.note" = "Laat je publiek de resterende tijd zien via Zoom, schermdeling of AirPlay.";
 "plan.reason.timerWindow.title" = "Een timervenster zit in Pro";

@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Spegelvänd teleprompter ingår i Plus";
 "plan.reason.music.note" = "Välj en av fyra stämningar och låt musiken spela med din timer.";
 "plan.reason.music.title" = "Bakgrundsmusik ingår i Plus";
-"plan.reason.notes.note" = "Med Plus lägger du till så många lappar du vill. Lapparna på skärmen ligger kvar som de är.";
+"plan.reason.notes.note" = "Med Plus lägger du till så många lappar du vill. Lapparna på skärmen ligger kvar som de är. Eller stäng en lapp, så finns det plats för en ny.";
 "plan.reason.notes.title" = "Du använder alla %d gratis lappar";
 "plan.reason.presets.note" = "Gör dina vanligaste presentationslängder till knappar som startar med ett klick.";
 "plan.reason.presets.title" = "Att redigera snabbförinställningar ingår i Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Genvägar och Siri ingår i Pro";
 "plan.reason.talks.note" = "Med Plus visar du så många lappar och timers du vill och anpassar scenen efter din presentation.";
 "plan.reason.talks.title" = "Du har hållit tiden i %d presentationer";
-"plan.reason.timers.note" = "Med Plus startar du så många timers du vill. Timers som är igång fortsätter.";
+"plan.reason.timers.note" = "Med Plus startar du så många timers du vill. Timers som är igång fortsätter. Eller ta bort en timer som är klar, så kan du starta en ny.";
 "plan.reason.timers.title" = "Du använder alla %d gratis timers";
 "plan.reason.timerWindow.note" = "Visa publiken återstående tid via Zoom, skärmdelning eller AirPlay.";
 "plan.reason.timerWindow.title" = "Timerfönster ingår i Pro";

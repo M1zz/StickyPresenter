@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "텔레프롬프터 좌우 반전은 Plus에서 열려요";
 "plan.reason.music.note" = "네 가지 분위기 중 하나를 골라 타이머와 함께 음악을 틀어요.";
 "plan.reason.music.title" = "배경음악은 Plus에서 열려요";
-"plan.reason.notes.note" = "Plus부터 노트를 마음껏 붙일 수 있어요. 지금 붙은 노트는 그대로 쓸 수 있어요.";
+"plan.reason.notes.note" = "Plus부터 노트를 마음껏 붙일 수 있어요. 지금 붙은 노트는 그대로 쓸 수 있어요. 노트를 하나 닫으면 그 자리에 새로 붙일 수 있어요.";
 "plan.reason.notes.title" = "노트 %d장을 모두 붙였어요";
 "plan.reason.presets.note" = "자주 쓰는 발표 시간을 버튼으로 만들어 한 번에 시작해요.";
 "plan.reason.presets.title" = "빠른 시간 프리셋 편집은 Plus에서 열려요";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "단축어 · Siri는 Pro에서 열려요";
 "plan.reason.talks.note" = "Plus로 노트와 타이머를 마음껏 띄우고 무대를 내 발표에 맞춰 보세요.";
 "plan.reason.talks.title" = "지금까지 %d번 발표 시간을 지켰어요";
-"plan.reason.timers.note" = "Plus부터 타이머를 마음껏 띄울 수 있어요. 지금 도는 타이머는 그대로예요.";
+"plan.reason.timers.note" = "Plus부터 타이머를 마음껏 띄울 수 있어요. 지금 도는 타이머는 그대로예요. 끝난 타이머를 지우면 새로 띄울 수 있어요.";
 "plan.reason.timers.title" = "타이머 %d개를 모두 쓰고 있어요";
 "plan.reason.timerWindow.note" = "Zoom · 화면 공유 · AirPlay로 청중에게도 남은 시간을 보여 줘요.";
 "plan.reason.timerWindow.title" = "타이머 별도 창은 Pro에서 열려요";

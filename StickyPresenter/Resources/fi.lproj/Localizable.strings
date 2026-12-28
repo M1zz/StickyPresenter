@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Peilattu teleprompter kuuluu Plusiin";
 "plan.reason.music.note" = "Valitse yksi neljästä tunnelmasta ja anna musiikin soida ajastimen kanssa.";
 "plan.reason.music.title" = "Taustamusiikki kuuluu Plusiin";
-"plan.reason.notes.note" = "Plusilla lisäät niin monta muistilappua kuin haluat. Näytöllä olevat laput pysyvät ennallaan.";
+"plan.reason.notes.note" = "Plusilla lisäät niin monta muistilappua kuin haluat. Näytöllä olevat laput pysyvät ennallaan. Tai sulje yksi lappu, niin uudelle on tilaa.";
 "plan.reason.notes.title" = "Kaikki %d ilmaista muistilappua ovat käytössä";
 "plan.reason.presets.note" = "Tee useimmin käyttämistäsi esityspituuksista painikkeita ja käynnistä ajastin yhdellä napsautuksella.";
 "plan.reason.presets.title" = "Pika-asetusten muokkaus kuuluu Plusiin";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Pikakomennot ja Siri kuuluvat Prohon";
 "plan.reason.talks.note" = "Plusilla näytät niin monta muistilappua ja ajastinta kuin haluat ja sovitat lavan esitykseesi.";
 "plan.reason.talks.title" = "Olet pysynyt ajassa %d esityksessä";
-"plan.reason.timers.note" = "Plusilla käynnistät niin monta ajastinta kuin haluat. Käynnissä olevat jatkavat.";
+"plan.reason.timers.note" = "Plusilla käynnistät niin monta ajastinta kuin haluat. Käynnissä olevat jatkavat. Tai poista päättynyt ajastin, niin voit käynnistää uuden.";
 "plan.reason.timers.title" = "Kaikki %d ilmaista ajastinta ovat käytössä";
 "plan.reason.timerWindow.note" = "Näytä yleisölle jäljellä oleva aika Zoomissa, näytön jaossa tai AirPlayllä.";
 "plan.reason.timerWindow.title" = "Ajastinikkuna kuuluu Prohon";

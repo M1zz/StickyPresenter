@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "O teleprompter espelhado vem com o Plus";
 "plan.reason.music.note" = "Escolha um de quatro climas e deixe a música tocar junto com o timer.";
 "plan.reason.music.title" = "A música de fundo vem com o Plus";
-"plan.reason.notes.note" = "Com o Plus você adiciona quantas notas quiser. As que já estão na tela continuam como estão.";
+"plan.reason.notes.note" = "Com o Plus você adiciona quantas notas quiser. As que já estão na tela continuam como estão. Ou feche uma nota para abrir espaço para uma nova.";
 "plan.reason.notes.title" = "Você está usando as %d notas grátis";
 "plan.reason.presets.note" = "Transforme as durações que você mais usa em botões que começam com um clique.";
 "plan.reason.presets.title" = "Editar predefinições rápidas vem com o Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Atalhos e Siri vêm com o Pro";
 "plan.reason.talks.note" = "Com o Plus, coloque quantas notas e timers quiser e ajuste o palco à sua apresentação.";
 "plan.reason.talks.title" = "Você cumpriu o tempo em %d apresentações";
-"plan.reason.timers.note" = "Com o Plus você inicia quantos timers quiser. Os que estão rodando continuam.";
+"plan.reason.timers.note" = "Com o Plus você inicia quantos timers quiser. Os que estão rodando continuam. Ou apague um timer que já terminou para iniciar outro.";
 "plan.reason.timers.title" = "Você está usando os %d timers grátis";
 "plan.reason.timerWindow.note" = "Mostre ao público o tempo restante pelo Zoom, compartilhamento de tela ou AirPlay.";
 "plan.reason.timerWindow.title" = "A janela do timer vem com o Pro";
