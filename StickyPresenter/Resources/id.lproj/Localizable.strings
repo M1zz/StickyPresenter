@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Teleprompter cermin tersedia di Plus";
 "plan.reason.music.note" = "Pilih salah satu dari empat suasana dan biarkan musik mengiringi timer Anda.";
 "plan.reason.music.title" = "Musik latar tersedia di Plus";
-"plan.reason.notes.note" = "Dengan Plus, Anda bisa menambah catatan sebanyak yang Anda mau. Catatan yang sudah ada di layar tetap seperti semula.";
+"plan.reason.notes.note" = "Dengan Plus, Anda bisa menambah catatan sebanyak yang Anda mau. Catatan yang sudah ada di layar tetap seperti semula. Atau tutup satu catatan untuk memberi tempat bagi yang baru.";
 "plan.reason.notes.title" = "Semua %d catatan gratis sudah terpakai";
 "plan.reason.presets.note" = "Jadikan durasi presentasi yang paling sering Anda pakai sebagai tombol untuk mulai dengan sekali klik.";
 "plan.reason.presets.title" = "Pengeditan preset cepat tersedia di Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Pintasan dan Siri tersedia di Pro";
 "plan.reason.talks.note" = "Dengan Plus, tampilkan catatan dan timer sebanyak yang Anda mau dan tata panggung sesuai presentasi Anda.";
 "plan.reason.talks.title" = "Anda sudah %d kali selesai tepat waktu";
-"plan.reason.timers.note" = "Dengan Plus, Anda bisa menjalankan timer sebanyak yang Anda mau. Timer yang sedang berjalan tetap berjalan.";
+"plan.reason.timers.note" = "Dengan Plus, Anda bisa menjalankan timer sebanyak yang Anda mau. Timer yang sedang berjalan tetap berjalan. Atau hapus timer yang sudah selesai untuk menjalankan yang baru.";
 "plan.reason.timers.title" = "Semua %d timer gratis sudah terpakai";
 "plan.reason.timerWindow.note" = "Tunjukkan sisa waktu kepada penonton lewat Zoom, berbagi layar, atau AirPlay.";
 "plan.reason.timerWindow.title" = "Jendela timer terpisah tersedia di Pro";

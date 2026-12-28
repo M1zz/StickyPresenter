@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "El teleprompter invertido viene con Plus";
 "plan.reason.music.note" = "Elige uno de cuatro ambientes y deja que la música acompañe a tu temporizador.";
 "plan.reason.music.title" = "La música de fondo viene con Plus";
-"plan.reason.notes.note" = "Con Plus puedes añadir todas las notas que quieras. Las que ya están en pantalla siguen igual.";
+"plan.reason.notes.note" = "Con Plus puedes añadir todas las notas que quieras. Las que ya están en pantalla siguen igual. O cierra una nota para hacer sitio a otra nueva.";
 "plan.reason.notes.title" = "Estás usando las %d notas gratis";
 "plan.reason.presets.note" = "Convierte las duraciones que más usas en botones que empiezan con un clic.";
 "plan.reason.presets.title" = "Editar los preajustes rápidos viene con Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Atajos y Siri vienen con Pro";
 "plan.reason.talks.note" = "Con Plus, pon tantas notas y temporizadores como quieras y adapta el escenario a tu presentación.";
 "plan.reason.talks.title" = "Has cumplido el tiempo en %d presentaciones";
-"plan.reason.timers.note" = "Con Plus puedes iniciar todos los temporizadores que quieras. Los que están en marcha siguen.";
+"plan.reason.timers.note" = "Con Plus puedes iniciar todos los temporizadores que quieras. Los que están en marcha siguen. O borra un temporizador terminado para iniciar otro.";
 "plan.reason.timers.title" = "Estás usando los %d temporizadores gratis";
 "plan.reason.timerWindow.note" = "Muestra al público el tiempo restante por Zoom, al compartir pantalla o con AirPlay.";
 "plan.reason.timerWindow.title" = "La ventana de temporizador viene con Pro";

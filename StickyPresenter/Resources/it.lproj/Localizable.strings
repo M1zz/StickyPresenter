@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Il gobbo a specchio è incluso in Plus";
 "plan.reason.music.note" = "Scegli una di quattro atmosfere e lascia che la musica accompagni il timer.";
 "plan.reason.music.title" = "La musica di sottofondo è inclusa in Plus";
-"plan.reason.notes.note" = "Con Plus aggiungi tutte le note che vuoi. Quelle già sullo schermo restano come sono.";
+"plan.reason.notes.note" = "Con Plus aggiungi tutte le note che vuoi. Quelle già sullo schermo restano come sono. Oppure chiudi una nota per fare posto a una nuova.";
 "plan.reason.notes.title" = "Stai usando tutte le %d note gratuite";
 "plan.reason.presets.note" = "Trasforma le durate che usi più spesso in pulsanti che partono con un clic.";
 "plan.reason.presets.title" = "La modifica dei preset rapidi è inclusa in Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Comandi Rapidi e Siri sono inclusi in Pro";
 "plan.reason.talks.note" = "Con Plus mostri tutte le note e i timer che vuoi e adatti il palco alla tua presentazione.";
 "plan.reason.talks.title" = "Presentazioni concluse nei tempi: %d";
-"plan.reason.timers.note" = "Con Plus avvii tutti i timer che vuoi. Quelli in corso continuano.";
+"plan.reason.timers.note" = "Con Plus avvii tutti i timer che vuoi. Quelli in corso continuano. Oppure elimina un timer terminato per avviarne uno nuovo.";
 "plan.reason.timers.title" = "Stai usando tutti i %d timer gratuiti";
 "plan.reason.timerWindow.note" = "Mostra al pubblico il tempo rimasto su Zoom, in condivisione schermo o con AirPlay.";
 "plan.reason.timerWindow.title" = "La finestra del timer è inclusa in Pro";

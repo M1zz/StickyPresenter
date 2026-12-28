@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Zrcadlený teleprompter je součástí Plus";
 "plan.reason.music.note" = "Vyberte jednu ze čtyř nálad a nechte hudbu hrát spolu s časovačem.";
 "plan.reason.music.title" = "Hudba na pozadí je součástí Plus";
-"plan.reason.notes.note" = "S Plus přidáte libovolně mnoho poznámek. Poznámky na obrazovce zůstanou, jak jsou.";
+"plan.reason.notes.note" = "S Plus přidáte libovolně mnoho poznámek. Poznámky na obrazovce zůstanou, jak jsou. Nebo jednu poznámku zavřete a uvolníte místo pro novou.";
 "plan.reason.notes.title" = "Všechny bezplatné poznámky jsou využité (%d)";
 "plan.reason.presets.note" = "Udělejte z nejčastějších délek prezentací tlačítka, která se spustí jedním kliknutím.";
 "plan.reason.presets.title" = "Úprava rychlých předvoleb je součástí Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Zkratky a Siri jsou součástí Pro";
 "plan.reason.talks.note" = "S Plus zobrazíte libovolně mnoho poznámek a časovačů a přizpůsobíte scénu své prezentaci.";
 "plan.reason.talks.title" = "Už %d× jste dodrželi čas prezentace";
-"plan.reason.timers.note" = "S Plus spustíte libovolně mnoho časovačů. Běžící časovače poběží dál.";
+"plan.reason.timers.note" = "S Plus spustíte libovolně mnoho časovačů. Běžící časovače poběží dál. Nebo smažte dokončený časovač a spusťte nový.";
 "plan.reason.timers.title" = "Všechny bezplatné časovače jsou využité (%d)";
 "plan.reason.timerWindow.note" = "Ukažte publiku zbývající čas přes Zoom, sdílení obrazovky nebo AirPlay.";
 "plan.reason.timerWindow.title" = "Samostatné okno časovače je součástí Pro";

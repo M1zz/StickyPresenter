@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "提词器镜像需要 Plus";
 "plan.reason.music.note" = "从四种氛围中选一种，让音乐伴随计时器播放。";
 "plan.reason.music.title" = "背景音乐需要 Plus";
-"plan.reason.notes.note" = "Plus 可以随意添加便签。屏幕上已有的便签保持不变。";
+"plan.reason.notes.note" = "Plus 可以随意添加便签。屏幕上已有的便签保持不变。关闭一张便签，就能再添加一张新的。";
 "plan.reason.notes.title" = "免费的 %d 张便签都已用上";
 "plan.reason.presets.note" = "把常用的演讲时长做成按钮，一键开始。";
 "plan.reason.presets.title" = "编辑快速预设需要 Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "快捷指令和 Siri 需要 Pro";
 "plan.reason.talks.note" = "升级 Plus，便签和计时器想开多少就开多少，舞台按你的演讲来布置。";
 "plan.reason.talks.title" = "你已经 %d 次准时讲完";
-"plan.reason.timers.note" = "Plus 可以随意开启计时器。正在运行的计时器会继续走。";
+"plan.reason.timers.note" = "Plus 可以随意开启计时器。正在运行的计时器会继续走。删除已结束的计时器，就能再开启一个新的。";
 "plan.reason.timers.title" = "免费的 %d 个计时器都已用上";
 "plan.reason.timerWindow.note" = "通过 Zoom、屏幕共享或隔空播放，让观众也看到剩余时间。";
 "plan.reason.timerWindow.title" = "计时器独立窗口需要 Pro";

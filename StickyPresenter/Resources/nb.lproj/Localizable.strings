@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Speilvendt teleprompter følger med Plus";
 "plan.reason.music.note" = "Velg én av fire stemninger, og la musikken spille sammen med tidtakeren.";
 "plan.reason.music.title" = "Bakgrunnsmusikk følger med Plus";
-"plan.reason.notes.note" = "Med Plus legger du til så mange notater du vil. Notatene på skjermen blir værende som de er.";
+"plan.reason.notes.note" = "Med Plus legger du til så mange notater du vil. Notatene på skjermen blir værende som de er. Eller lukk et notat, så blir det plass til et nytt.";
 "plan.reason.notes.title" = "Du bruker alle de %d gratis notatene";
 "plan.reason.presets.note" = "Gjør presentasjonslengdene du bruker mest, til knapper som starter med ett klikk.";
 "plan.reason.presets.title" = "Redigering av hurtigvalg følger med Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Snarveier og Siri følger med Pro";
 "plan.reason.talks.note" = "Med Plus viser du så mange notater og tidtakere du vil, og tilpasser scenen til presentasjonen din.";
 "plan.reason.talks.title" = "Du har holdt tiden i %d presentasjoner";
-"plan.reason.timers.note" = "Med Plus starter du så mange tidtakere du vil. Tidtakere som går, fortsetter.";
+"plan.reason.timers.note" = "Med Plus starter du så mange tidtakere du vil. Tidtakere som går, fortsetter. Eller slett en ferdig tidtaker, så kan du starte en ny.";
 "plan.reason.timers.title" = "Du bruker alle de %d gratis tidtakerne";
 "plan.reason.timerWindow.note" = "Vis publikum gjenstående tid via Zoom, skjermdeling eller AirPlay.";
 "plan.reason.timerWindow.title" = "Tidtaker i eget vindu følger med Pro";

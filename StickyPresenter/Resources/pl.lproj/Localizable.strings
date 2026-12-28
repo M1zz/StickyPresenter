@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Lustrzany teleprompter jest w Plus";
 "plan.reason.music.note" = "Wybierz jeden z czterech nastrojów i pozwól muzyce grać razem z minutnikiem.";
 "plan.reason.music.title" = "Muzyka w tle jest w Plus";
-"plan.reason.notes.note" = "Z Plus dodasz tyle notatek, ile chcesz. Notatki, które są już na ekranie, zostają bez zmian.";
+"plan.reason.notes.note" = "Z Plus dodasz tyle notatek, ile chcesz. Notatki, które są już na ekranie, zostają bez zmian. Albo zamknij jedną notatkę, a zrobisz miejsce na nową.";
 "plan.reason.notes.title" = "Wszystkie darmowe notatki są w użyciu (%d)";
 "plan.reason.presets.note" = "Zamień najczęściej używane długości wystąpień w przyciski, które startują jednym kliknięciem.";
 "plan.reason.presets.title" = "Edycja szybkich ustawień wstępnych jest w Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Skróty i Siri są w Pro";
 "plan.reason.talks.note" = "Z Plus wyświetlisz tyle notatek i minutników, ile chcesz, i dopasujesz scenę do swojej prezentacji.";
 "plan.reason.talks.title" = "Wystąpienia w wyznaczonym czasie: %d";
-"plan.reason.timers.note" = "Z Plus uruchomisz tyle minutników, ile chcesz. Działające minutniki odliczają dalej.";
+"plan.reason.timers.note" = "Z Plus uruchomisz tyle minutników, ile chcesz. Działające minutniki odliczają dalej. Albo usuń zakończony minutnik, a uruchomisz nowy.";
 "plan.reason.timers.title" = "Wszystkie darmowe minutniki są w użyciu (%d)";
 "plan.reason.timerWindow.note" = "Pokaż publiczności pozostały czas przez Zoom, udostępnianie ekranu lub AirPlay.";
 "plan.reason.timerWindow.title" = "Osobne okno minutnika jest w Pro";

@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "プロンプターの左右反転はPlusで使えます";
 "plan.reason.music.note" = "4つのムードから選んで、タイマーと一緒に音楽を流せます。";
 "plan.reason.music.title" = "BGMはPlusで使えます";
-"plan.reason.notes.note" = "Plusなら付箋を好きなだけ貼れます。今ある付箋はそのまま使えます。";
+"plan.reason.notes.note" = "Plusなら付箋を好きなだけ貼れます。今ある付箋はそのまま使えます。付箋を1枚閉じれば、その分だけ新しく貼れます。";
 "plan.reason.notes.title" = "無料の付箋%d枚をすべて使っています";
 "plan.reason.presets.note" = "よく使う発表時間をボタンにして、ワンクリックで始められます。";
 "plan.reason.presets.title" = "クイックプリセットの編集はPlusで使えます";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "ショートカット・SiriはProで使えます";
 "plan.reason.talks.note" = "Plusなら付箋とタイマーを好きなだけ出して、ステージを発表に合わせて整えられます。";
 "plan.reason.talks.title" = "これまで%d回、発表時間を守りました";
-"plan.reason.timers.note" = "Plusならタイマーを好きなだけ出せます。動いているタイマーはそのまま続きます。";
+"plan.reason.timers.note" = "Plusならタイマーを好きなだけ出せます。動いているタイマーはそのまま続きます。終わったタイマーを削除すれば、新しく出せます。";
 "plan.reason.timers.title" = "無料のタイマー%d個をすべて使っています";
 "plan.reason.timerWindow.note" = "Zoom・画面共有・AirPlayで、聴衆にも残り時間を見せられます。";
 "plan.reason.timerWindow.title" = "タイマーの別ウインドウはProで使えます";

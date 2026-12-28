@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Teleprompter metnini aynalama Plus ile gelir";
 "plan.reason.music.note" = "Dört atmosferden birini seçin, müzik zamanlayıcınızla birlikte çalsın.";
 "plan.reason.music.title" = "Arka plan müziği Plus ile gelir";
-"plan.reason.notes.note" = "Plus ile istediğiniz kadar not ekleyebilirsiniz. Ekrandaki notlar olduğu gibi kalır.";
+"plan.reason.notes.note" = "Plus ile istediğiniz kadar not ekleyebilirsiniz. Ekrandaki notlar olduğu gibi kalır. Ya da bir notu kapatıp yenisine yer açabilirsiniz.";
 "plan.reason.notes.title" = "Ücretsiz %d notun hepsi kullanımda";
 "plan.reason.presets.note" = "En sık kullandığınız sunum sürelerini tek tıkla başlayan düğmelere dönüştürün.";
 "plan.reason.presets.title" = "Hızlı hazır ayarları düzenlemek Plus ile gelir";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Kestirmeler ve Siri Pro ile gelir";
 "plan.reason.talks.note" = "Plus ile istediğiniz kadar not ve zamanlayıcı açın, sahneyi sunumunuza göre ayarlayın.";
 "plan.reason.talks.title" = "%d sunumda süreye uydunuz";
-"plan.reason.timers.note" = "Plus ile istediğiniz kadar zamanlayıcı başlatabilirsiniz. Çalışan zamanlayıcılar devam eder.";
+"plan.reason.timers.note" = "Plus ile istediğiniz kadar zamanlayıcı başlatabilirsiniz. Çalışan zamanlayıcılar devam eder. Ya da biten bir zamanlayıcıyı silip yenisini başlatabilirsiniz.";
 "plan.reason.timers.title" = "Ücretsiz %d zamanlayıcının hepsi kullanımda";
 "plan.reason.timerWindow.note" = "Kalan süreyi izleyicilere Zoom, ekran paylaşımı veya AirPlay ile gösterin.";
 "plan.reason.timerWindow.title" = "Ayrı zamanlayıcı penceresi Pro ile gelir";

@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "提詞機鏡像需要 Plus";
 "plan.reason.music.note" = "從四種氛圍中選一種，讓音樂伴隨計時器播放。";
 "plan.reason.music.title" = "背景音樂需要 Plus";
-"plan.reason.notes.note" = "Plus 可以隨意新增便利貼。畫面上現有的便利貼維持不變。";
+"plan.reason.notes.note" = "Plus 可以隨意新增便利貼。畫面上現有的便利貼維持不變。關閉一張便利貼，就能再新增一張。";
 "plan.reason.notes.title" = "免費的 %d 張便利貼都已用上";
 "plan.reason.presets.note" = "把常用的簡報時間做成按鈕，一鍵開始。";
 "plan.reason.presets.title" = "編輯快速預設組需要 Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "捷徑和 Siri 需要 Pro";
 "plan.reason.talks.note" = "升級 Plus，便利貼和計時器想開多少就開多少，舞台照你的簡報來布置。";
 "plan.reason.talks.title" = "你已經 %d 次準時講完";
-"plan.reason.timers.note" = "Plus 可以隨意開啟計時器。正在執行的計時器會繼續走。";
+"plan.reason.timers.note" = "Plus 可以隨意開啟計時器。正在執行的計時器會繼續走。刪除已結束的計時器，就能再開啟一個新的。";
 "plan.reason.timers.title" = "免費的 %d 個計時器都已用上";
 "plan.reason.timerWindow.note" = "透過 Zoom、螢幕共享或 AirPlay，讓觀眾也看到剩餘時間。";
 "plan.reason.timerWindow.title" = "計時器獨立視窗需要 Pro";

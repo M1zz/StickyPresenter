@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Den gespiegelten Teleprompter gibt es mit Plus";
 "plan.reason.music.note" = "Wähle eine von vier Stimmungen und lass Musik zu deinem Timer laufen.";
 "plan.reason.music.title" = "Hintergrundmusik gibt es mit Plus";
-"plan.reason.notes.note" = "Mit Plus heftest du so viele Notizen an, wie du willst. Die Notizen auf dem Bildschirm bleiben, wie sie sind.";
+"plan.reason.notes.note" = "Mit Plus heftest du so viele Notizen an, wie du willst. Die Notizen auf dem Bildschirm bleiben, wie sie sind. Oder schließ eine Notiz, dann ist Platz für eine neue.";
 "plan.reason.notes.title" = "Alle %d kostenlosen Notizen sind belegt";
 "plan.reason.presets.note" = "Mach deine häufigsten Vortragslängen zu Tasten, die mit einem Klick starten.";
 "plan.reason.presets.title" = "Schnellvorgaben bearbeiten gibt es mit Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Kurzbefehle und Siri gibt es mit Pro";
 "plan.reason.talks.note" = "Mit Plus zeigst du so viele Notizen und Timer an, wie du willst, und richtest die Bühne nach deinem Vortrag aus.";
 "plan.reason.talks.title" = "Du hast %d Vorträge pünktlich beendet";
-"plan.reason.timers.note" = "Mit Plus startest du so viele Timer, wie du willst. Laufende Timer laufen weiter.";
+"plan.reason.timers.note" = "Mit Plus startest du so viele Timer, wie du willst. Laufende Timer laufen weiter. Oder lösch einen abgelaufenen Timer, dann kannst du einen neuen starten.";
 "plan.reason.timers.title" = "Alle %d kostenlosen Timer sind belegt";
 "plan.reason.timerWindow.note" = "Zeig deinem Publikum die Restzeit über Zoom, Bildschirmfreigabe oder AirPlay.";
 "plan.reason.timerWindow.title" = "Timer im eigenen Fenster gibt es mit Pro";

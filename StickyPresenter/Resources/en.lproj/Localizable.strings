@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "The mirrored teleprompter comes with Plus";
 "plan.reason.music.note" = "Pick one of four moods and let music play along with your timer.";
 "plan.reason.music.title" = "Background music comes with Plus";
-"plan.reason.notes.note" = "Plus lets you add as many notes as you like. The notes already on screen stay just as they are.";
+"plan.reason.notes.note" = "Plus lets you add as many notes as you like. The notes already on screen stay just as they are. Or close a note to make room for a new one.";
 "plan.reason.notes.title" = "You’re using all %d free notes";
 "plan.reason.presets.note" = "Turn the talk lengths you use most into one-click buttons.";
 "plan.reason.presets.title" = "Editing quick presets comes with Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Shortcuts and Siri come with Pro";
 "plan.reason.talks.note" = "With Plus, put up as many notes and timers as you like and set the stage your way.";
 "plan.reason.talks.title" = "You've kept %d talks on time";
-"plan.reason.timers.note" = "Plus lets you run as many timers as you like. Your running timers keep going.";
+"plan.reason.timers.note" = "Plus lets you run as many timers as you like. Your running timers keep going. Or delete a finished timer to start a new one.";
 "plan.reason.timers.title" = "You’re using all %d free timers";
 "plan.reason.timerWindow.note" = "Show your audience the time left over Zoom, screen sharing or AirPlay.";
 "plan.reason.timerWindow.title" = "Timer windows come with Pro";

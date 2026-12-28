@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Lật gương máy nhắc chữ có trong Plus";
 "plan.reason.music.note" = "Chọn một trong bốn kiểu không khí và để nhạc phát cùng bộ hẹn giờ.";
 "plan.reason.music.title" = "Nhạc nền có trong Plus";
-"plan.reason.notes.note" = "Plus cho phép thêm ghi chú không giới hạn. Các ghi chú đang trên màn hình vẫn giữ nguyên.";
+"plan.reason.notes.note" = "Plus cho phép thêm ghi chú không giới hạn. Các ghi chú đang trên màn hình vẫn giữ nguyên. Hoặc đóng một ghi chú để có chỗ cho ghi chú mới.";
 "plan.reason.notes.title" = "Bạn đang dùng hết %d ghi chú miễn phí";
 "plan.reason.presets.note" = "Biến các thời lượng thuyết trình hay dùng thành nút bắt đầu chỉ với một lần bấm.";
 "plan.reason.presets.title" = "Sửa mốc nhanh có trong Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Phím tắt và Siri có trong Pro";
 "plan.reason.talks.note" = "Với Plus, mở bao nhiêu ghi chú và bộ hẹn giờ tùy thích, bày sân khấu hợp với bài thuyết trình của bạn.";
 "plan.reason.talks.title" = "Bạn đã giữ đúng giờ %d bài thuyết trình";
-"plan.reason.timers.note" = "Plus cho phép mở bộ hẹn giờ không giới hạn. Các bộ hẹn giờ đang chạy vẫn tiếp tục.";
+"plan.reason.timers.note" = "Plus cho phép mở bộ hẹn giờ không giới hạn. Các bộ hẹn giờ đang chạy vẫn tiếp tục. Hoặc xóa một bộ hẹn giờ đã xong để mở cái mới.";
 "plan.reason.timers.title" = "Bạn đang dùng hết %d bộ hẹn giờ miễn phí";
 "plan.reason.timerWindow.note" = "Cho khán giả thấy thời gian còn lại qua Zoom, chia sẻ màn hình hoặc AirPlay.";
 "plan.reason.timerWindow.title" = "Cửa sổ bộ hẹn giờ riêng có trong Pro";

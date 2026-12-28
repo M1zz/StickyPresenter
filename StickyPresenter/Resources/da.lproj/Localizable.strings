@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Spejlvendt teleprompter følger med Plus";
 "plan.reason.music.note" = "Vælg en af fire stemninger, og lad musikken spille sammen med din timer.";
 "plan.reason.music.title" = "Baggrundsmusik følger med Plus";
-"plan.reason.notes.note" = "Med Plus tilføjer du så mange sedler, du vil. Sedlerne på skærmen bliver, som de er.";
+"plan.reason.notes.note" = "Med Plus tilføjer du så mange sedler, du vil. Sedlerne på skærmen bliver, som de er. Eller luk en seddel, så er der plads til en ny.";
 "plan.reason.notes.title" = "Du bruger alle %d gratis sedler";
 "plan.reason.presets.note" = "Gør dine mest brugte præsentationslængder til knapper, der starter med ét klik.";
 "plan.reason.presets.title" = "Redigering af hurtige forudindstillinger følger med Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Genveje og Siri følger med Pro";
 "plan.reason.talks.note" = "Med Plus viser du så mange sedler og timere, du vil, og indretter scenen efter din præsentation.";
 "plan.reason.talks.title" = "Du har holdt tiden i %d præsentationer";
-"plan.reason.timers.note" = "Med Plus starter du så mange timere, du vil. Timere, der kører, fortsætter.";
+"plan.reason.timers.note" = "Med Plus starter du så mange timere, du vil. Timere, der kører, fortsætter. Eller slet en færdig timer, så kan du starte en ny.";
 "plan.reason.timers.title" = "Du bruger alle %d gratis timere";
 "plan.reason.timerWindow.note" = "Vis publikum den resterende tid via Zoom, skærmdeling eller AirPlay.";
 "plan.reason.timerWindow.title" = "Timervinduer følger med Pro";

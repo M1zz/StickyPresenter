@@ -392,7 +392,7 @@
 "plan.reason.mirror.title" = "Le prompteur en miroir est inclus dans Plus";
 "plan.reason.music.note" = "Choisissez l’une des quatre ambiances et laissez la musique accompagner votre minuteur.";
 "plan.reason.music.title" = "La musique de fond est incluse dans Plus";
-"plan.reason.notes.note" = "Plus vous permet d’ajouter autant de notes que vous voulez. Celles déjà à l’écran restent telles quelles.";
+"plan.reason.notes.note" = "Plus vous permet d’ajouter autant de notes que vous voulez. Celles déjà à l’écran restent telles quelles. Ou fermez une note pour faire de la place à une nouvelle.";
 "plan.reason.notes.title" = "Vos %d notes gratuites sont toutes utilisées";
 "plan.reason.presets.note" = "Transformez vos durées de présentation favorites en boutons qui démarrent en un clic.";
 "plan.reason.presets.title" = "La modification des préréglages rapides est incluse dans Plus";
@@ -402,7 +402,7 @@
 "plan.reason.shortcuts.title" = "Raccourcis et Siri sont inclus dans Pro";
 "plan.reason.talks.note" = "Avec Plus, affichez autant de notes et de minuteurs que vous voulez et adaptez la scène à votre présentation.";
 "plan.reason.talks.title" = "Présentations terminées dans les temps : %d";
-"plan.reason.timers.note" = "Plus vous permet de lancer autant de minuteurs que vous voulez. Ceux en cours continuent.";
+"plan.reason.timers.note" = "Plus vous permet de lancer autant de minuteurs que vous voulez. Ceux en cours continuent. Ou supprimez un minuteur terminé pour en lancer un nouveau.";
 "plan.reason.timers.title" = "Vos %d minuteurs gratuits sont tous utilisés";
 "plan.reason.timerWindow.note" = "Montrez le temps restant à votre public via Zoom, le partage d’écran ou AirPlay.";
 "plan.reason.timerWindow.title" = "La fenêtre de minuteur est incluse dans Pro";
