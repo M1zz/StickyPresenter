@@ -118,12 +118,12 @@ struct PaywallView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
-                header
-                if let cause, let reason = reason(cause) { reasonBox(reason) }
+                header.leeoStagger(0)
+                if let cause, let reason = reason(cause) { reasonBox(reason).leeoStagger(1) }
                 plansStatus
-                ForEach(paidOrder, id: \.self) { tierCard($0) }
-                freeCard
-                PlanComparisonTable()
+                ForEach(paidOrder, id: \.self) { tierCard($0).leeoStagger(2) }
+                freeCard.leeoStagger(3)
+                PlanComparisonTable().leeoStagger(4)
                 if let message = purchases.failureMessage, !purchases.products.isEmpty {
                     Label(message, systemImage: "exclamationmark.triangle")
                         .font(.body)

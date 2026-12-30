@@ -36,6 +36,7 @@ struct OnboardingView: View {
                 default: launchPage
                 }
             }
+            .leeoPan(page)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
             .padding(.horizontal, 32)
             .padding(.top, 28)
