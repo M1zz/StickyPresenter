@@ -36,6 +36,7 @@ struct SettingsView: View {
             Section(L("settings.general")) {
                 Toggle(L("settings.launchAtLogin"), isOn: $launchAtLogin)
                     .onChange(of: launchAtLogin) { _, on in setLaunchAtLogin(on) }
+                    .leeoShake(trigger: launchError, when: launchError != nil)
                 if let launchError {
                     Text(launchError)
                         .font(.system(size: 11))
@@ -147,6 +148,7 @@ private struct RestorePurchasesRow: View {
             }
         }
         .disabled(purchases.isWorking)
+        .leeoShake(trigger: restoreMessage, when: restoreMessage != nil)
         if let restoreMessage {
             Text(restoreMessage)
                 .foregroundStyle(.secondary)

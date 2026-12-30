@@ -230,6 +230,7 @@ struct TeleprompterView: View {
                 
                 Text("\(Int(scrollSpeed))")
                     .font(.system(size: 10, design: .monospaced))
+                    .leeoRolling(Int(scrollSpeed))
                     .foregroundColor(.white.opacity(0.7))
                     .frame(width: 24)
                     .accessibilityHidden(true)   // 슬라이더 값으로 읽힌다
@@ -254,6 +255,7 @@ struct TeleprompterView: View {
 
                 Text("\(Int(fontSize))pt")
                     .font(.system(size: 11, design: .monospaced))
+                    .leeoRolling(Int(fontSize))
                     .foregroundColor(.white.opacity(0.7))
                     .frame(width: 34)
 
