@@ -123,6 +123,7 @@ struct OnboardingView: View {
             Toggle(L("settings.launchAtLogin"), isOn: $launchAtLogin)
                 .toggleStyle(.switch)
                 .onChange(of: launchAtLogin) { _, on in setLaunchAtLogin(on) }
+                .leeoShake(trigger: launchError, when: launchError != nil)
             if let launchError {
                 Text(launchError)
                     .font(.system(size: 11))

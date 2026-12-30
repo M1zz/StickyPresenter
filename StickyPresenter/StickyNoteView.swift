@@ -1,5 +1,6 @@
 import SwiftUI
 import AppKit
+import LeeoKit
 
 // MARK: - Sticky Note View
 struct StickyNoteView: View {
@@ -126,6 +127,7 @@ struct StickyNoteView: View {
 
                 Text("\(Int(note.fontSize))")
                     .font(.system(size: 9, design: .monospaced))
+                    .leeoRolling(Int(note.fontSize))
                     .foregroundColor(secondaryInk)
                     .frame(width: 20)
 
@@ -193,6 +195,7 @@ struct StickyNoteView: View {
         HStack {
             Text(L("note.charCount", note.text.count))
                 .font(.system(size: 9, design: .monospaced))
+                .leeoRolling(note.text.count)
                 .foregroundColor(secondaryInk)
             
             Spacer()

@@ -455,6 +455,8 @@ struct TimerListView: View {
     @State private var showInputHelp = false
     @FocusState private var focused: Bool
     @State private var showReviewGate = false
+    /// 읽을 수 없는 입력으로 Return 을 누른 횟수 — 입력 칸을 살짝 흔든다.
+    @State private var rejectedInputs = 0
     private let pomodoroTip = PomodoroInputTip()
 
     private var parsedSeconds: TimeInterval {
@@ -539,6 +541,7 @@ struct TimerListView: View {
                     .padding(.horizontal, 12)
                     .padding(.vertical, 7)
                     .background(RoundedRectangle(cornerRadius: 10).fill(Color.primary.opacity(0.06)))
+                    .leeoShake(trigger: rejectedInputs)
 
                     Button(action: addNewStickyNote) {
                         Image(systemName: "note.text.badge.plus")
@@ -707,7 +710,10 @@ struct TimerListView: View {
         }
 
         let secs = parseTimerInput(raw)
-        guard secs > 0 else { return }
+        guard secs > 0 else {
+            rejectedInputs += 1
+            return
+        }
         let entry = TimerEntry(name: raw, targetSeconds: secs)
         entry.setRunning(true)
         manager.add(entry)
@@ -1051,6 +1057,7 @@ struct TimerRowView: View {
 
             Text("\(entry.name) · #\(entry.cycleNumber)")
                 .font(.system(size: 10, weight: .medium))
+                .leeoRolling(entry.cycleNumber)
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
         }
@@ -2054,6 +2061,7 @@ struct TimerWidgetView: View {
                             .font(.system(size: max(8, 10 * scale), weight: .bold))
                         Text("\(entry.phase.title) · #\(entry.cycleNumber)")
                             .font(.system(size: max(9, 12 * scale), weight: .semibold))
+                            .leeoRolling(entry.cycleNumber)
                     }
                     .foregroundStyle(phaseColor)
                     .lineLimit(1)
