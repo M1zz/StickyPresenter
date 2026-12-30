@@ -1,5 +1,6 @@
 import SwiftUI
 import AppKit
+import LeeoKit
 
 // MARK: - Guide
 // 기능 설명서. 첫 실행 때 한 번 뜨고, 메뉴 막대 ▸ 도움말 ▸ 사용 가이드에서 언제든 다시 연다.
@@ -67,6 +68,7 @@ struct GuideView: View {
                     content
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(28)
+                        .leeoPan(GuideTopic.allCases.firstIndex(of: topic) ?? 0)
                 }
                 Divider()
                 footer

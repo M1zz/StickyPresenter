@@ -65,6 +65,7 @@ struct RoadmapScreen: View {
     var body: some View {
         NavigationStack {
             LeeoRoadmapView<StickyPresenterSpec>(onSuggest: { showFeedback = true })
+                .leeoDepth(showFeedback)
                 .toolbar {
                     ToolbarItem(placement: .cancellationAction) {
                         Button(L("Close")) { dismiss() }

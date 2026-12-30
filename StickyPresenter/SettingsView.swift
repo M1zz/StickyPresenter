@@ -82,6 +82,7 @@ struct SettingsView: View {
         .formStyle(.grouped)
         .frame(width: 460)
         .frame(minHeight: 460)
+        .leeoDepth(showRoadmap)
         .sheet(isPresented: $showRoadmap) { RoadmapScreen() }
     }
 
